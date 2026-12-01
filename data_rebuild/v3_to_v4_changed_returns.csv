@@ -1,0 +1,583 @@
+symbol,date,c_3,r_3,why_3,in_index_3,gics_3,delist_r_3,c_4,r_4,why_4,in_index_4,gics_4,delist_r_4,_merge,change
+PNR,2018-05-01,44.82,-0.3338287752675386,agree,True,Industrials,,44.82,0.003864447086801226,spinoff_own_child_priced,True,Industrials,,both,0.33769322235433985
+DD,2019-04-02,36.49,0.3416139287026829,spinoff_own_child_priced,True,Materials,,36.49,0.015067989709665497,spinoff_own_child_priced,True,Materials,,both,-0.3265459389930174
+YUM,2016-11-01,60.69,-0.29659248956884565,agree,True,Consumer Discretionary,,60.69,0.006954102920723182,spinoff_own_child_priced,True,Consumer Discretionary,,both,0.30354659248956883
+FOX,2019-03-19,39.55,-0.22511755485893425,agree,True,Communication Services,,39.55,0.002814132706373984,manual_correction_own,True,Communication Services,,both,0.22793168756530824
+UAA,2016-12-07,32.27,0.26997245179063367,agree,True,Consumer Discretionary,,32.27,0.042986425339366585,agree,True,Consumer Discretionary,,both,-0.2269860264512671
+FOXA,2019-03-19,40.34,-0.21456386292834884,agree,True,Communication Services,,40.34,0.0016932762201453677,manual_correction_own,True,Communication Services,,both,0.2162571391484942
+UA,2016-12-07,27.03,-0.12637362637362637,agree,True,Consumer Discretionary,,27.03,0.06375442739079107,agree,True,Consumer Discretionary,,both,0.19012805376441744
+JCI,2016-01-25,34.21,-0.03904494382022472,agree,True,Consumer Discretionary,,34.15,0.11637790127492642,agree,True,Industrials,,both,0.15542284509515114
+XRX,2017-01-03,6.89,0.19805498281786926,agree,True,Information Technology,,6.89,0.10355097365406651,spinoff_own_child_priced,True,Information Technology,,both,-0.09450400916380275
+DOC,2016-11-01,30.47,0.06382656934306552,spinoff_own_child_priced,True,Financials,,30.47,-0.023357664233576547,spinoff_own_child_priced,True,Financials,,both,-0.08718423357664207
+UAA,2016-11-28,26.29,0.08906379453189728,agree,True,Consumer Discretionary,,31.17,0.01862745098039209,agree,True,Consumer Discretionary,,both,-0.07043634355150519
+UA,2016-11-28,31.17,0.01862745098039209,agree,True,Consumer Discretionary,,26.29,0.08906379453189728,agree,True,Consumer Discretionary,,both,0.07043634355150519
+TDG,2025-09-02,1304.88,0.06147775363147656,agree,True,Industrials,,1304.88,-0.0028594304014640803,manual_correction_own,True,Industrials,,both,-0.06433718403294064
+TSLA,2020-12-21,649.86,-0.012880882218914258,agree,True,Consumer Discretionary,,649.86,-0.06494964028776973,close_fixed_auction,True,Consumer Discretionary,,both,-0.05206875806885547
+MRK,2021-06-03,73.91,-0.025833662844339078,agree,True,Health Care,,73.91,0.022933965994464067,spinoff_own_child_priced,True,Health Care,,both,0.048767628838803145
+LUMN,2016-10-27,29.73,0.05238938053097342,agree,True,Communication Services,,31.0,0.09734513274336276,close_fixed_auction,True,Communication Services,,both,0.044955752212389344
+WU,2017-01-19,22.11,0.011899313501144038,agree,True,Information Technology,,21.13,-0.032951945080091694,close_fixed_auction,True,Information Technology,,both,-0.04485125858123573
+HSY,2016-06-30,117.79,0.21257978175828707,agree,True,Consumer Staples,,113.49,0.1683137739345275,close_fixed_auction,True,Consumer Staples,,both,-0.04426600782375956
+WU,2017-01-20,20.98,-0.05110809588421528,agree,True,Information Technology,,20.98,-0.00709891150023656,close_fixed_auction,True,Information Technology,,both,0.04400918438397872
+LUMN,2016-10-28,30.39,0.022199798183652808,agree,True,Communication Services,,30.39,-0.019677419354838688,close_fixed_auction,True,Communication Services,,both,-0.041877217538491496
+IBM,2021-11-04,120.85,-0.04939825375599782,agree,True,Information Technology,,120.85,-0.007897427829780534,spinoff_own_child_priced,True,Information Technology,,both,0.04150082592621729
+GAP,2020-04-07,6.97,0.09446130500758709,agree,True,Consumer Discretionary,,6.97,0.05766312594840661,manual_correction_own,True,Consumer Discretionary,,both,-0.03679817905918048
+HSY,2016-07-01,111.95,-0.049579760590882094,agree,True,Consumer Staples,,111.95,-0.013569477487003212,close_fixed_auction,True,Consumer Staples,,both,0.03601028310387888
+JCI,2016-01-26,35.21,0.029231218941829784,agree,True,Consumer Discretionary,,33.98,-0.004978038067349977,agree,True,Industrials,,both,-0.03420925700917976
+UA,2016-04-13,42.96,0.037681159420289934,agree,True,Consumer Discretionary,,41.8,0.0036014405762303525,agree,True,Consumer Discretionary,,both,-0.03407971884405958
+UAA,2016-04-13,41.8,0.0036014405762303525,agree,True,Consumer Discretionary,,42.96,0.037681159420289934,agree,True,Consumer Discretionary,,both,0.03407971884405958
+SLG,2020-12-14,58.35,0.02129402129402136,agree,True,Real Estate,,58.35,-0.01146601146601145,raw_continuous_own,True,Real Estate,,both,-0.03276003276003281
+COST,2026-11-24,1091.71,-0.005647093113278934,agree,True,Consumer Staples,,1091.71,0.021677550983231653,agree,True,Consumer Staples,,both,0.027324644096510586
+JCI,2016-02-05,35.78,-0.018111964873764985,agree,True,Consumer Discretionary,,34.98,0.008069164265129602,agree,True,Industrials,,both,0.026181129138894588
+PPG,2018-04-19,112.53,-0.005830903790087438,agree,True,Materials,,109.64,-0.03136319462850068,close_fixed_auction,True,Materials,,both,-0.02553229083841324
+PPG,2018-04-20,108.87,-0.03252466009064248,agree,True,Materials,,108.87,-0.0070229843122947555,close_fixed_auction,True,Materials,,both,0.02550167577834772
+JCI,2016-01-06,37.34,-0.03214100570243639,agree,True,Consumer Discretionary,,31.11,-0.009551098376313294,agree,True,Industrials,,both,0.022589907326123093
+IR,2020-03-12,21.34,-0.06896551724137923,agree,True,Industrials,,21.34,-0.09152830991911443,agree,True,Industrials,,both,-0.0225627926777352
+UAA,2016-10-27,26.49,-0.03532410779315376,agree,True,Consumer Discretionary,,31.4,-0.01288902860735619,agree,True,Consumer Discretionary,,both,0.02243507918579757
+UA,2016-10-27,31.4,-0.01288902860735619,agree,True,Consumer Discretionary,,26.49,-0.03532410779315376,agree,True,Consumer Discretionary,,both,-0.02243507918579757
+JCI,2016-01-20,34.68,-0.0011520737327188613,agree,True,Consumer Discretionary,,29.82,-0.022935779816513735,agree,True,Industrials,,both,-0.021783706083794874
+F,2016-01-27,11.85,-0.021207177814029365,agree,True,Consumer Discretionary,,11.85,-0.0008156606851549286,agree,True,Consumer Discretionary,,both,0.020391517128874437
+UA,2016-05-03,42.73,-0.023090992226794782,agree,True,Consumer Discretionary,,40.12,-0.003724857213806998,agree,True,Consumer Discretionary,,both,0.019366135012987784
+UAA,2016-05-03,40.12,-0.003724857213806998,agree,True,Consumer Discretionary,,42.73,-0.023090992226794782,agree,True,Consumer Discretionary,,both,-0.019366135012987784
+UA,2016-06-28,37.52,0.04454342984409809,agree,True,Consumer Discretionary,,33.9,0.06269592476489039,agree,True,Consumer Discretionary,,both,0.018152494920792295
+UAA,2016-06-28,33.9,0.06269592476489039,agree,True,Consumer Discretionary,,37.52,0.04454342984409809,agree,True,Consumer Discretionary,,both,-0.018152494920792295
+UAA,2016-07-26,37.5,-0.03300670448684895,agree,True,Consumer Discretionary,,41.36,-0.05115852259692599,agree,True,Consumer Discretionary,,both,-0.018151818110077045
+UA,2016-07-26,41.36,-0.05115852259692599,agree,True,Consumer Discretionary,,37.5,-0.03300670448684895,agree,True,Consumer Discretionary,,both,0.018151818110077045
+UA,2016-11-18,30.95,-0.04209223150727337,agree,True,Consumer Discretionary,,23.75,-0.06015037593984962,agree,True,Consumer Discretionary,,both,-0.01805814443257625
+UAA,2016-11-18,23.75,-0.06015037593984962,agree,True,Consumer Discretionary,,30.95,-0.04209223150727337,agree,True,Consumer Discretionary,,both,0.01805814443257625
+UA,2016-07-25,43.59,0.017269544924154,agree,True,Consumer Discretionary,,38.78,0.034685165421558306,agree,True,Consumer Discretionary,,both,0.017415620497404305
+UAA,2016-07-25,38.78,0.034685165421558306,agree,True,Consumer Discretionary,,43.59,0.017269544924154,agree,True,Consumer Discretionary,,both,-0.017415620497404305
+JCI,2016-02-02,35.25,0.006855184233076406,agree,True,Consumer Discretionary,,33.75,-0.009683098591549255,agree,True,Industrials,,both,-0.01653828282462566
+JCI,2016-01-15,34.71,-0.014200511218403822,agree,True,Consumer Discretionary,,30.29,0.0023163467902052037,agree,True,Industrials,,both,0.016516858008609026
+UAA,2016-04-22,45.06,-0.014651213645309302,agree,True,Consumer Discretionary,,46.99,0.0012784998934582958,agree,True,Consumer Discretionary,,both,0.015929713538767598
+UA,2016-04-22,46.99,0.0012784998934582958,agree,True,Consumer Discretionary,,45.06,-0.014651213645309302,agree,True,Consumer Discretionary,,both,-0.015929713538767598
+JCI,2016-04-20,39.73,0.013520408163265163,agree,True,Consumer Discretionary,,36.66,-0.0019057990743261977,agree,True,Industrials,,both,-0.01542620723759136
+UAA,2016-11-02,25.35,-0.0062720501764014225,agree,True,Consumer Discretionary,,30.79,0.008846657929226787,agree,True,Consumer Discretionary,,both,0.015118708105628209
+UA,2016-11-02,30.79,0.008846657929226787,agree,True,Consumer Discretionary,,25.35,-0.0062720501764014225,agree,True,Consumer Discretionary,,both,-0.015118708105628209
+JCI,2016-02-01,35.01,-0.02397546696403674,agree,True,Consumer Discretionary,,34.08,-0.00901424832800235,agree,True,Industrials,,both,0.01496121863603439
+JCI,2016-01-07,35.84,-0.04017139796464919,agree,True,Consumer Discretionary,,30.32,-0.0253937640630022,agree,True,Industrials,,both,0.014777633901646992
+UAA,2016-11-03,25.3,-0.0019723865877712132,agree,True,Consumer Discretionary,,30.3,-0.0159142578759337,agree,True,Consumer Discretionary,,both,-0.013941871288162488
+UA,2016-11-03,30.3,-0.0159142578759337,agree,True,Consumer Discretionary,,25.3,-0.0019723865877712132,agree,True,Consumer Discretionary,,both,0.013941871288162488
+UA,2016-08-16,42.33,0.0021306818181816567,agree,True,Consumer Discretionary,,38.65,0.016035751840168144,agree,True,Consumer Discretionary,,both,0.013905070021986488
+UAA,2016-08-16,38.65,0.016035751840168144,agree,True,Consumer Discretionary,,42.33,0.0021306818181816567,agree,True,Consumer Discretionary,,both,-0.013905070021986488
+DHR,2016-07-05,80.4,0.03643080531665377,agree,True,Industrials,,80.4,0.023260359655981278,spinoff_own_child_priced,True,Industrials,,both,-0.013170445660672492
+JCI,2016-04-21,41.58,0.0465643090863328,agree,True,Consumer Discretionary,,38.84,0.05946535733769798,agree,True,Industrials,,both,0.012901048251365177
+UA,2016-11-09,31.59,0.005410566518141202,agree,True,Consumer Discretionary,,25.9,-0.007282483710233878,agree,True,Consumer Discretionary,,both,-0.01269305022837508
+UAA,2016-11-09,25.9,-0.007282483710233878,agree,True,Consumer Discretionary,,31.59,0.005410566518141202,agree,True,Consumer Discretionary,,both,0.01269305022837508
+JCI,2016-07-22,46.14,0.013397759718866586,agree,True,Consumer Discretionary,,45.76,0.026008968609865457,agree,True,Industrials,,both,0.01261120889099887
+UA,2016-11-25,30.6,-0.003581895148160208,agree,True,Consumer Discretionary,,24.14,0.008775595486836707,agree,True,Consumer Discretionary,,both,0.012357490634996915
+UAA,2016-11-25,24.14,0.008775595486836707,agree,True,Consumer Discretionary,,30.6,-0.003581895148160208,agree,True,Consumer Discretionary,,both,-0.012357490634996915
+UAA,2016-07-19,36.95,-0.006720430107526876,agree,True,Consumer Discretionary,,41.92,0.0055169105301031696,agree,True,Consumer Discretionary,,both,0.012237340637630045
+UA,2016-07-19,41.92,0.0055169105301031696,agree,True,Consumer Discretionary,,36.95,-0.006720430107526876,agree,True,Consumer Discretionary,,both,-0.012237340637630045
+JCI,2016-01-08,35.35,-0.013671875,agree,True,Consumer Discretionary,,30.27,-0.0016490765171504052,agree,True,Industrials,,both,0.012022798482849595
+UA,2016-12-01,30.47,-0.010714285714285787,agree,True,Consumer Discretionary,,25.2,-0.022498060512024853,agree,True,Consumer Discretionary,,both,-0.011783774797739066
+UAA,2016-12-01,25.2,-0.022498060512024853,agree,True,Consumer Discretionary,,30.47,-0.010714285714285787,agree,True,Consumer Discretionary,,both,0.011783774797739066
+JCI,2016-02-04,36.44,0.02359550561797752,agree,True,Consumer Discretionary,,34.7,0.01225204200700114,agree,True,Industrials,,both,-0.011343463610976379
+JCI,2016-03-15,37.66,0.0015957446808509967,agree,True,Consumer Discretionary,,36.09,-0.00960482985729949,agree,True,Industrials,,both,-0.011200574538150487
+UA,2016-11-10,31.57,-0.0006331117442228695,agree,True,Consumer Discretionary,,25.61,-0.01119691119691113,agree,True,Consumer Discretionary,,both,-0.01056379945268826
+UAA,2016-11-10,25.61,-0.01119691119691113,agree,True,Consumer Discretionary,,31.57,-0.0006331117442228695,agree,True,Consumer Discretionary,,both,0.01056379945268826
+JCI,2016-01-21,35.24,0.016147635524798254,agree,True,Consumer Discretionary,,29.99,0.0057008718980549045,agree,True,Industrials,,both,-0.01044676362674335
+UAA,2016-04-26,43.95,-0.007004066877541737,agree,True,Consumer Discretionary,,46.75,0.0034342133505043115,agree,True,Consumer Discretionary,,both,0.010438280228046048
+UA,2016-04-26,46.75,0.0034342133505043115,agree,True,Consumer Discretionary,,43.95,-0.007004066877541737,agree,True,Consumer Discretionary,,both,-0.010438280228046048
+UAA,2016-07-13,37.22,-0.01716398204383418,agree,True,Consumer Discretionary,,41.51,-0.006937799043062132,agree,True,Consumer Discretionary,,both,0.010226183000772049
+UA,2016-07-13,41.51,-0.006937799043062132,agree,True,Consumer Discretionary,,37.22,-0.01716398204383418,agree,True,Consumer Discretionary,,both,-0.010226183000772049
+JCI,2016-07-01,44.1,-0.0036150022593763875,agree,True,Consumer Discretionary,,42.88,0.00657276995305156,agree,True,Industrials,,both,0.010187772212427948
+MOS,2019-08-13,20.61,-0.01740166865315862,agree,True,Materials,,20.61,-0.007225433526011682,close_fixed_auction,True,Materials,,both,0.010176235127146938
+UA,2016-11-22,30.83,-0.0012957563977973319,agree,True,Consumer Discretionary,,24.01,0.008823529411764675,agree,True,Consumer Discretionary,,both,0.010119285809562006
+UAA,2016-11-22,24.01,0.008823529411764675,agree,True,Consumer Discretionary,,30.83,-0.0012957563977973319,agree,True,Consumer Discretionary,,both,-0.010119285809562006
+UAA,2016-07-20,36.79,-0.004330175913396572,agree,True,Consumer Discretionary,,42.16,0.005725190839694472,agree,True,Consumer Discretionary,,both,0.010055366753091044
+UA,2016-07-20,42.16,0.005725190839694472,agree,True,Consumer Discretionary,,36.79,-0.004330175913396572,agree,True,Consumer Discretionary,,both,-0.010055366753091044
+JCI,2016-04-29,41.4,-0.012404580152671874,agree,True,Consumer Discretionary,,38.52,-0.022335025380710527,agree,True,Industrials,,both,-0.009930445228038653
+UA,2016-04-29,43.94,-0.016121809225257522,agree,True,Consumer Discretionary,,40.8,-0.026020529959417615,agree,True,Consumer Discretionary,,both,-0.009898720734160094
+UAA,2016-04-29,40.8,-0.026020529959417615,agree,True,Consumer Discretionary,,43.94,-0.016121809225257522,agree,True,Consumer Discretionary,,both,0.009898720734160094
+JCI,2016-01-22,35.6,0.010215664018161208,agree,True,Consumer Discretionary,,30.59,0.020006668889629875,agree,True,Industrials,,both,0.009791004871468667
+JCI,2016-06-28,42.47,0.027582869586256997,agree,True,Consumer Discretionary,,40.94,0.017901541521631037,agree,True,Industrials,,both,-0.00968132806462596
+JCI,2016-01-13,34.66,-0.034540389972144925,agree,True,Consumer Discretionary,,29.81,-0.02486097481190719,agree,True,Industrials,,both,0.009679415160237737
+NCLH,2019-08-13,50.44,0.021880064829821633,agree,True,Consumer Discretionary,,50.44,0.012241621513144674,close_fixed_auction,True,Consumer Discretionary,,both,-0.009638443316676959
+EBAY,2018-09-28,33.34,0.0,agree,True,Information Technology,,33.02,-0.00959808038392318,close_fixed_auction,True,Information Technology,,both,-0.00959808038392318
+JCI,2016-05-11,41.0,-0.004371053909664857,agree,True,Consumer Discretionary,,38.48,0.005224660397074032,agree,True,Industrials,,both,0.00959571430673889
+MOS,2019-08-12,20.975,-0.07190265486725667,agree,True,Materials,,20.76,-0.0814159292035398,close_fixed_auction,True,Materials,,both,-0.009513274336283128
+NCLH,2019-08-12,49.36,-0.006041079339508593,agree,True,Consumer Discretionary,,49.83,0.003423278292388199,close_fixed_auction,True,Consumer Discretionary,,both,0.009464357631896791
+EBAY,2018-10-01,32.51,-0.024895020995800987,agree,True,Consumer Discretionary,,32.51,-0.015445184736523454,close_fixed_auction,True,Consumer Discretionary,,both,0.009449836259277533
+JCI,2016-02-12,34.81,0.01753873136509787,agree,True,Consumer Discretionary,,33.52,0.00812030075187975,agree,True,Industrials,,both,-0.00941843061321812
+JCI,2016-02-22,35.83,0.02723623853210988,agree,True,Consumer Discretionary,,34.17,0.01787310098302064,agree,True,Industrials,,both,-0.00936313754908924
+JCI,2016-03-08,36.76,-0.024157154234138667,agree,True,Consumer Discretionary,,35.79,-0.014863748967795187,agree,True,Industrials,,both,0.00929340526634348
+LEN,2025-01-21,133.14,0.02744342802118438,spinoff_alpaca_provisional,True,Consumer Discretionary,,133.14,0.018157411332485385,spinoff_own_child_priced,True,Consumer Discretionary,,both,-0.009286016688698995
+UA,2016-04-25,46.59,-0.008512449457331317,agree,True,Consumer Discretionary,,44.26,-0.017754105636928585,agree,True,Consumer Discretionary,,both,-0.009241656179597268
+UAA,2016-04-25,44.26,-0.017754105636928585,agree,True,Consumer Discretionary,,46.59,-0.008512449457331317,agree,True,Consumer Discretionary,,both,0.009241656179597268
+UA,2016-06-24,37.38,-0.024530271398747305,agree,True,Consumer Discretionary,,33.5,-0.033746755119700045,agree,True,Consumer Discretionary,,both,-0.00921648372095274
+UAA,2016-06-24,33.5,-0.033746755119700045,agree,True,Consumer Discretionary,,37.38,-0.024530271398747305,agree,True,Consumer Discretionary,,both,0.00921648372095274
+JCI,2016-01-28,34.66,-0.013378878451466125,agree,True,Consumer Discretionary,,33.48,-0.0041641879833432816,agree,True,Industrials,,both,0.009214690468122844
+UA,2016-05-20,37.89,0.012019230769230838,agree,True,Consumer Discretionary,,35.58,0.02094691535150628,agree,True,Consumer Discretionary,,both,0.008927684582275441
+UAA,2016-05-20,35.58,0.02094691535150628,agree,True,Consumer Discretionary,,37.89,0.012019230769230838,agree,True,Consumer Discretionary,,both,-0.008927684582275441
+COTY,2019-08-13,9.67,-0.02716297786720323,agree,True,Consumer Staples,,9.67,-0.018274111675126825,close_fixed_auction,True,Consumer Staples,,both,0.008888866192076406
+JCI,2016-03-16,38.26,0.01593202336696775,agree,True,Consumer Discretionary,,36.35,0.007204211692989793,agree,True,Industrials,,both,-0.008727811673977959
+JCI,2016-03-07,37.67,-0.007900974453515897,agree,True,Consumer Discretionary,,36.33,0.0008264462809917106,agree,True,Industrials,,both,0.008727420734507607
+UAA,2016-06-27,31.9,-0.047761194029850795,agree,True,Consumer Discretionary,,35.92,-0.03905831995719633,agree,True,Consumer Discretionary,,both,0.008702874072654465
+UA,2016-06-27,35.92,-0.03905831995719633,agree,True,Consumer Discretionary,,31.9,-0.047761194029850795,agree,True,Consumer Discretionary,,both,-0.008702874072654465
+JCI,2016-02-24,35.77,0.008457851705666819,agree,True,Consumer Discretionary,,34.4,0.01714961561206385,agree,True,Industrials,,both,0.008691763906397032
+COTY,2019-08-12,9.94,-0.041465766634522616,agree,True,Consumer Staples,,9.85,-0.05014464802314367,close_fixed_auction,True,Consumer Staples,,both,-0.008678881388621051
+UAA,2016-05-12,35.19,-0.0011353959693443105,agree,True,Consumer Discretionary,,37.66,0.0074906367041196464,agree,True,Consumer Discretionary,,both,0.008626032673463957
+UA,2016-05-12,37.66,0.0074906367041196464,agree,True,Consumer Discretionary,,35.19,-0.0011353959693443105,agree,True,Consumer Discretionary,,both,-0.008626032673463957
+UA,2016-08-18,42.06,0.009359251259899226,agree,True,Consumer Discretionary,,37.95,0.0007911392405064444,agree,True,Consumer Discretionary,,both,-0.008568112019392782
+UAA,2016-08-18,37.95,0.0007911392405064444,agree,True,Consumer Discretionary,,42.06,0.009359251259899226,agree,True,Consumer Discretionary,,both,0.008568112019392782
+UAA,2016-11-17,25.27,-0.001974723538704648,agree,True,Consumer Discretionary,,32.31,0.006542056074766434,agree,True,Consumer Discretionary,,both,0.008516779613471082
+UA,2016-11-17,32.31,0.006542056074766434,agree,True,Consumer Discretionary,,25.27,-0.001974723538704648,agree,True,Consumer Discretionary,,both,-0.008516779613471082
+JCI,2016-04-06,38.02,0.0034309844286091185,agree,True,Consumer Discretionary,,35.24,-0.005081874647091977,agree,True,Industrials,,both,-0.008512859075701096
+UA,2016-05-02,43.74,-0.004551661356394954,agree,True,Consumer Discretionary,,40.27,-0.012990196078431215,agree,True,Consumer Discretionary,,both,-0.008438534722036262
+UAA,2016-05-02,40.27,-0.012990196078431215,agree,True,Consumer Discretionary,,43.74,-0.004551661356394954,agree,True,Consumer Discretionary,,both,0.008438534722036262
+JCI,2016-01-27,35.13,-0.002272081794944536,agree,True,Consumer Discretionary,,33.62,-0.01059446733372571,agree,True,Industrials,,both,-0.008322385538781174
+UA,2016-04-19,43.95,0.0054907343857242275,agree,True,Consumer Discretionary,,43.0,0.013672795851013664,agree,True,Consumer Discretionary,,both,0.008182061465289436
+UAA,2016-04-19,43.0,0.013672795851013664,agree,True,Consumer Discretionary,,43.95,0.0054907343857242275,agree,True,Consumer Discretionary,,both,-0.008182061465289436
+JCI,2016-02-29,36.46,-0.014594594594594557,agree,True,Consumer Discretionary,,35.18,-0.006495340299350394,agree,True,Industrials,,both,0.008099254295244163
+JCI,2016-03-28,38.18,-0.0036534446764091566,agree,True,Consumer Discretionary,,36.17,0.004443210219383653,agree,True,Industrials,,both,0.00809665489579281
+UA,2016-11-14,31.17,-0.020427404148334327,agree,True,Consumer Discretionary,,24.88,-0.028504490433424512,agree,True,Consumer Discretionary,,both,-0.008077086285090185
+UAA,2016-11-14,24.88,-0.028504490433424512,agree,True,Consumer Discretionary,,31.17,-0.020427404148334327,agree,True,Consumer Discretionary,,both,0.008077086285090185
+JCI,2016-05-03,40.86,-0.00583941605839422,agree,True,Consumer Discretionary,,37.79,-0.013830897703549061,agree,True,Industrials,,both,-0.007991481645154841
+UA,2016-11-11,31.82,0.007918910357934683,agree,True,Consumer Discretionary,,25.61,0.0,agree,True,Consumer Discretionary,,both,-0.007918910357934683
+UAA,2016-11-11,25.61,0.0,agree,True,Consumer Discretionary,,31.82,0.007918910357934683,agree,True,Consumer Discretionary,,both,0.007918910357934683
+CPRI,2019-08-13,30.35,0.02464550979068192,agree,True,Consumer Discretionary,,30.35,0.01675041876046901,close_fixed_auction,True,Consumer Discretionary,,both,-0.007895091030212908
+AAP,2019-08-13,142.23,0.008294342832837032,agree,True,Consumer Discretionary,,142.23,0.0004924029262802776,close_fixed_auction,True,Consumer Discretionary,,both,-0.007801939906556754
+ALK,2019-08-13,61.17,-0.0073833671399593515,agree,True,Industrials,,61.17,-0.015134438898728009,close_fixed_auction,True,Industrials,,both,-0.007751071758768657
+UA,2016-10-19,38.82,0.013577023498694496,agree,True,Consumer Discretionary,,34.02,0.021314920444311047,agree,True,Consumer Discretionary,,both,0.007737896945616551
+UAA,2016-10-19,34.02,0.021314920444311047,agree,True,Consumer Discretionary,,38.82,0.013577023498694496,agree,True,Consumer Discretionary,,both,-0.007737896945616551
+JCI,2016-01-29,35.87,0.034910559723023704,agree,True,Consumer Discretionary,,34.39,0.027180406212664376,agree,True,Industrials,,both,-0.007730153510359328
+UA,2016-11-29,30.9,-0.008662175168431263,agree,True,Consumer Discretionary,,25.86,-0.0163560289083301,agree,True,Consumer Discretionary,,both,-0.007693853739898837
+UAA,2016-11-29,25.86,-0.0163560289083301,agree,True,Consumer Discretionary,,30.9,-0.008662175168431263,agree,True,Consumer Discretionary,,both,0.007693853739898837
+AAP,2019-08-12,141.06,-0.02265641238827698,agree,True,Consumer Discretionary,,142.16,-0.01503498926072211,close_fixed_auction,True,Consumer Discretionary,,both,0.007621423127554872
+ALK,2019-08-12,61.625,-0.03605506022211791,agree,True,Industrials,,62.11,-0.028468637572344746,close_fixed_auction,True,Industrials,,both,0.007586422649773161
+UAA,2016-09-20,33.46,-0.010937038131835553,agree,True,Consumer Discretionary,,38.61,-0.003355704697986628,agree,True,Consumer Discretionary,,both,0.007581333433848925
+UA,2016-09-20,38.61,-0.003355704697986628,agree,True,Consumer Discretionary,,33.46,-0.010937038131835553,agree,True,Consumer Discretionary,,both,-0.007581333433848925
+JCI,2016-04-19,39.2,0.0015329586101175963,agree,True,Consumer Discretionary,,36.73,-0.005953991880920273,agree,True,Industrials,,both,-0.007486950491037869
+BKNG,2018-10-01,1989.21,0.010089674713355867,agree,True,Consumer Discretionary,,1989.21,0.002625856457783904,close_fixed_auction,True,Consumer Discretionary,,both,-0.0074638182555719634
+BKNG,2018-09-28,1969.34,0.0,agree,True,Consumer Discretionary,,1984.0003,0.007444270669361375,close_fixed_auction,True,Consumer Discretionary,,both,0.007444270669361375
+LUMN,2019-08-12,11.12,0.03153988868274582,agree,True,Communication Services,,11.2,0.03896103896103886,close_fixed_auction,True,Communication Services,,both,0.007421150278293043
+CPRI,2019-08-12,29.62,-0.04451612903225799,agree,True,Consumer Discretionary,,29.85,-0.03709677419354829,close_fixed_auction,True,Consumer Discretionary,,both,0.007419354838709702
+UA,2016-10-05,38.41,-0.0020784619381658542,agree,True,Consumer Discretionary,,33.38,-0.00949554896142435,agree,True,Consumer Discretionary,,both,-0.007417087023258495
+UAA,2016-10-05,33.38,-0.00949554896142435,agree,True,Consumer Discretionary,,38.41,-0.0020784619381658542,agree,True,Consumer Discretionary,,both,0.007417087023258495
+JCI,2016-04-05,37.89,-0.02244582043343646,agree,True,Consumer Discretionary,,35.42,-0.029854834291974663,agree,True,Industrials,,both,-0.007409013858538205
+UAA,2016-05-11,35.23,-0.03611491108071141,agree,True,Consumer Discretionary,,37.38,-0.04350051177072656,agree,True,Consumer Discretionary,,both,-0.007385600690015148
+UA,2016-05-11,37.38,-0.04350051177072656,agree,True,Consumer Discretionary,,35.23,-0.03611491108071141,agree,True,Consumer Discretionary,,both,0.007385600690015148
+LUMN,2019-08-13,11.48,0.03237410071942448,agree,True,Communication Services,,11.48,0.025000000000000133,close_fixed_auction,True,Communication Services,,both,-0.007374100719424348
+UA,2016-05-04,39.51,-0.07535689211326935,agree,True,Consumer Discretionary,,37.39,-0.06804586241276167,agree,True,Consumer Discretionary,,both,0.007311029700507676
+UAA,2016-05-04,37.39,-0.06804586241276167,agree,True,Consumer Discretionary,,39.51,-0.07535689211326935,agree,True,Consumer Discretionary,,both,-0.007311029700507676
+JCI,2016-01-19,34.72,0.00028810141169688386,agree,True,Consumer Discretionary,,30.52,0.0075932651039947174,agree,True,Industrials,,both,0.007305163692297834
+UA,2016-10-28,30.94,-0.014649681528662306,agree,True,Consumer Discretionary,,25.91,-0.021895054737636754,agree,True,Consumer Discretionary,,both,-0.007245373208974448
+UAA,2016-10-28,25.91,-0.021895054737636754,agree,True,Consumer Discretionary,,30.94,-0.014649681528662306,agree,True,Consumer Discretionary,,both,0.007245373208974448
+JCI,2016-04-14,39.52,0.001520527116066983,agree,True,Consumer Discretionary,,37.03,0.00871697085262868,agree,True,Industrials,,both,0.007196443736561697
+UA,2016-10-31,31.1,0.005171299288946329,agree,True,Consumer Discretionary,,25.86,-0.001929756850636899,agree,True,Consumer Discretionary,,both,-0.007101056139583228
+UAA,2016-10-31,25.86,-0.001929756850636899,agree,True,Consumer Discretionary,,31.1,0.005171299288946329,agree,True,Consumer Discretionary,,both,0.007101056139583228
+UA,2016-10-20,38.41,-0.010561566202988204,agree,True,Consumer Discretionary,,33.42,-0.01763668430335097,agree,True,Consumer Discretionary,,both,-0.007075118100362765
+UAA,2016-10-20,33.42,-0.01763668430335097,agree,True,Consumer Discretionary,,38.41,-0.010561566202988204,agree,True,Consumer Discretionary,,both,0.007075118100362765
+UAA,2016-09-28,34.37,0.011775095672652336,agree,True,Consumer Discretionary,,39.38,0.004848175554988732,agree,True,Consumer Discretionary,,both,-0.006926920117663604
+UA,2016-09-28,39.38,0.004848175554988732,agree,True,Consumer Discretionary,,34.37,0.011775095672652336,agree,True,Consumer Discretionary,,both,0.006926920117663604
+UAA,2016-10-03,34.05,0.005611340815121046,agree,True,Consumer Discretionary,,38.63,-0.001292657704239808,agree,True,Consumer Discretionary,,both,-0.006903998519360854
+UA,2016-10-03,38.63,-0.001292657704239808,agree,True,Consumer Discretionary,,34.05,0.005611340815121046,agree,True,Consumer Discretionary,,both,0.006903998519360854
+UA,2016-06-13,37.45,-0.02423137050547164,agree,True,Consumer Discretionary,,34.68,-0.031014249790444204,agree,True,Consumer Discretionary,,both,-0.006782879284972565
+UAA,2016-06-13,34.68,-0.031014249790444204,agree,True,Consumer Discretionary,,37.45,-0.02423137050547164,agree,True,Consumer Discretionary,,both,0.006782879284972565
+UA,2016-09-19,38.74,-0.004369056797738247,agree,True,Consumer Discretionary,,33.83,-0.011107863197895473,agree,True,Consumer Discretionary,,both,-0.006738806400157227
+UAA,2016-09-19,33.83,-0.011107863197895473,agree,True,Consumer Discretionary,,38.74,-0.004369056797738247,agree,True,Consumer Discretionary,,both,0.006738806400157227
+UA,2016-10-04,38.49,-0.00362412632668907,agree,True,Consumer Discretionary,,33.7,-0.010279001468428639,agree,True,Consumer Discretionary,,both,-0.006654875141739569
+UAA,2016-10-04,33.7,-0.010279001468428639,agree,True,Consumer Discretionary,,38.49,-0.00362412632668907,agree,True,Consumer Discretionary,,both,0.006654875141739569
+UAA,2016-11-16,25.32,-0.001577287066246047,agree,True,Consumer Discretionary,,32.1,0.0050093926111458575,agree,True,Consumer Discretionary,,both,0.0065866796773919045
+UA,2016-11-16,32.1,0.0050093926111458575,agree,True,Consumer Discretionary,,25.32,-0.001577287066246047,agree,True,Consumer Discretionary,,both,-0.0065866796773919045
+UAA,2016-06-23,34.67,0.010198135198135283,agree,True,Consumer Discretionary,,38.32,0.016715309100557185,agree,True,Consumer Discretionary,,both,0.006517173902421902
+UA,2016-06-23,38.32,0.016715309100557185,agree,True,Consumer Discretionary,,34.67,0.010198135198135283,agree,True,Consumer Discretionary,,both,-0.006517173902421902
+HCA,2019-08-13,127.9,0.02320000000000011,agree,True,Health Care,,127.9,0.016693163751987372,close_fixed_auction,True,Health Care,,both,-0.006506836248012737
+JCI,2016-03-18,38.86,0.0030975735673721694,agree,True,Consumer Discretionary,,36.56,-0.0032715376226826187,agree,True,Industrials,,both,-0.006369111190054788
+JCI,2016-03-10,36.51,-0.009495387954422174,agree,True,Consumer Discretionary,,35.42,-0.01583773270352873,agree,True,Industrials,,both,-0.006342344749106554
+UA,2016-06-02,36.56,0.00855172413793115,agree,True,Consumer Discretionary,,34.22,0.014827995255041415,agree,True,Consumer Discretionary,,both,0.006276271117110266
+UAA,2016-06-02,34.22,0.014827995255041415,agree,True,Consumer Discretionary,,36.56,0.00855172413793115,agree,True,Consumer Discretionary,,both,-0.006276271117110266
+HCA,2019-08-12,125.0,-0.019607843137254943,agree,True,Health Care,,125.8,-0.013333333333333308,close_fixed_auction,True,Health Care,,both,0.006274509803921635
+UA,2016-07-14,41.54,0.0007227174174897488,agree,True,Consumer Discretionary,,37.02,-0.005373455131649552,agree,True,Consumer Discretionary,,both,-0.0060961725491393
+UAA,2016-07-14,37.02,-0.005373455131649552,agree,True,Consumer Discretionary,,41.54,0.0007227174174897488,agree,True,Consumer Discretionary,,both,0.0060961725491393
+UAA,2016-10-12,33.76,0.016561276723878304,agree,True,Consumer Discretionary,,38.52,0.010493179433368471,agree,True,Consumer Discretionary,,both,-0.006068097290509833
+UA,2016-10-12,38.52,0.010493179433368471,agree,True,Consumer Discretionary,,33.76,0.016561276723878304,agree,True,Consumer Discretionary,,both,0.006068097290509833
+UA,2016-09-15,38.56,0.008104575163398797,agree,True,Consumer Discretionary,,33.86,0.0020716188221368004,agree,True,Consumer Discretionary,,both,-0.006032956341261997
+UAA,2016-09-15,33.86,0.0020716188221368004,agree,True,Consumer Discretionary,,38.56,0.008104575163398797,agree,True,Consumer Discretionary,,both,0.006032956341261997
+UAA,2016-08-02,34.39,-0.03126760563380282,agree,True,Consumer Discretionary,,37.97,-0.03727180527383367,agree,True,Consumer Discretionary,,both,-0.0060041996400308495
+UA,2016-08-02,37.97,-0.03727180527383367,agree,True,Consumer Discretionary,,34.39,-0.03126760563380282,agree,True,Consumer Discretionary,,both,0.0060041996400308495
+JCI,2016-05-23,42.74,-0.004425809457255903,agree,True,Consumer Discretionary,,41.19,0.0014587892049597873,agree,True,Industrials,,both,0.00588459866221569
+JCI,2016-05-04,40.6,-0.006363191385217792,agree,True,Consumer Discretionary,,37.33,-0.01217253241598304,agree,True,Industrials,,both,-0.005809341030765247
+ZBH,2019-08-13,138.17,0.003340352915546907,agree,True,Health Care,,138.17,-0.0024546964118113968,close_fixed_auction,True,Health Care,,both,-0.005795049327358304
+ZBH,2019-08-12,137.71,-0.004338081122116977,agree,True,Health Care,,138.51,0.001446027040705511,close_fixed_auction,True,Health Care,,both,0.005784108162822488
+JCI,2016-02-03,35.6,0.009929078014184523,agree,True,Consumer Discretionary,,34.28,0.015703703703703775,agree,True,Industrials,,both,0.005774625689519253
+JCI,2016-03-02,37.52,0.0016017084890549427,agree,True,Consumer Discretionary,,35.87,-0.004164353137146137,agree,True,Industrials,,both,-0.00576606162620108
+UA,2016-07-05,39.2,-0.03042295325253519,agree,True,Consumer Discretionary,,35.51,-0.03610206297502727,agree,True,Consumer Discretionary,,both,-0.005679109722492082
+UAA,2016-07-05,35.51,-0.03610206297502727,agree,True,Consumer Discretionary,,39.2,-0.03042295325253519,agree,True,Consumer Discretionary,,both,0.005679109722492082
+JCI,2016-06-21,44.2,-0.005176682421787038,agree,True,Consumer Discretionary,,43.18,0.0004633920296570615,agree,True,Industrials,,both,0.005640074451444099
+JCI,2016-04-28,41.92,-0.013647058823529346,agree,True,Consumer Discretionary,,39.4,-0.00805639476334341,agree,True,Industrials,,both,0.005590664060185935
+UA,2016-04-20,43.95,0.0,agree,True,Consumer Discretionary,,42.76,-0.005581395348837281,agree,True,Consumer Discretionary,,both,-0.005581395348837281
+UAA,2016-04-20,42.76,-0.005581395348837281,agree,True,Consumer Discretionary,,43.95,0.0,agree,True,Consumer Discretionary,,both,0.005581395348837281
+UA,2016-10-25,32.89,-0.1321899736147757,agree,True,Consumer Discretionary,,28.37,-0.13768996960486313,agree,True,Consumer Discretionary,,both,-0.005499995990087436
+UAA,2016-10-25,28.37,-0.13768996960486313,agree,True,Consumer Discretionary,,32.89,-0.1321899736147757,agree,True,Consumer Discretionary,,both,0.005499995990087436
+HAL,2019-08-13,19.48,0.009065009065009066,agree,True,Energy,,19.48,0.003606388459556964,close_fixed_auction,True,Energy,,both,-0.0054586206054521025
+UAA,2016-06-20,34.77,0.018453427065026506,agree,True,Consumer Discretionary,,38.11,0.023911875335840937,agree,True,Consumer Discretionary,,both,0.005458448270814431
+UA,2016-06-20,38.11,0.023911875335840937,agree,True,Consumer Discretionary,,34.77,0.018453427065026506,agree,True,Consumer Discretionary,,both,-0.005458448270814431
+UAA,2016-11-15,25.36,0.019292604501607746,agree,True,Consumer Discretionary,,31.94,0.024703240295155693,agree,True,Consumer Discretionary,,both,0.0054106357935479465
+UA,2016-11-15,31.94,0.024703240295155693,agree,True,Consumer Discretionary,,25.36,0.019292604501607746,agree,True,Consumer Discretionary,,both,-0.0054106357935479465
+JCI,2016-01-12,35.9,0.014984450098953994,agree,True,Consumer Discretionary,,30.57,0.009577278731836225,agree,True,Industrials,,both,-0.005407171367117769
+IRM,2019-08-12,30.925,0.01128188358404203,agree,True,Real Estate,,31.09,0.016677567037279406,close_fixed_auction,True,Real Estate,,both,0.0053956834532373765
+JCI,2016-05-19,42.33,-0.0016509433962264008,agree,True,Consumer Discretionary,,40.35,0.003731343283582156,agree,True,Industrials,,both,0.005382286679808557
+CSCO,2020-05-29,47.5695,0.043305186972255605,agree,True,Information Technology,,47.8148,0.048685162846803465,close_fixed_auction,True,Information Technology,,both,0.00537997587454786
+UAA,2016-05-19,34.85,0.018410286382232632,agree,True,Consumer Discretionary,,37.44,0.0237899917965545,agree,True,Consumer Discretionary,,both,0.005379705414321867
+UA,2016-05-19,37.44,0.0237899917965545,agree,True,Consumer Discretionary,,34.85,0.018410286382232632,agree,True,Consumer Discretionary,,both,-0.005379705414321867
+HAL,2019-08-12,19.305,-0.011014344262295084,agree,True,Energy,,19.41,-0.00563524590163933,close_fixed_auction,True,Energy,,both,0.005379098360655754
+UA,2016-08-25,42.23,-0.021320973348783356,agree,True,Consumer Discretionary,,38.26,-0.015946502057613277,agree,True,Consumer Discretionary,,both,0.00537447129117008
+UAA,2016-08-25,38.26,-0.015946502057613277,agree,True,Consumer Discretionary,,42.23,-0.021320973348783356,agree,True,Consumer Discretionary,,both,-0.00537447129117008
+JCI,2016-05-10,41.18,0.010552147239263787,agree,True,Consumer Discretionary,,38.28,0.015923566878981,agree,True,Industrials,,both,0.005371419639717212
+ANET,2019-08-13,230.82,0.03363037929335899,agree,True,Information Technology,,230.82,0.028288858199313927,close_fixed_auction,True,Information Technology,,both,-0.005341521094045065
+JCI,2016-06-17,44.23,-0.0004519774011300104,agree,True,Consumer Discretionary,,42.99,-0.005781683626271961,agree,True,Industrials,,both,-0.00532970622514195
+IRM,2019-08-13,30.98,0.0017784963621665373,agree,True,Real Estate,,30.98,-0.0035381151495658125,close_fixed_auction,True,Real Estate,,both,-0.00531661151173235
+JCI,2016-08-03,45.12,0.003979659518019041,agree,True,Consumer Discretionary,,44.95,-0.0013330371028659194,agree,True,Industrials,,both,-0.00531269662088496
+JCI,2016-04-08,38.43,0.015860428231562196,agree,True,Consumer Discretionary,,35.42,0.010556348074179933,agree,True,Industrials,,both,-0.005304080157382263
+FSLR,2017-03-15,32.83,0.02369816027439975,agree,True,Information Technology,,33.0,0.028999064546304965,close_fixed_auction,True,Information Technology,,both,0.005300904271905216
+REGN,2018-02-02,346.04,0.0006940427993060716,agree,True,Health Care,,347.87,0.005986119144013813,close_fixed_auction,True,Health Care,,both,0.005292076344707741
+EOG,2019-08-13,78.52,0.002425635133409987,agree,True,Energy,,78.52,0.007700205338808885,close_fixed_auction,True,Energy,,both,0.0052745702053988985
+WAB,2019-08-12,68.55,-0.003199069361640272,agree,True,Industrials,,68.19,-0.008433910135233313,close_fixed_auction,True,Industrials,,both,-0.005234840773593041
+ZTS,2019-08-13,124.7,0.011190398962050097,agree,True,Health Care,,124.7,0.005969667634720954,close_fixed_auction,True,Health Care,,both,-0.005220731327329142
+FSLR,2017-03-16,32.98,0.0045689917758147125,agree,True,Information Technology,,32.98,-0.000606060606060721,close_fixed_auction,True,Information Technology,,both,-0.0051750523818754335
+WAB,2019-08-13,67.08,-0.02144420131291025,agree,True,Industrials,,67.08,-0.01627804663440391,close_fixed_auction,True,Industrials,,both,0.005166154678506341
+EOG,2019-08-12,78.33,-0.013103187602368727,agree,True,Energy,,77.92,-0.01826886733022559,close_fixed_auction,True,Energy,,both,-0.0051656797278568645
+UA,2016-05-25,38.31,0.0023547880690739653,agree,True,Consumer Discretionary,,35.48,-0.0028105677346824676,agree,True,Consumer Discretionary,,both,-0.005165355803756433
+UAA,2016-05-25,35.48,-0.0028105677346824676,agree,True,Consumer Discretionary,,38.31,0.0023547880690739653,agree,True,Consumer Discretionary,,both,0.005165355803756433
+JCI,2016-05-20,42.93,0.014174344436569841,agree,True,Consumer Discretionary,,41.13,0.019330855018587334,agree,True,Industrials,,both,0.005156510582017493
+JCI,2016-02-11,34.21,-0.019770773638968397,agree,True,Consumer Discretionary,,33.25,-0.024926686217008887,agree,True,Industrials,,both,-0.005155912578040489
+ZTS,2019-08-12,123.32,-0.013992164387942707,agree,True,Health Care,,123.96,-0.008875029983209437,close_fixed_auction,True,Health Care,,both,0.00511713440473327
+UA,2016-11-01,30.52,-0.01864951768488754,agree,True,Consumer Discretionary,,25.51,-0.013534416086620205,agree,True,Consumer Discretionary,,both,0.005115101598267335
+UAA,2016-11-01,25.51,-0.013534416086620205,agree,True,Consumer Discretionary,,30.52,-0.01864951768488754,agree,True,Consumer Discretionary,,both,-0.005115101598267335
+JCI,2016-04-18,39.14,-0.0007658922644881994,agree,True,Consumer Discretionary,,36.95,0.004349007882576972,agree,True,Industrials,,both,0.005114900147065171
+JCI,2016-04-12,38.71,0.004150453955901412,agree,True,Consumer Discretionary,,35.97,0.0092592592592593,agree,True,Industrials,,both,0.005108805303357888
+UAA,2016-08-01,35.5,-0.0056022408963586345,agree,True,Consumer Discretionary,,39.44,-0.0005068423720223647,agree,True,Consumer Discretionary,,both,0.00509539852433627
+UA,2016-08-01,39.44,-0.0005068423720223647,agree,True,Consumer Discretionary,,35.5,-0.0056022408963586345,agree,True,Consumer Discretionary,,both,-0.00509539852433627
+ANET,2019-08-12,223.31,-0.023696060857779866,agree,True,Information Technology,,224.47,-0.018624579198181168,close_fixed_auction,True,Information Technology,,both,0.005071481659598698
+JCI,2016-04-26,42.21,0.012715930902111428,agree,True,Consumer Discretionary,,39.44,0.007664793050587537,agree,True,Industrials,,both,-0.00505113785152389
+REGN,2018-02-05,331.98,-0.040631140908565455,agree,True,Health Care,,331.98,-0.04567798315462668,close_fixed_auction,True,Health Care,,both,-0.005046842246061223
+JCI,2016-03-09,36.86,0.010609357997823698,agree,True,Consumer Discretionary,,35.99,0.0055881531153954,agree,True,Industrials,,both,-0.005021204882428298
+JCI,2016-06-10,44.46,-0.009578970817553989,agree,True,Consumer Discretionary,,43.49,-0.004577706569008799,agree,True,Industrials,,both,0.00500126424854519
+CSCO,2020-06-01,46.3,-0.026687268102460582,agree,True,Information Technology,,46.3,-0.03168056752302639,close_fixed_auction,True,Information Technology,,both,-0.004993299420565811
+JCI,2016-05-16,42.59,0.04361676059789277,agree,True,Consumer Discretionary,,40.23,0.048475371383893684,agree,True,Industrials,,both,0.0048586107860009164
+JCI,2016-08-26,43.89,-0.004761904761904745,agree,True,Consumer Discretionary,,43.7,-0.009519492293744158,agree,True,Industrials,,both,-0.004757587531839413
+UAA,2016-05-23,34.83,-0.021079258010118007,agree,True,Consumer Discretionary,,37.27,-0.016363156505674215,agree,True,Consumer Discretionary,,both,0.004716101504443793
+UA,2016-05-23,37.27,-0.016363156505674215,agree,True,Consumer Discretionary,,34.83,-0.021079258010118007,agree,True,Consumer Discretionary,,both,-0.004716101504443793
+UA,2016-08-04,38.95,0.0010280133641737965,agree,True,Consumer Discretionary,,35.14,-0.003685851998865952,agree,True,Consumer Discretionary,,both,-0.004713865363039749
+UAA,2016-08-04,35.14,-0.003685851998865952,agree,True,Consumer Discretionary,,38.95,0.0010280133641737965,agree,True,Consumer Discretionary,,both,0.004713865363039749
+UA,2016-11-21,30.87,-0.0025848142164781596,agree,True,Consumer Discretionary,,23.8,0.002105263157894832,agree,True,Consumer Discretionary,,both,0.004690077374372992
+UAA,2016-11-21,23.8,0.002105263157894832,agree,True,Consumer Discretionary,,30.87,-0.0025848142164781596,agree,True,Consumer Discretionary,,both,-0.004690077374372992
+JCI,2016-04-25,41.68,-0.005962318149296486,agree,True,Consumer Discretionary,,39.14,-0.001275835672365333,agree,True,Industrials,,both,0.004686482476931153
+JCI,2016-07-28,45.71,-0.011889321227842586,agree,True,Consumer Discretionary,,45.41,-0.007214691735898726,agree,True,Industrials,,both,0.00467462949194386
+UAA,2016-04-18,42.42,0.010000000000000009,agree,True,Consumer Discretionary,,43.71,0.014623955431754876,agree,True,Consumer Discretionary,,both,0.004623955431754867
+UA,2016-04-18,43.71,0.014623955431754876,agree,True,Consumer Discretionary,,42.42,0.010000000000000009,agree,True,Consumer Discretionary,,both,-0.004623955431754867
+UAA,2016-07-01,36.84,0.012087912087912267,agree,True,Consumer Discretionary,,40.43,0.007475703962122937,agree,True,Consumer Discretionary,,both,-0.00461220812578933
+UA,2016-07-01,40.43,0.007475703962122937,agree,True,Consumer Discretionary,,36.84,0.012087912087912267,agree,True,Consumer Discretionary,,both,0.00461220812578933
+UA,2016-06-15,37.76,0.015326700726001619,agree,True,Consumer Discretionary,,34.77,0.010755813953488458,agree,True,Consumer Discretionary,,both,-0.004570886772513161
+UAA,2016-06-15,34.77,0.010755813953488458,agree,True,Consumer Discretionary,,37.76,0.015326700726001619,agree,True,Consumer Discretionary,,both,0.004570886772513161
+UAA,2016-07-06,36.26,0.021120811039143872,agree,True,Consumer Discretionary,,39.85,0.01658163265306123,agree,True,Consumer Discretionary,,both,-0.004539178386082643
+UA,2016-07-06,39.85,0.01658163265306123,agree,True,Consumer Discretionary,,36.26,0.021120811039143872,agree,True,Consumer Discretionary,,both,0.004539178386082643
+UA,2016-09-09,38.36,-0.025158831003812,agree,True,Consumer Discretionary,,34.01,-0.029671897289586302,agree,True,Consumer Discretionary,,both,-0.004513066285774303
+UAA,2016-09-09,34.01,-0.029671897289586302,agree,True,Consumer Discretionary,,38.36,-0.025158831003812,agree,True,Consumer Discretionary,,both,0.004513066285774303
+JCI,2016-02-25,36.43,0.018451216102879364,agree,True,Consumer Discretionary,,34.88,0.013953488372093092,agree,True,Industrials,,both,-0.004497727730786272
+UAA,2016-09-06,34.76,0.005205320994794649,agree,True,Consumer Discretionary,,38.93,0.009595435684647269,agree,True,Consumer Discretionary,,both,0.00439011468985262
+UA,2016-09-06,38.93,0.009595435684647269,agree,True,Consumer Discretionary,,34.76,0.005205320994794649,agree,True,Consumer Discretionary,,both,-0.00439011468985262
+JCI,2016-07-21,45.53,0.027301444043321244,agree,True,Consumer Discretionary,,44.6,0.03169095535507771,agree,True,Industrials,,both,0.004389511311756467
+JCI,2016-05-18,42.4,-0.0023529411764706687,agree,True,Consumer Discretionary,,40.2,0.001994017946161719,agree,True,Industrials,,both,0.004346959122632388
+UAA,2016-09-22,34.7,0.011661807580175099,agree,True,Consumer Discretionary,,39.9,0.007321383489018007,agree,True,Consumer Discretionary,,both,-0.004340424091157091
+UA,2016-09-22,39.9,0.007321383489018007,agree,True,Consumer Discretionary,,34.7,0.011661807580175099,agree,True,Consumer Discretionary,,both,0.004340424091157091
+UAA,2016-11-04,25.61,0.0122529644268774,agree,True,Consumer Discretionary,,30.8,0.01650165016501659,agree,True,Consumer Discretionary,,both,0.004248685738139191
+UA,2016-11-04,30.8,0.01650165016501659,agree,True,Consumer Discretionary,,25.61,0.0122529644268774,agree,True,Consumer Discretionary,,both,-0.004248685738139191
+UAA,2016-06-06,34.4,0.007025761124121788,agree,True,Consumer Discretionary,,36.81,0.011263736263736446,agree,True,Consumer Discretionary,,both,0.004237975139614658
+UA,2016-06-06,36.81,0.011263736263736446,agree,True,Consumer Discretionary,,34.4,0.007025761124121788,agree,True,Consumer Discretionary,,both,-0.004237975139614658
+UA,2016-08-26,42.12,-0.0026047833293866285,agree,True,Consumer Discretionary,,38.0,-0.006795608991113422,agree,True,Consumer Discretionary,,both,-0.004190825661726794
+UAA,2016-08-26,38.0,-0.006795608991113422,agree,True,Consumer Discretionary,,42.12,-0.0026047833293866285,agree,True,Consumer Discretionary,,both,0.004190825661726794
+JCI,2016-02-17,36.11,0.017756482525366435,agree,True,Consumer Discretionary,,34.95,0.021929824561403466,agree,True,Industrials,,both,0.004173342036037031
+UA,2016-05-17,36.89,-0.006196120689655138,agree,True,Consumer Discretionary,,34.47,-0.002026635784597608,agree,True,Consumer Discretionary,,both,0.00416948490505753
+UAA,2016-05-17,34.47,-0.002026635784597608,agree,True,Consumer Discretionary,,36.89,-0.006196120689655138,agree,True,Consumer Discretionary,,both,-0.00416948490505753
+JCI,2016-08-01,45.92,0.0,agree,True,Consumer Discretionary,,45.76,0.004169409699363635,agree,True,Industrials,,both,0.004169409699363635
+JCI,2016-05-06,40.79,0.007160493827160552,agree,True,Consumer Discretionary,,37.66,0.011278195488721554,agree,True,Industrials,,both,0.004117701661561002
+JCI,2016-07-18,44.12,0.00318326512050926,agree,True,Consumer Discretionary,,43.15,-0.000926140310256951,agree,True,Industrials,,both,-0.004109405430766211
+UAA,2016-05-16,34.54,-0.004897723998847692,agree,True,Consumer Discretionary,,37.12,-0.0008075370121131131,agree,True,Consumer Discretionary,,both,0.004090186986734579
+UA,2016-05-16,37.12,-0.0008075370121131131,agree,True,Consumer Discretionary,,34.54,-0.004897723998847692,agree,True,Consumer Discretionary,,both,-0.004090186986734579
+UAA,2016-06-30,36.4,0.013645224171540127,agree,True,Consumer Discretionary,,40.13,0.009559748427673043,agree,True,Consumer Discretionary,,both,-0.004085475743867084
+UA,2016-06-30,40.13,0.009559748427673043,agree,True,Consumer Discretionary,,36.4,0.013645224171540127,agree,True,Consumer Discretionary,,both,0.004085475743867084
+JCI,2016-09-01,45.04,0.02643573381950759,agree,True,Consumer Discretionary,,45.01,0.03044871794871784,agree,True,Industrials,,both,0.004012984129210251
+JCI,2016-02-19,34.88,-0.022969187675070057,agree,True,Consumer Discretionary,,33.57,-0.026956521739130435,agree,True,Industrials,,both,-0.003987334064060377
+UA,2016-05-24,38.22,0.02548966997585178,agree,True,Consumer Discretionary,,35.58,0.021533161068044704,agree,True,Consumer Discretionary,,both,-0.003956508907807077
+UAA,2016-05-24,35.58,0.021533161068044704,agree,True,Consumer Discretionary,,38.22,0.02548966997585178,agree,True,Consumer Discretionary,,both,0.003956508907807077
+JCI,2016-08-31,43.88,-0.0034067681126503935,agree,True,Consumer Discretionary,,43.68,-0.0072727272727273196,agree,True,Industrials,,both,-0.003865959160076926
+JCI,2016-05-13,40.81,-0.012342691190706634,agree,True,Consumer Discretionary,,38.37,-0.00852713178294584,agree,True,Industrials,,both,0.0038155594077607935
+JCI,2016-09-02,45.45,0.009103019538188262,agree,True,Consumer Discretionary,,45.59,0.012886025327704997,agree,True,Industrials,,both,0.0037830057895167357
+UAA,2016-04-15,42.0,-0.005446365143263021,agree,True,Consumer Discretionary,,43.08,-0.009199632014719406,agree,True,Consumer Discretionary,,both,-0.0037532668714563844
+UA,2016-04-15,43.08,-0.009199632014719406,agree,True,Consumer Discretionary,,42.0,-0.005446365143263021,agree,True,Consumer Discretionary,,both,0.0037532668714563844
+JCI,2016-03-30,38.88,0.016470588235294237,agree,True,Consumer Discretionary,,36.62,0.012721238938053103,agree,True,Industrials,,both,-0.0037493492972411335
+JCI,2016-08-29,44.31,0.009569377990430672,agree,True,Consumer Discretionary,,44.28,0.01327231121281458,agree,True,Industrials,,both,0.0037029332223839084
+JCI,2016-02-10,34.9,-0.012170959524483438,agree,True,Consumer Discretionary,,34.1,-0.015873015873015817,agree,True,Industrials,,both,-0.0037020563485323787
+JCI,2016-06-13,44.43,-0.0006747638326586314,agree,True,Consumer Discretionary,,43.3,-0.004368820418487074,agree,True,Industrials,,both,-0.0036940565858284424
+UA,2016-09-27,39.19,0.015284974093264125,agree,True,Consumer Discretionary,,33.97,0.011614055985705862,agree,True,Consumer Discretionary,,both,-0.003670918107558263
+UAA,2016-09-27,33.97,0.011614055985705862,agree,True,Consumer Discretionary,,39.19,0.015284974093264125,agree,True,Consumer Discretionary,,both,0.003670918107558263
+JCI,2016-06-24,42.73,-0.0502333851967105,agree,True,Consumer Discretionary,,41.6,-0.05390038662724583,agree,True,Industrials,,both,-0.0036670014305353327
+JCI,2016-08-23,45.06,0.013951395139514045,agree,True,Consumer Discretionary,,45.12,0.017591339648173054,agree,True,Industrials,,both,0.00363994450865901
+JCI,2016-03-01,37.46,0.027427317608337942,agree,True,Consumer Discretionary,,36.02,0.023877202956225307,agree,True,Industrials,,both,-0.0035501146521126348
+JCI,2016-07-11,43.88,0.0009124087591241281,agree,True,Consumer Discretionary,,42.96,0.00444236614449367,agree,True,Industrials,,both,0.003529957385369542
+JCI,2016-08-24,44.27,-0.01753217931646689,agree,True,Consumer Discretionary,,44.17,-0.021054964539007015,agree,True,Industrials,,both,-0.0035227852225401257
+UAA,2016-06-01,33.72,-0.0357449242207607,agree,True,Consumer Discretionary,,36.25,-0.039226080042406464,agree,True,Consumer Discretionary,,both,-0.003481155821645765
+UA,2016-06-01,36.25,-0.039226080042406464,agree,True,Consumer Discretionary,,33.72,-0.0357449242207607,agree,True,Consumer Discretionary,,both,0.003481155821645765
+JCI,2016-02-08,35.4,-0.01062045835662384,agree,True,Consumer Discretionary,,34.73,-0.007146941109205218,agree,True,Industrials,,both,0.0034735172474186227
+JCI,2016-03-17,38.74,0.01254573967590189,agree,True,Consumer Discretionary,,36.68,0.00907840440165053,agree,True,Industrials,,both,-0.0034673352742513597
+UAA,2016-05-05,37.49,0.0026745119015780805,agree,True,Consumer Discretionary,,39.75,0.006074411541381997,agree,True,Consumer Discretionary,,both,0.003399899639803916
+UA,2016-05-05,39.75,0.006074411541381997,agree,True,Consumer Discretionary,,37.49,0.0026745119015780805,agree,True,Consumer Discretionary,,both,-0.003399899639803916
+UA,2016-07-29,39.46,-0.004791929382093274,agree,True,Consumer Discretionary,,35.7,-0.0013986013986013734,agree,True,Consumer Discretionary,,both,0.0033933279834919006
+UAA,2016-07-29,35.7,-0.0013986013986013734,agree,True,Consumer Discretionary,,39.46,-0.004791929382093274,agree,True,Consumer Discretionary,,both,-0.0033933279834919006
+UA,2016-08-17,41.67,-0.01559177888022667,agree,True,Consumer Discretionary,,37.92,-0.018887451487710094,agree,True,Consumer Discretionary,,both,-0.003295672607483424
+UAA,2016-08-17,37.92,-0.018887451487710094,agree,True,Consumer Discretionary,,41.67,-0.01559177888022667,agree,True,Consumer Discretionary,,both,0.003295672607483424
+UAA,2016-04-28,41.89,-0.006404174573054977,agree,True,Consumer Discretionary,,44.66,-0.0031250000000000444,agree,True,Consumer Discretionary,,both,0.0032791745730549327
+UA,2016-04-28,44.66,-0.0031250000000000444,agree,True,Consumer Discretionary,,41.89,-0.006404174573054977,agree,True,Consumer Discretionary,,both,-0.0032791745730549327
+UA,2016-09-30,38.68,0.002072538860103501,agree,True,Consumer Discretionary,,33.86,0.005344418052256605,agree,True,Consumer Discretionary,,both,0.0032718791921531043
+UAA,2016-09-30,33.86,0.005344418052256605,agree,True,Consumer Discretionary,,38.68,0.002072538860103501,agree,True,Consumer Discretionary,,both,-0.0032718791921531043
+UA,2016-04-11,41.15,-0.05489205328433622,agree,True,Consumer Discretionary,,41.46,-0.05815538391640174,agree,True,Consumer Discretionary,,both,-0.0032633306320655198
+UAA,2016-04-11,41.46,-0.05815538391640174,agree,True,Consumer Discretionary,,41.15,-0.05489205328433622,agree,True,Consumer Discretionary,,both,0.0032633306320655198
+UA,2016-07-28,39.65,-0.0017623363544814197,agree,True,Consumer Discretionary,,35.75,-0.005009741163373271,agree,True,Consumer Discretionary,,both,-0.0032474048088918517
+UAA,2016-07-28,35.75,-0.005009741163373271,agree,True,Consumer Discretionary,,39.65,-0.0017623363544814197,agree,True,Consumer Discretionary,,both,0.0032474048088918517
+UAA,2016-10-17,32.76,-0.02558001189767989,agree,True,Consumer Discretionary,,37.63,-0.022343465835281906,agree,True,Consumer Discretionary,,both,0.0032365460623979825
+UA,2016-10-17,37.63,-0.022343465835281906,agree,True,Consumer Discretionary,,32.76,-0.02558001189767989,agree,True,Consumer Discretionary,,both,-0.0032365460623979825
+UAA,2016-05-10,36.55,0.006609749380335872,agree,True,Consumer Discretionary,,39.08,0.009819121447028234,agree,True,Consumer Discretionary,,both,0.003209372066692362
+UA,2016-05-10,39.08,0.009819121447028234,agree,True,Consumer Discretionary,,36.55,0.006609749380335872,agree,True,Consumer Discretionary,,both,-0.003209372066692362
+UA,2016-05-06,38.7,-0.026415094339622525,agree,True,Consumer Discretionary,,36.38,-0.029607895438783616,agree,True,Consumer Discretionary,,both,-0.003192801099161091
+UAA,2016-05-06,36.38,-0.029607895438783616,agree,True,Consumer Discretionary,,38.7,-0.026415094339622525,agree,True,Consumer Discretionary,,both,0.003192801099161091
+JCI,2016-09-06,48.9,0.027491749174917368,agree,True,Consumer Discretionary,,48.9,0.02433647729765287,manual_correction_own,True,Industrials,,both,-0.0031552718772644983
+JCI,2016-08-11,44.75,-0.0011160714285713969,agree,True,Consumer Discretionary,,44.49,-0.0042524619516561835,agree,True,Industrials,,both,-0.0031363905230847866
+JCI,2016-04-11,38.55,0.0031225604996096834,agree,True,Consumer Discretionary,,35.64,0.006211180124223503,agree,True,Industrials,,both,0.0030886196246138198
+JCI,2016-06-06,44.64,-0.0015656452695146372,agree,True,Consumer Discretionary,,43.32,0.001386962552011095,agree,True,Industrials,,both,0.0029526078215257323
+JCI,2016-07-13,44.2,0.0020403536613013973,agree,True,Consumer Discretionary,,43.31,0.004872389791183318,agree,True,Industrials,,both,0.0028320361298819208
+UA,2016-06-07,37.77,0.026079869600652117,agree,True,Consumer Discretionary,,35.2,0.023255813953488413,agree,True,Consumer Discretionary,,both,-0.0028240556471637035
+UAA,2016-06-07,35.2,0.023255813953488413,agree,True,Consumer Discretionary,,37.77,0.026079869600652117,agree,True,Consumer Discretionary,,both,0.0028240556471637035
+UAA,2016-12-06,25.41,0.013966480446927498,agree,True,Consumer Discretionary,,30.94,0.016759776536312998,agree,True,Consumer Discretionary,,both,0.0027932960893854997
+UA,2016-12-06,30.94,0.016759776536312998,agree,True,Consumer Discretionary,,25.41,0.013966480446927498,agree,True,Consumer Discretionary,,both,-0.0027932960893854997
+JCI,2016-08-15,44.32,0.0049886621315191615,agree,True,Consumer Discretionary,,44.15,0.007760785208856369,agree,True,Industrials,,both,0.0027721230773372074
+JCI,2016-08-25,44.1,-0.003840072283713636,agree,True,Consumer Discretionary,,44.12,-0.0011319900384877402,agree,True,Industrials,,both,0.0027080822452258957
+JCI,2016-07-25,45.67,-0.010186389250108396,agree,True,Consumer Discretionary,,45.17,-0.012893356643356557,agree,True,Industrials,,both,-0.002706967393248161
+UAA,2016-08-15,38.04,0.025336927223719607,agree,True,Consumer Discretionary,,42.24,0.027987344852762108,agree,True,Consumer Discretionary,,both,0.0026504176290425008
+UA,2016-08-15,42.24,0.027987344852762108,agree,True,Consumer Discretionary,,38.04,0.025336927223719607,agree,True,Consumer Discretionary,,both,-0.0026504176290425008
+UAA,2016-12-02,24.77,-0.017063492063492003,agree,True,Consumer Discretionary,,30.03,-0.014440433212996262,agree,True,Consumer Discretionary,,both,0.002623058850495741
+UA,2016-12-02,30.03,-0.014440433212996262,agree,True,Consumer Discretionary,,24.77,-0.017063492063492003,agree,True,Consumer Discretionary,,both,-0.002623058850495741
+UA,2016-06-03,36.4,-0.004376367614879806,agree,True,Consumer Discretionary,,34.16,-0.001753360607831711,agree,True,Consumer Discretionary,,both,0.002623007007048095
+UAA,2016-06-03,34.16,-0.001753360607831711,agree,True,Consumer Discretionary,,36.4,-0.004376367614879806,agree,True,Consumer Discretionary,,both,-0.002623007007048095
+JCI,2016-05-31,44.15,0.0011337868480725266,agree,True,Consumer Discretionary,,42.62,-0.001405810684161235,agree,True,Industrials,,both,-0.0025395975322337616
+UA,2016-07-11,40.3,-0.003215434083601365,agree,True,Consumer Discretionary,,36.57,-0.005709624796084833,agree,True,Consumer Discretionary,,both,-0.0024941907124834684
+UAA,2016-07-11,36.57,-0.005709624796084833,agree,True,Consumer Discretionary,,40.3,-0.003215434083601365,agree,True,Consumer Discretionary,,both,0.0024941907124834684
+JCI,2016-07-20,44.32,0.0029418420457116845,agree,True,Consumer Discretionary,,43.23,0.0004628558204118338,agree,True,Industrials,,both,-0.0024789862252998507
+UA,2016-09-13,38.33,-0.02368823229750383,agree,True,Consumer Discretionary,,33.89,-0.0261494252873562,agree,True,Consumer Discretionary,,both,-0.0024611929898523677
+UAA,2016-09-13,33.89,-0.0261494252873562,agree,True,Consumer Discretionary,,38.33,-0.02368823229750383,agree,True,Consumer Discretionary,,both,0.0024611929898523677
+JCI,2016-07-07,42.77,0.0016393442622950616,agree,True,Consumer Discretionary,,41.73,0.004090471607314683,agree,True,Industrials,,both,0.0024511273450196214
+UA,2016-08-11,40.94,0.047326682015860655,agree,True,Consumer Discretionary,,37.02,0.0448772226926335,agree,True,Consumer Discretionary,,both,-0.0024494593232271544
+UAA,2016-08-11,37.02,0.0448772226926335,agree,True,Consumer Discretionary,,40.94,0.047326682015860655,agree,True,Consumer Discretionary,,both,0.0024494593232271544
+UAA,2016-05-31,34.97,-0.0025670279520821904,agree,True,Consumer Discretionary,,37.73,-0.005010548523206926,agree,True,Consumer Discretionary,,both,-0.0024435205711247354
+UA,2016-05-31,37.73,-0.005010548523206926,agree,True,Consumer Discretionary,,34.97,-0.0025670279520821904,agree,True,Consumer Discretionary,,both,0.0024435205711247354
+UA,2016-06-10,38.38,-0.007242628039316967,agree,True,Consumer Discretionary,,35.79,-0.009684560044272317,agree,True,Consumer Discretionary,,both,-0.0024419320049553495
+UAA,2016-06-10,35.79,-0.009684560044272317,agree,True,Consumer Discretionary,,38.38,-0.007242628039316967,agree,True,Consumer Discretionary,,both,0.0024419320049553495
+JCI,2016-06-22,44.39,0.004298642533936636,agree,True,Consumer Discretionary,,43.47,0.006716072255673833,agree,True,Industrials,,both,0.0024174297217371965
+JCI,2016-06-07,44.85,0.0047043010752687575,agree,True,Consumer Discretionary,,43.42,0.0023084025854109846,agree,True,Industrials,,both,-0.002395898489857773
+UAA,2016-08-29,37.9,-0.0026315789473684292,agree,True,Consumer Discretionary,,42.11,-0.00023741690408352056,agree,True,Consumer Discretionary,,both,0.0023941620432849087
+UA,2016-08-29,42.11,-0.00023741690408352056,agree,True,Consumer Discretionary,,37.9,-0.0026315789473684292,agree,True,Consumer Discretionary,,both,-0.0023941620432849087
+UA,2016-10-11,38.12,-0.004179728317659448,agree,True,Consumer Discretionary,,33.21,-0.0018034265103697988,agree,True,Consumer Discretionary,,both,0.002376301807289649
+UAA,2016-10-11,33.21,-0.0018034265103697988,agree,True,Consumer Discretionary,,38.12,-0.004179728317659448,agree,True,Consumer Discretionary,,both,-0.002376301807289649
+JCI,2016-04-15,39.17,-0.008856275303643746,agree,True,Consumer Discretionary,,36.79,-0.006481231433972501,agree,True,Industrials,,both,0.002375043869671245
+JCI,2016-06-15,44.14,-0.008089887640449378,agree,True,Consumer Discretionary,,43.05,-0.005773672055427226,agree,True,Industrials,,both,0.002316215585022152
+JCI,2016-03-23,38.09,-0.010135135135134976,agree,True,Consumer Discretionary,,35.72,-0.012441249654409847,agree,True,Industrials,,both,-0.002306114519274871
+UA,2016-07-15,41.68,0.003370245546461259,agree,True,Consumer Discretionary,,37.23,0.00567260940032388,agree,True,Consumer Discretionary,,both,0.002302363853862621
+UAA,2016-07-15,37.23,0.00567260940032388,agree,True,Consumer Discretionary,,41.68,0.003370245546461259,agree,True,Consumer Discretionary,,both,-0.002302363853862621
+JCI,2016-07-14,44.13,-0.0015837104072398134,agree,True,Consumer Discretionary,,43.34,0.000692680674209134,agree,True,Industrials,,both,0.0022763910814489474
+UA,2016-06-17,37.22,0.021965952773201458,agree,True,Consumer Discretionary,,34.14,0.01971326164874565,agree,True,Consumer Discretionary,,both,-0.002252691124455808
+UAA,2016-06-17,34.14,0.01971326164874565,agree,True,Consumer Discretionary,,37.22,0.021965952773201458,agree,True,Consumer Discretionary,,both,0.002252691124455808
+UAA,2016-06-21,34.92,0.004314063848144922,agree,True,Consumer Discretionary,,38.36,0.006559958016268741,agree,True,Consumer Discretionary,,both,0.0022458941681238187
+UA,2016-06-21,38.36,0.006559958016268741,agree,True,Consumer Discretionary,,34.92,0.004314063848144922,agree,True,Consumer Discretionary,,both,-0.0022458941681238187
+JCI,2016-06-30,44.26,0.0238260467268101,agree,True,Consumer Discretionary,,42.6,0.021582733812949506,agree,True,Industrials,,both,-0.0022433129138605956
+UA,2016-07-27,39.72,-0.039651837524178,agree,True,Consumer Discretionary,,35.93,-0.04186666666666672,agree,True,Consumer Discretionary,,both,-0.0022148291424887168
+UAA,2016-07-27,35.93,-0.04186666666666672,agree,True,Consumer Discretionary,,39.72,-0.039651837524178,agree,True,Consumer Discretionary,,both,0.0022148291424887168
+JCI,2016-05-26,44.05,-0.003619090703460892,agree,True,Consumer Discretionary,,42.63,-0.0014054813773716202,agree,True,Industrials,,both,0.002213609326089272
+UAA,2016-10-13,33.39,-0.010959715639810352,agree,True,Consumer Discretionary,,38.18,-0.008826583592938864,agree,True,Consumer Discretionary,,both,0.0021331320468714887
+UA,2016-10-13,38.18,-0.008826583592938864,agree,True,Consumer Discretionary,,33.39,-0.010959715639810352,agree,True,Consumer Discretionary,,both,-0.0021331320468714887
+JCI,2016-01-14,35.21,0.015868436237738148,agree,True,Consumer Discretionary,,30.22,0.013753773901375332,agree,True,Industrials,,both,-0.002114662336362816
+JCI,2016-03-29,38.25,0.0018334206390779872,agree,True,Consumer Discretionary,,36.16,-0.0002764722145426335,agree,True,Industrials,,both,-0.0021098928536206207
+JCI,2016-05-12,41.32,0.007804878048780495,agree,True,Consumer Discretionary,,38.7,0.005717255717255787,agree,True,Industrials,,both,-0.0020876223315247078
+JCI,2016-03-24,38.32,0.006038330270412118,agree,True,Consumer Discretionary,,36.01,0.008118701007838736,agree,True,Industrials,,both,0.002080370737426618
+JCI,2016-05-02,41.1,-0.007246376811594124,agree,True,Consumer Discretionary,,38.32,-0.005192107995846351,agree,True,Industrials,,both,0.002054268815747773
+UAA,2016-11-07,25.94,0.012885591565794607,agree,True,Consumer Discretionary,,31.26,0.014935064935065023,agree,True,Consumer Discretionary,,both,0.002049473369270416
+UA,2016-11-07,31.26,0.014935064935065023,agree,True,Consumer Discretionary,,25.94,0.012885591565794607,agree,True,Consumer Discretionary,,both,-0.002049473369270416
+JCI,2016-06-23,44.99,0.013516557783284533,agree,True,Consumer Discretionary,,43.97,0.01150218541522885,agree,True,Industrials,,both,-0.0020143723680556835
+JCI,2016-07-12,44.11,0.005241567912488643,agree,True,Consumer Discretionary,,43.1,0.0032588454376163423,agree,True,Industrials,,both,-0.0019827224748723005
+UA,2016-05-09,38.7,0.0,agree,True,Consumer Discretionary,,36.31,-0.0019241341396372125,agree,True,Consumer Discretionary,,both,-0.0019241341396372125
+UAA,2016-05-09,36.31,-0.0019241341396372125,agree,True,Consumer Discretionary,,38.7,0.0,agree,True,Consumer Discretionary,,both,0.0019241341396372125
+JCI,2016-06-16,44.25,0.0024920706841866647,agree,True,Consumer Discretionary,,43.24,0.004413472706155774,agree,True,Industrials,,both,0.0019214020219691097
+JCI,2016-04-01,39.15,0.004618937644341736,agree,True,Consumer Discretionary,,36.81,0.002724053391446546,agree,True,Industrials,,both,-0.0018948842528951904
+UA,2016-09-07,39.92,0.02543025944002064,agree,True,Consumer Discretionary,,35.58,0.0235903337169161,agree,True,Consumer Discretionary,,both,-0.0018399257231045407
+UAA,2016-09-07,35.58,0.0235903337169161,agree,True,Consumer Discretionary,,39.92,0.02543025944002064,agree,True,Consumer Discretionary,,both,0.0018399257231045407
+UAA,2016-08-23,39.28,0.012371134020618735,agree,True,Consumer Discretionary,,43.59,0.014192647743136444,agree,True,Consumer Discretionary,,both,0.0018215137225177092
+UA,2016-08-23,43.59,0.014192647743136444,agree,True,Consumer Discretionary,,39.28,0.012371134020618735,agree,True,Consumer Discretionary,,both,-0.0018215137225177092
+UAA,2016-04-14,42.23,0.0102870813397129,agree,True,Consumer Discretionary,,43.48,0.012104283054003684,agree,True,Consumer Discretionary,,both,0.0018172017142907837
+UA,2016-04-14,43.48,0.012104283054003684,agree,True,Consumer Discretionary,,42.23,0.0102870813397129,agree,True,Consumer Discretionary,,both,-0.0018172017142907837
+JCI,2016-04-04,38.76,-0.009961685823754785,agree,True,Consumer Discretionary,,36.51,-0.008149959250203898,agree,True,Industrials,,both,0.001811726573550887
+JCI,2016-08-10,44.8,-0.002893389717338102,agree,True,Consumer Discretionary,,44.68,-0.001117818019226391,agree,True,Industrials,,both,0.001775571698111711
+JCI,2016-03-11,37.46,0.026020268419611137,agree,True,Consumer Discretionary,,36.28,0.024280067758328583,agree,True,Industrials,,both,-0.0017402006612825538
+UA,2016-08-22,42.98,-0.0006975122064636352,agree,True,Consumer Discretionary,,38.8,0.0010319917440659854,agree,True,Consumer Discretionary,,both,0.0017295039505296206
+UAA,2016-08-22,38.8,0.0010319917440659854,agree,True,Consumer Discretionary,,42.98,-0.0006975122064636352,agree,True,Consumer Discretionary,,both,-0.0017295039505296206
+UAA,2016-07-12,37.87,0.03554826360404695,agree,True,Consumer Discretionary,,41.8,0.037220843672456594,agree,True,Consumer Discretionary,,both,0.001672580068409646
+UA,2016-07-12,41.8,0.037220843672456594,agree,True,Consumer Discretionary,,37.87,0.03554826360404695,agree,True,Consumer Discretionary,,both,-0.001672580068409646
+UA,2016-07-21,42.64,0.011385199240986799,agree,True,Consumer Discretionary,,37.27,0.013047023647730471,agree,True,Consumer Discretionary,,both,0.0016618244067436727
+UAA,2016-07-21,37.27,0.013047023647730471,agree,True,Consumer Discretionary,,42.64,0.011385199240986799,agree,True,Consumer Discretionary,,both,-0.0016618244067436727
+UAA,2016-08-10,35.43,-0.003935901040202472,agree,True,Consumer Discretionary,,39.09,-0.005596540320529142,agree,True,Consumer Discretionary,,both,-0.00166063928032667
+UA,2016-08-10,39.09,-0.005596540320529142,agree,True,Consumer Discretionary,,35.43,-0.003935901040202472,agree,True,Consumer Discretionary,,both,0.00166063928032667
+UAA,2016-04-21,45.73,0.06945743685687567,agree,True,Consumer Discretionary,,46.93,0.06780432309442541,agree,True,Consumer Discretionary,,both,-0.0016531137624502534
+UA,2016-04-21,46.93,0.06780432309442541,agree,True,Consumer Discretionary,,45.73,0.06945743685687567,agree,True,Consumer Discretionary,,both,0.0016531137624502534
+JCI,2016-06-03,44.71,-0.00578163219924388,agree,True,Consumer Discretionary,,43.26,-0.004143646408839796,agree,True,Industrials,,both,0.001637985790404084
+UA,2016-09-01,39.75,0.0030280090840271168,agree,True,Consumer Discretionary,,35.7,0.0014025245441795509,agree,True,Consumer Discretionary,,both,-0.001625484539847566
+UAA,2016-09-01,35.7,0.0014025245441795509,agree,True,Consumer Discretionary,,39.75,0.0030280090840271168,agree,True,Consumer Discretionary,,both,0.001625484539847566
+UAA,2016-06-16,33.48,-0.03710094909404682,agree,True,Consumer Discretionary,,36.42,-0.0354872881355931,agree,True,Consumer Discretionary,,both,0.001613660958453722
+UA,2016-06-16,36.42,-0.0354872881355931,agree,True,Consumer Discretionary,,33.48,-0.03710094909404682,agree,True,Consumer Discretionary,,both,-0.001613660958453722
+UA,2016-12-05,30.43,0.013320013320013313,agree,True,Consumer Discretionary,,25.06,0.011707710940654037,agree,True,Consumer Discretionary,,both,-0.0016123023793592761
+UAA,2016-12-05,25.06,0.011707710940654037,agree,True,Consumer Discretionary,,30.43,0.013320013320013313,agree,True,Consumer Discretionary,,both,0.0016123023793592761
+UA,2016-06-08,39.04,0.03362456976436312,agree,True,Consumer Discretionary,,36.44,0.03522727272727266,agree,True,Consumer Discretionary,,both,0.0016027029629095413
+UAA,2016-06-08,36.44,0.03522727272727266,agree,True,Consumer Discretionary,,39.04,0.03362456976436312,agree,True,Consumer Discretionary,,both,-0.0016027029629095413
+UAA,2016-08-05,36.17,0.029311326124075165,agree,True,Consumer Discretionary,,40.03,0.027727856225930658,agree,True,Consumer Discretionary,,both,-0.0015834698981445072
+UA,2016-08-05,40.03,0.027727856225930658,agree,True,Consumer Discretionary,,36.17,0.029311326124075165,agree,True,Consumer Discretionary,,both,0.0015834698981445072
+JCI,2016-06-14,44.5,0.0015755120414133739,agree,True,Consumer Discretionary,,43.3,0.0,agree,True,Industrials,,both,-0.0015755120414133739
+UAA,2016-10-21,32.96,-0.01376421304608022,agree,True,Consumer Discretionary,,37.94,-0.012236396771673985,agree,True,Consumer Discretionary,,both,0.0015278162744062351
+UA,2016-10-21,37.94,-0.012236396771673985,agree,True,Consumer Discretionary,,32.96,-0.01376421304608022,agree,True,Consumer Discretionary,,both,-0.0015278162744062351
+JCI,2016-02-18,35.7,-0.011354195513707976,agree,True,Consumer Discretionary,,34.5,-0.012875536480686733,agree,True,Industrials,,both,-0.001521340966978757
+JCI,2016-05-09,40.75,-0.0009806325079676492,agree,True,Consumer Discretionary,,37.68,0.0005310674455656361,agree,True,Industrials,,both,0.0015116999535332853
+UA,2016-08-12,41.09,0.003663898387884945,agree,True,Consumer Discretionary,,37.1,0.002160994057266219,agree,True,Consumer Discretionary,,both,-0.0015029043306187262
+UAA,2016-08-12,37.1,0.002160994057266219,agree,True,Consumer Discretionary,,41.09,0.003663898387884945,agree,True,Consumer Discretionary,,both,0.0015029043306187262
+UA,2016-06-09,38.66,-0.009733606557377095,agree,True,Consumer Discretionary,,36.14,-0.008232711306256801,agree,True,Consumer Discretionary,,both,0.0015008952511202933
+UAA,2016-06-09,36.14,-0.008232711306256801,agree,True,Consumer Discretionary,,38.66,-0.009733606557377095,agree,True,Consumer Discretionary,,both,-0.0015008952511202933
+UA,2016-04-12,41.4,0.0060753341433779084,agree,True,Consumer Discretionary,,41.65,0.004582730342498786,agree,True,Consumer Discretionary,,both,-0.001492603800879122
+UAA,2016-04-12,41.65,0.004582730342498786,agree,True,Consumer Discretionary,,41.4,0.0060753341433779084,agree,True,Consumer Discretionary,,both,0.001492603800879122
+JCI,2016-05-24,43.88,0.02667290594291072,agree,True,Consumer Discretionary,,42.35,0.028162175285263435,agree,True,Industrials,,both,0.001489269342352717
+UAA,2016-09-02,34.58,-0.031372549019607954,agree,True,Consumer Discretionary,,38.56,-0.02993710691823892,agree,True,Consumer Discretionary,,both,0.0014354421013690333
+UA,2016-09-02,38.56,-0.02993710691823892,agree,True,Consumer Discretionary,,34.58,-0.031372549019607954,agree,True,Consumer Discretionary,,both,-0.0014354421013690333
+UA,2016-05-26,37.76,-0.014356564865570465,agree,True,Consumer Discretionary,,34.92,-0.015783540022547782,agree,True,Consumer Discretionary,,both,-0.001426975156977317
+UAA,2016-05-26,34.92,-0.015783540022547782,agree,True,Consumer Discretionary,,37.76,-0.014356564865570465,agree,True,Consumer Discretionary,,both,0.001426975156977317
+UAA,2016-05-18,34.22,-0.00725268349289232,agree,True,Consumer Discretionary,,36.57,-0.008674437516942302,agree,True,Consumer Discretionary,,both,-0.0014217540240499815
+UA,2016-05-18,36.57,-0.008674437516942302,agree,True,Consumer Discretionary,,34.22,-0.00725268349289232,agree,True,Consumer Discretionary,,both,0.0014217540240499815
+JCI,2016-08-18,44.99,0.015117328519855588,agree,True,Consumer Discretionary,,44.91,0.016523313716613863,agree,True,Industrials,,both,0.0014059851967582748
+JCI,2016-07-06,42.7,-0.002103295162421026,agree,True,Consumer Discretionary,,41.56,-0.0007213272421255912,agree,True,Industrials,,both,0.001381967920295435
+JCI,2016-08-02,45.23,-0.01502613240418127,agree,True,Consumer Discretionary,,45.01,-0.016389860139860102,agree,True,Industrials,,both,-0.0013637277356788324
+JCI,2016-06-08,44.64,0.0017837235228539416,agree,True,Consumer Discretionary,,43.44,0.0004606172270842368,agree,True,Industrials,,both,-0.0013231062957697048
+UA,2016-09-16,38.91,0.009076763485476924,agree,True,Consumer Discretionary,,34.21,0.010336680448907343,agree,True,Consumer Discretionary,,both,0.0012599169634304186
+UAA,2016-09-16,34.21,0.010336680448907343,agree,True,Consumer Discretionary,,38.91,0.009076763485476924,agree,True,Consumer Discretionary,,both,-0.0012599169634304186
+UA,2016-08-19,43.01,0.022586780789348504,agree,True,Consumer Discretionary,,38.76,0.021343873517786438,agree,True,Consumer Discretionary,,both,-0.001242907271562066
+UAA,2016-08-19,38.76,0.021343873517786438,agree,True,Consumer Discretionary,,43.01,0.022586780789348504,agree,True,Consumer Discretionary,,both,0.001242907271562066
+UAA,2016-10-14,33.62,0.006888289907157841,agree,True,Consumer Discretionary,,38.49,0.00811943425877426,agree,True,Consumer Discretionary,,both,0.00123114435161642
+UA,2016-10-14,38.49,0.00811943425877426,agree,True,Consumer Discretionary,,33.62,0.006888289907157841,agree,True,Consumer Discretionary,,both,-0.00123114435161642
+JCI,2016-04-13,39.46,0.01937483854301214,agree,True,Consumer Discretionary,,36.71,0.020572699471782085,agree,True,Industrials,,both,0.0011978609287699449
+UAA,2016-08-30,37.36,-0.014248021108179354,agree,True,Consumer Discretionary,,41.56,-0.013061030634053616,agree,True,Consumer Discretionary,,both,0.0011869904741257375
+UA,2016-08-30,41.56,-0.013061030634053616,agree,True,Consumer Discretionary,,37.36,-0.014248021108179354,agree,True,Consumer Discretionary,,both,-0.0011869904741257375
+JCI,2016-08-04,44.84,-0.00620567375886516,agree,True,Consumer Discretionary,,44.62,-0.007341490545050178,agree,True,Industrials,,both,-0.0011358167861850177
+UAA,2016-06-14,34.4,-0.008073817762399127,agree,True,Consumer Discretionary,,37.19,-0.006942590120160297,agree,True,Consumer Discretionary,,both,0.00113122764223883
+UA,2016-06-14,37.19,-0.006942590120160297,agree,True,Consumer Discretionary,,34.4,-0.008073817762399127,agree,True,Consumer Discretionary,,both,-0.00113122764223883
+UA,2016-09-26,38.6,-0.021546261089987362,agree,True,Consumer Discretionary,,33.58,-0.02042007001166868,agree,True,Consumer Discretionary,,both,0.0011261910783186835
+UAA,2016-09-26,33.58,-0.02042007001166868,agree,True,Consumer Discretionary,,38.6,-0.021546261089987362,agree,True,Consumer Discretionary,,both,-0.0011261910783186835
+JCI,2016-07-29,45.92,0.004594180704440953,agree,True,Consumer Discretionary,,45.57,0.0035234529839243134,agree,True,Industrials,,both,-0.0010707277205166399
+UA,2016-07-18,41.69,0.00023992322456800608,agree,True,Consumer Discretionary,,37.2,-0.0008058017727637923,agree,True,Consumer Discretionary,,both,-0.0010457249973317984
+UAA,2016-07-18,37.2,-0.0008058017727637923,agree,True,Consumer Discretionary,,41.69,0.00023992322456800608,agree,True,Consumer Discretionary,,both,0.0010457249973317984
+JCI,2016-02-16,35.48,0.01924734271760964,agree,True,Consumer Discretionary,,34.2,0.02028639618138417,agree,True,Industrials,,both,0.0010390534637745308
+UAA,2016-10-18,33.31,0.01678876678876695,agree,True,Consumer Discretionary,,38.3,0.01780494286473533,agree,True,Consumer Discretionary,,both,0.001016176075968378
+UA,2016-10-18,38.3,0.01780494286473533,agree,True,Consumer Discretionary,,33.31,0.01678876678876695,agree,True,Consumer Discretionary,,both,-0.001016176075968378
+UAA,2016-04-27,42.16,-0.04072810011376582,agree,True,Consumer Discretionary,,44.8,-0.0417112299465241,agree,True,Consumer Discretionary,,both,-0.0009831298327582783
+UA,2016-04-27,44.8,-0.0417112299465241,agree,True,Consumer Discretionary,,42.16,-0.04072810011376582,agree,True,Consumer Discretionary,,both,0.0009831298327582783
+UA,2016-10-06,37.82,-0.01536058318146305,agree,True,Consumer Discretionary,,32.9,-0.014379868184541733,agree,True,Consumer Discretionary,,both,0.000980714996921317
+UAA,2016-10-06,32.9,-0.014379868184541733,agree,True,Consumer Discretionary,,37.82,-0.01536058318146305,agree,True,Consumer Discretionary,,both,-0.000980714996921317
+JCI,2016-06-01,44.75,0.013590033975084959,agree,True,Consumer Discretionary,,43.24,0.014547160957297134,agree,True,Industrials,,both,0.0009571269822121753
+JCI,2016-08-09,44.93,-0.008824178248400538,agree,True,Consumer Discretionary,,44.73,-0.00974097852557021,agree,True,Industrials,,both,-0.0009168002771696715
+JCI,2016-08-08,45.33,-0.004173989455184657,agree,True,Consumer Discretionary,,45.17,-0.003309796999117376,agree,True,Industrials,,both,0.0008641924560672809
+UAA,2016-09-14,33.79,-0.0029507229271171775,agree,True,Consumer Discretionary,,38.25,-0.0020871380120009997,agree,True,Consumer Discretionary,,both,0.0008635849151161779
+UA,2016-09-14,38.25,-0.0020871380120009997,agree,True,Consumer Discretionary,,33.79,-0.0029507229271171775,agree,True,Consumer Discretionary,,both,-0.0008635849151161779
+JCI,2016-01-05,38.58,-0.012794268167860778,agree,True,Consumer Discretionary,,31.41,-0.011953444479396058,agree,True,Industrials,,both,0.0008408236884647202
+UAA,2016-08-03,35.27,0.025588833963361424,agree,True,Consumer Discretionary,,38.91,0.024756386621016535,agree,True,Consumer Discretionary,,both,-0.0008324473423448886
+UA,2016-08-03,38.91,0.024756386621016535,agree,True,Consumer Discretionary,,35.27,0.025588833963361424,agree,True,Consumer Discretionary,,both,0.0008324473423448886
+UAA,2016-09-23,34.28,-0.012103746397694626,agree,True,Consumer Discretionary,,39.45,-0.011278195488721665,agree,True,Consumer Discretionary,,both,0.0008255509089729607
+UA,2016-09-23,39.45,-0.011278195488721665,agree,True,Consumer Discretionary,,34.28,-0.012103746397694626,agree,True,Consumer Discretionary,,both,-0.0008255509089729607
+UA,2016-08-09,39.31,-0.010820332159033663,agree,True,Consumer Discretionary,,35.57,-0.010019482326746432,agree,True,Consumer Discretionary,,both,0.0008008498322872315
+UAA,2016-08-09,35.57,-0.010019482326746432,agree,True,Consumer Discretionary,,39.31,-0.010820332159033663,agree,True,Consumer Discretionary,,both,-0.0008008498322872315
+UAA,2016-09-21,34.3,0.025104602510460206,agree,True,Consumer Discretionary,,39.61,0.025900025900025936,agree,True,Consumer Discretionary,,both,0.0007954233895657303
+UA,2016-09-21,39.61,0.025900025900025936,agree,True,Consumer Discretionary,,34.3,0.025104602510460206,agree,True,Consumer Discretionary,,both,-0.0007954233895657303
+UAA,2016-10-24,32.9,-0.00182038834951459,agree,True,Consumer Discretionary,,37.9,-0.0010542962572482883,agree,True,Consumer Discretionary,,both,0.0007660920922663017
+UA,2016-10-24,37.9,-0.0010542962572482883,agree,True,Consumer Discretionary,,32.9,-0.00182038834951459,agree,True,Consumer Discretionary,,both,-0.0007660920922663017
+UA,2016-10-26,31.81,-0.03283672848890251,agree,True,Consumer Discretionary,,27.46,-0.032076136764187524,agree,True,Consumer Discretionary,,both,0.0007605917247149874
+UAA,2016-10-26,27.46,-0.032076136764187524,agree,True,Consumer Discretionary,,31.81,-0.03283672848890251,agree,True,Consumer Discretionary,,both,-0.0007605917247149874
+JCI,2016-08-12,44.1,-0.014525139664804398,agree,True,Consumer Discretionary,,43.81,-0.015284333558102992,agree,True,Industrials,,both,-0.0007591938932985931
+UA,2016-07-22,42.85,0.004924953095684748,agree,True,Consumer Discretionary,,37.48,0.005634558626240738,agree,True,Consumer Discretionary,,both,0.0007096055305559901
+UAA,2016-07-22,37.48,0.005634558626240738,agree,True,Consumer Discretionary,,42.85,0.004924953095684748,agree,True,Consumer Discretionary,,both,-0.0007096055305559901
+JCI,2016-08-17,44.32,0.00430546113754815,agree,True,Consumer Discretionary,,44.18,0.005004549590536866,agree,True,Industrials,,both,0.0006990884529887165
+JCI,2016-08-22,44.44,-0.013102376193648735,agree,True,Consumer Discretionary,,44.34,-0.01379003558718861,agree,True,Industrials,,both,-0.0006876593935398745
+JCI,2016-03-14,37.6,0.0037373198077950143,agree,True,Consumer Discretionary,,36.44,0.004410143329658167,agree,True,Industrials,,both,0.0006728235218631529
+JCI,2016-06-29,43.23,0.017894984695078886,agree,True,Consumer Discretionary,,41.7,0.01856375183194925,agree,True,Industrials,,both,0.0006687671368703629
+UAA,2016-08-31,35.65,-0.04577087794432555,agree,True,Consumer Discretionary,,39.63,-0.046438883541867204,agree,True,Consumer Discretionary,,both,-0.0006680055975416543
+UA,2016-08-31,39.63,-0.046438883541867204,agree,True,Consumer Discretionary,,35.65,-0.04577087794432555,agree,True,Consumer Discretionary,,both,0.0006680055975416543
+UA,2016-11-08,31.42,0.0051183621241202015,agree,True,Consumer Discretionary,,26.09,0.005782575173477245,agree,True,Consumer Discretionary,,both,0.0006642130493570431
+UAA,2016-11-08,26.09,0.005782575173477245,agree,True,Consumer Discretionary,,31.42,0.0051183621241202015,agree,True,Consumer Discretionary,,both,-0.0006642130493570431
+JCI,2016-05-17,42.5,-0.0021131721061282693,agree,True,Consumer Discretionary,,40.12,-0.0027342779020631536,agree,True,Industrials,,both,-0.0006211057959348842
+UA,2016-09-08,39.35,-0.01427855711422843,agree,True,Consumer Discretionary,,35.05,-0.014896008993816823,agree,True,Consumer Discretionary,,both,-0.0006174518795883932
+UAA,2016-09-08,35.05,-0.014896008993816823,agree,True,Consumer Discretionary,,39.35,-0.01427855711422843,agree,True,Consumer Discretionary,,both,0.0006174518795883932
+JCI,2016-07-27,46.26,0.004124158888647589,agree,True,Consumer Discretionary,,45.74,0.003510311540149358,agree,True,Industrials,,both,-0.000613847348498231
+UA,2016-08-08,39.74,-0.007244566575068667,agree,True,Consumer Discretionary,,35.93,-0.006635333149018541,agree,True,Consumer Discretionary,,both,0.0006092334260501264
+UAA,2016-08-08,35.93,-0.006635333149018541,agree,True,Consumer Discretionary,,39.74,-0.007244566575068667,agree,True,Consumer Discretionary,,both,-0.0006092334260501264
+JCI,2016-04-22,41.93,0.008417508417508435,agree,True,Consumer Discretionary,,39.19,0.009011328527291251,agree,True,Industrials,,both,0.0005938201097828166
+JCI,2016-06-20,44.43,0.004521817770744008,agree,True,Consumer Discretionary,,43.16,0.003954408001860754,agree,True,Industrials,,both,-0.0005674097688832536
+UAA,2016-11-23,23.93,-0.0033319450229072345,agree,True,Consumer Discretionary,,30.71,-0.003892312682452048,agree,True,Consumer Discretionary,,both,-0.0005603676595448137
+UA,2016-11-23,30.71,-0.003892312682452048,agree,True,Consumer Discretionary,,23.93,-0.0033319450229072345,agree,True,Consumer Discretionary,,both,0.0005603676595448137
+JCI,2016-03-22,38.48,-0.008758371973209722,agree,True,Consumer Discretionary,,36.17,-0.009312517118597596,agree,True,Industrials,,both,-0.0005541451453878743
+JCI,2016-08-05,45.52,0.015165031222123204,agree,True,Consumer Discretionary,,45.32,0.01568803227252369,agree,True,Industrials,,both,0.0005230010504004845
+JCI,2016-05-25,44.21,0.007520510483135734,agree,True,Consumer Discretionary,,42.69,0.008028335301062395,agree,True,Industrials,,both,0.0005078248179266609
+UAA,2016-07-08,36.78,-0.0027114967462039674,agree,True,Consumer Discretionary,,40.43,-0.0022211253701875933,agree,True,Consumer Discretionary,,both,0.0004903713760163741
+UA,2016-07-08,40.43,-0.0022211253701875933,agree,True,Consumer Discretionary,,36.78,-0.0027114967462039674,agree,True,Consumer Discretionary,,both,-0.0004903713760163741
+UAA,2016-10-07,32.85,-0.001519756838905706,agree,True,Consumer Discretionary,,37.78,-0.0010576414595452333,agree,True,Consumer Discretionary,,both,0.00046211537936047264
+UA,2016-10-07,37.78,-0.0010576414595452333,agree,True,Consumer Discretionary,,32.85,-0.001519756838905706,agree,True,Consumer Discretionary,,both,-0.00046211537936047264
+JCI,2016-02-26,37.0,0.01564644523744163,agree,True,Consumer Discretionary,,35.41,0.015194954128440186,agree,True,Industrials,,both,-0.00045149110900144507
+UA,2016-10-10,38.28,0.013234515616728393,agree,True,Consumer Discretionary,,33.27,0.012785388127853903,agree,True,Consumer Discretionary,,both,-0.00044912748887449006
+UAA,2016-10-10,33.27,0.012785388127853903,agree,True,Consumer Discretionary,,38.28,0.013234515616728393,agree,True,Consumer Discretionary,,both,0.00044912748887449006
+JCI,2016-06-27,41.33,-0.03276386613620408,agree,True,Consumer Discretionary,,40.22,-0.03317307692307703,agree,True,Industrials,,both,-0.00040921078687294887
+JCI,2016-04-07,37.83,-0.004997369805365692,agree,True,Consumer Discretionary,,35.05,-0.005391600454029644,agree,True,Industrials,,both,-0.0003942306486639513
+JCI,2016-07-05,42.79,-0.02970521541950122,agree,True,Consumer Discretionary,,41.59,-0.03008395522388052,agree,True,Industrials,,both,-0.0003787398043793022
+JCI,2016-03-21,38.82,-0.0010293360782295258,agree,True,Consumer Discretionary,,36.51,-0.001367614879649981,agree,True,Industrials,,both,-0.0003382788014204552
+JCI,2016-02-09,35.33,-0.00197740112994349,agree,True,Consumer Discretionary,,34.65,-0.0023034840195795825,agree,True,Industrials,,both,-0.00032608288963609233
+JCI,2016-07-26,46.07,0.008758484782132703,agree,True,Consumer Discretionary,,45.58,0.009076820898826554,agree,True,Industrials,,both,0.0003183361166938514
+JCI,2016-06-02,44.97,0.004916201117318497,agree,True,Consumer Discretionary,,43.44,0.0046253469010175685,agree,True,Industrials,,both,-0.00029085421630092867
+UA,2016-07-07,40.52,0.016813048933500774,agree,True,Consumer Discretionary,,36.88,0.01709873138444573,agree,True,Consumer Discretionary,,both,0.00028568245094495737
+UAA,2016-07-07,36.88,0.01709873138444573,agree,True,Consumer Discretionary,,40.52,0.016813048933500774,agree,True,Consumer Discretionary,,both,-0.00028568245094495737
+UAA,2016-06-22,34.32,-0.01718213058419249,agree,True,Consumer Discretionary,,37.69,-0.017466110531804024,agree,True,Consumer Discretionary,,both,-0.00028397994761153456
+UA,2016-06-22,37.69,-0.017466110531804024,agree,True,Consumer Discretionary,,34.32,-0.01718213058419249,agree,True,Consumer Discretionary,,both,0.00028397994761153456
+UA,2016-09-29,38.6,-0.01980700863382434,agree,True,Consumer Discretionary,,33.68,-0.020075647366889715,agree,True,Consumer Discretionary,,both,-0.0002686387330653739
+UAA,2016-09-29,33.68,-0.020075647366889715,agree,True,Consumer Discretionary,,38.6,-0.01980700863382434,agree,True,Consumer Discretionary,,both,0.0002686387330653739
+JCI,2016-01-11,35.37,0.0005657708628004077,agree,True,Consumer Discretionary,,30.28,0.00033036009250086984,agree,True,Industrials,,both,-0.00023541077029953783
+UA,2016-09-12,39.26,0.023461939520333708,agree,True,Consumer Discretionary,,34.8,0.023228462216994927,agree,True,Consumer Discretionary,,both,-0.00023347730333878047
+UAA,2016-09-12,34.8,0.023228462216994927,agree,True,Consumer Discretionary,,39.26,0.023461939520333708,agree,True,Consumer Discretionary,,both,0.00023347730333878047
+JCI,2016-04-27,42.5,0.006870409855484372,agree,True,Consumer Discretionary,,39.72,0.007099391480730244,agree,True,Industrials,,both,0.00022898162524587207
+UAA,2016-05-27,35.06,0.004009163802978222,agree,True,Consumer Discretionary,,37.92,0.004237288135593209,agree,True,Consumer Discretionary,,both,0.00022812433261498732
+UA,2016-05-27,37.92,0.004237288135593209,agree,True,Consumer Discretionary,,35.06,0.004009163802978222,agree,True,Consumer Discretionary,,both,-0.00022812433261498732
+JCI,2016-03-03,37.79,0.0071961620469083165,agree,True,Consumer Discretionary,,36.12,0.006969612489545529,agree,True,Industrials,,both,-0.00022654955736278737
+JCI,2016-08-19,45.03,0.0008890864636585949,agree,True,Consumer Discretionary,,44.96,0.0011133377866845429,agree,True,Industrials,,both,0.00022425132302594797
+JCI,2016-03-04,37.97,0.004763164858428093,agree,True,Consumer Discretionary,,36.3,0.004983388704318914,agree,True,Industrials,,both,0.00022022384589082122
+JCI,2016-07-19,44.19,0.0015865820489573412,agree,True,Consumer Discretionary,,43.21,0.0013904982618773154,agree,True,Industrials,,both,-0.00019608378708002583
+JCI,2016-02-23,35.47,-0.010047446274071947,agree,True,Consumer Discretionary,,33.82,-0.01024290313140186,agree,True,Industrials,,both,-0.00019545685732991203
+JCI,2016-06-09,44.89,0.005600358422939156,agree,True,Consumer Discretionary,,43.69,0.0057550644567219145,agree,True,Industrials,,both,0.00015470603378275882
+UA,2016-06-29,39.75,0.05943496801705739,agree,True,Consumer Discretionary,,35.91,0.059292035398230025,agree,True,Consumer Discretionary,,both,-0.00014293261882736275
+UAA,2016-06-29,35.91,0.059292035398230025,agree,True,Consumer Discretionary,,39.75,0.05943496801705739,agree,True,Consumer Discretionary,,both,0.00014293261882736275
+JCI,2016-03-31,38.97,0.0023148148148146586,agree,True,Consumer Discretionary,,36.71,0.0024576734025123503,agree,True,Industrials,,both,0.00014285858769769177
+UAA,2016-11-30,25.78,-0.0030935808197988246,agree,True,Consumer Discretionary,,30.8,-0.003236245954692518,agree,True,Consumer Discretionary,,both,-0.0001426651348936936
+UA,2016-11-30,30.8,-0.003236245954692518,agree,True,Consumer Discretionary,,25.78,-0.0030935808197988246,agree,True,Consumer Discretionary,,both,0.0001426651348936936
+UAA,2016-05-13,34.71,-0.013640238704177188,agree,True,Consumer Discretionary,,37.15,-0.013542219861922389,agree,True,Consumer Discretionary,,both,9.801884225479895e-05
+UA,2016-05-13,37.15,-0.013542219861922389,agree,True,Consumer Discretionary,,34.71,-0.013640238704177188,agree,True,Consumer Discretionary,,both,-9.801884225479895e-05
+JCI,2016-07-08,43.84,0.025017535655833534,agree,True,Consumer Discretionary,,42.77,0.02492211838006253,agree,True,Industrials,,both,-9.541727577100367e-05
+UA,2016-08-24,43.15,-0.010094058270245565,agree,True,Consumer Discretionary,,38.88,-0.010183299389001976,agree,True,Consumer Discretionary,,both,-8.924111875641128e-05
+UAA,2016-08-24,38.88,-0.010183299389001976,agree,True,Consumer Discretionary,,43.15,-0.010094058270245565,agree,True,Consumer Discretionary,,both,8.924111875641128e-05
+JCI,2016-07-15,43.98,-0.003399048266485516,agree,True,Consumer Discretionary,,43.19,-0.0034610059990771713,agree,True,Industrials,,both,-6.195773259165538e-05
+JCI,2016-05-05,40.5,-0.0024630541871921707,agree,True,Consumer Discretionary,,37.24,-0.002410929547280949,agree,True,Industrials,,both,5.212463991122185e-05
+JCI,2016-05-27,44.1,0.0011350737797957144,agree,True,Consumer Discretionary,,42.68,0.0011728829462818169,agree,True,Industrials,,both,3.780916648610244e-05
+JCI,2016-08-16,44.13,-0.004287003610108253,agree,True,Consumer Discretionary,,43.96,-0.004303510758776885,agree,True,Industrials,,both,-1.65071486686319e-05
+JCI,2016-08-30,44.03,-0.006319115323854652,agree,True,Consumer Discretionary,,44.0,-0.006323396567299078,agree,True,Industrials,,both,-4.281243444426153e-06
+AIV,2020-11-03,26.96,,needs_review,True,Real Estate,,26.96,0.06482383561643856,split_own,True,Real Estate,,both,
+BBWI,2021-08-03,66.0,,no_return_first_gap_or_filler,True,Consumer Discretionary,,66.0,0.06869369369369371,spinoff_own_child_priced,True,Consumer Discretionary,,both,
+BIIB,2020-11-06,328.9,,no_return_first_gap_or_filler,True,Health Care,,328.9,0.0,agree,True,Health Care,,both,
+BIIB,2020-11-09,236.26,,no_return_first_gap_or_filler,True,Health Care,,236.26,-0.2816661599270295,agree,True,Health Care,,both,
+BIIB,2023-06-09,308.88,,no_return_first_gap_or_filler,True,Health Care,,308.88,0.0,agree,True,Health Care,,both,
+BIIB,2023-06-12,313.41,,no_return_first_gap_or_filler,True,Health Care,,313.41,0.014665889665889775,agree,True,Health Care,,both,
+DINO,2018-06-18,74.2,,no_return_first_gap_or_filler,True,Energy,,74.2,0.02627939142461977,agree,True,Energy,,both,
+FBIN,2016-06-24,55.74,,no_return_first_gap_or_filler,True,Industrials,,55.74,-0.01935256861365242,agree,True,Industrials,,both,

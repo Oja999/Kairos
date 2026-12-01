@@ -1,0 +1,9 @@
+# bulk data lives in Google Drive (Kairos/), not in git
+*.parquet
+data/bars_raw/
+data/bars_all/
+data/panel/
+data_rebuild/*/
+__pycache__/
+*.pyc
+.env

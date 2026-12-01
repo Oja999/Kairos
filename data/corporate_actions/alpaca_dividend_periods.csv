@@ -1,0 +1,40 @@
+symbol,start,end,reason
+SPY,2016-01-01,2100-01-01,ETF: Alpaca's corporate-actions table has no ETF distributions
+RSP,2016-01-01,2100-01-01,ETF
+SMH,2016-01-01,2100-01-01,ETF
+XLB,2016-01-01,2100-01-01,ETF
+XLC,2016-01-01,2100-01-01,ETF
+XLE,2016-01-01,2100-01-01,ETF
+XLF,2016-01-01,2100-01-01,ETF
+XLI,2016-01-01,2100-01-01,ETF
+XLK,2016-01-01,2100-01-01,ETF
+XLP,2016-01-01,2100-01-01,ETF
+XLRE,2016-01-01,2100-01-01,ETF
+XLU,2016-01-01,2100-01-01,ETF
+XLV,2016-01-01,2100-01-01,ETF
+XLY,2016-01-01,2100-01-01,ETF
+WELL,2016-01-01,2018-05-01,HCN-era dividends missing from Alpaca's table
+KDP,2016-01-01,2018-10-01,DPS-era dividends missing from Alpaca's table
+TPR,2016-01-01,2017-12-01,COH-era dividends missing from Alpaca's table
+TKO,2016-01-01,2023-09-13,WWE-era dividends missing from Alpaca's table
+SNDK@2016,2016-01-01,2016-06-01,old SanDisk; its dividends sit under a reused ticker
+LLL,2016-01-01,2019-07-01,recovered/renamed history: Alpaca adjusted series (fetched by the ticker of the time) carries dividends its table files elsewhere
+XL,2016-01-01,2018-09-13,recovered/renamed history: Alpaca adjusted series (fetched by the ticker of the time) carries dividends its table files elsewhere
+TNL,2016-01-01,2021-02-17,recovered/renamed history: Alpaca adjusted series (fetched by the ticker of the time) carries dividends its table files elsewhere
+BBBY,2016-01-01,2017-12-02,recovered/renamed history: Alpaca adjusted series (fetched by the ticker of the time) carries dividends its table files elsewhere
+BHI,2016-01-01,2017-07-04,recovered/renamed history: Alpaca adjusted series (fetched by the ticker of the time) carries dividends its table files elsewhere
+APTV,2016-01-01,2017-12-05,recovered/renamed history: Alpaca adjusted series (fetched by the ticker of the time) carries dividends its table files elsewhere
+PX,2016-01-01,2018-11-01,recovered/renamed history: Alpaca adjusted series (fetched by the ticker of the time) carries dividends its table files elsewhere
+MNK,2016-01-01,2017-12-02,recovered/renamed history: Alpaca adjusted series (fetched by the ticker of the time) carries dividends its table files elsewhere
+GAP,2016-01-01,2022-05-21,recovered/renamed history: Alpaca adjusted series (fetched by the ticker of the time) carries dividends its table files elsewhere
+BFH,2016-01-01,2020-10-02,recovered/renamed history: Alpaca adjusted series (fetched by the ticker of the time) carries dividends its table files elsewhere
+DINO,2016-01-01,2021-09-22,recovered/renamed history: Alpaca adjusted series (fetched by the ticker of the time) carries dividends its table files elsewhere
+FBIN,2016-01-01,2022-12-15,recovered/renamed history: Alpaca adjusted series (fetched by the ticker of the time) carries dividends its table files elsewhere
+AABA,2016-01-01,2017-06-19,recovered/renamed history: Alpaca adjusted series (fetched by the ticker of the time) carries dividends its table files elsewhere
+CCE,2016-01-01,2016-06-01,recovered/renamed history: Alpaca adjusted series (fetched by the ticker of the time) carries dividends its table files elsewhere
+HWM,2016-01-01,2016-11-01,recovered/renamed history: Alpaca adjusted series (fetched by the ticker of the time) carries dividends its table files elsewhere
+DD,2016-01-01,2017-09-01,recovered/renamed history: Alpaca adjusted series (fetched by the ticker of the time) carries dividends its table files elsewhere
+FTI,2016-01-01,2017-01-17,recovered/renamed history: Alpaca adjusted series (fetched by the ticker of the time) carries dividends its table files elsewhere
+UAA,2016-01-01,2016-04-08,recovered/renamed history: Alpaca adjusted series (fetched by the ticker of the time) carries dividends its table files elsewhere
+PARA,2016-01-01,2022-02-17,recovered/renamed history: Alpaca adjusted series (fetched by the ticker of the time) carries dividends its table files elsewhere
+JEF,2016-01-01,2018-05-24,recovered/renamed history: Alpaca adjusted series (fetched by the ticker of the time) carries dividends its table files elsewhere

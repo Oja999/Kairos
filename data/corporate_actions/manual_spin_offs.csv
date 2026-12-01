@@ -1,0 +1,30 @@
+source_symbol,ex_date,new_symbol,new_rate,source_rate,child_close_override,verified,source_url
+EQT,2018-11-13,ETRN,0.8,1,,yes,https://www.sec.gov/Archives/edgar/data/0001747009/000104746918007216/a2237121zex-99_2.htm
+JCI,2016-10-31,ADNT,1.0,10,,yes,https://www.sec.gov/Archives/edgar/data/0000833444/000104746916015901/a2229903zex-99_1.htm
+RTX,2020-04-03,CARR,1.0,1,16.92,yes,https://investors.rtx.com/static-files/2d479c0a-d3a6-4088-b53e-94903db21198
+RTX,2020-04-03,OTIS,0.5,1,47.32,yes,https://investors.rtx.com/static-files/2d479c0a-d3a6-4088-b53e-94903db21198
+APTV,2017-12-05,DLPH,1.0,3,,yes,https://www.sec.gov/Archives/edgar/data/0001521332/000119312517344144/d498099d8k.htm
+DOV,2018-05-09,APY,1.0,2,,yes,https://www.sec.gov/Archives/edgar/data/0000029905/000119312518161162/d585845dex991.htm
+DD,2019-04-02,DOW,1.0,3,,yes,https://www.investors.dupont.com/news-and-media/press-release-details/2019/DowDuPont-Board-of-Directors-Approves-Separation-of-Materials-Science-Division-Creating-the-New-Dow/default.aspx
+DD,2019-06-03,CTVA,1.0,3,,yes,https://www.sec.gov/Archives/edgar/data/1755672/000119312519138437/d615112dex991.htm
+DOC,2016-11-01,QCP,1.0,5,14.9,yes,https://www.sec.gov/Archives/edgar/data/0001677203/000110465916153365/a16-12302_148k.htm
+TT,2020-03-02,IR,0.8824,1,32.8,yes,https://www.sec.gov/Archives/edgar/data/1699150/000114036120014177/nt10012610x3_424b7.htm
+SW,2016-05-16,NGVT,1.0,6,26.86,yes,https://www.sec.gov/Archives/edgar/data/0001653477/000165347716000089/q3201610-qdoc.htm
+HWM,2016-11-01,AA,1.0,3,23.0,yes,https://www.sec.gov/Archives/edgar/data/0000004281/000119312516763784/d249051d10q.htm
+HWM,2020-04-01,ARNC,1.0,4,6.92,yes,https://www.sec.gov/Archives/edgar/data/4281/000000428120000109/arnc-20200331.htm
+CNX,2017-11-29,CEIX,1.0,8,23.22,yes,https://www.sec.gov/Archives/edgar/data/0001070412/000119312517359483/d500008dex992.htm
+TGNA,2017-06-01,CARS,1.0,3,27.28,yes,https://www.sec.gov/Archives/edgar/data/0000039899/000119312517164289/d392339d8k.htm
+TNL,2018-06-01,WH,1.0,1,61.4,yes,https://www.sec.gov/Archives/edgar/data/0001361658/000136165818000016/wyn-2017xform11xk.htm
+UAA,2016-04-08,UA,1.0,1,43.54,yes,https://www.sec.gov/Archives/edgar/data/0001336917/000133691716000068/exhibit991march162016.htm
+AIV,2020-12-15,AIRC,1.0,1,37.95,yes,https://www.sec.gov/Archives/edgar/data/1820877/000119312520317473/d932189dex991.htm
+GME,2025-10-03,GME.WS,1.0,10,3.16,first_trade,https://www.sec.gov/Archives/edgar/data/1326380/000132638025000073/a992-warrantdistribution.htm | child price = first GME.WS close 2025-10-08 (Alpaca SIP); none exists on the ex-date
+XRX,2026-02-09,XRXDW,1.0,2,0.16,first_trade,https://www.miaxglobal.com/sites/default/files/alert-files/XRX_Distribution_58294.pdf | child price = first XRXDW close 2026-02-13 (Alpaca SIP); none exists on the ex-date
+LEN,2025-01-21,MRP,1.0,2,21.94,first_trade,https://boxexchange.com/assets/BOXOnnMemo206942.pdf | child price = first MRP when-issued close 2025-02-05 (Alpaca SIP MRP.WI); MRP did not trade on the ex-date. Range: 21.94 (WI) to 26.74 (first regular-way close 2025-02-07)
+FTI,2021-02-16,TE,1.0,5,15.408,yes,"https://www.sec.gov/Archives/edgar/data/1681459/000168145922000005/fti-20211231.htm https://investors.technipenergies.com/faq | child price = Technip Energies close on Euronext Paris 2021-02-16, EUR 12.70 x EURUSD 1.2132 (Yahoo TE.PA, EURUSD=X)"
+BBWI,2021-08-03,VSCO,1.0,3,58.23,yes,https://www.sec.gov/Archives/edgar/data/701985/000114036121026658/nt10026698x7_8k.htm | child price = VSCO first regular-way close 2021-08-03 (Alpaca SIP); Alpaca has no record of this spin-off
+PNR,2018-05-01,NVT,1.0,1,22.72,yes,https://www.sec.gov/Archives/edgar/data/0000077360/000007736018000018/ex991unauditedproformafina.htm | 1 nVent per Pentair share; NVT first regular-way close 2018-05-01 22.72 (Alpaca SIP); missing from Alpaca corporate actions AND adjusted prices
+IBM,2021-11-04,KD,1.0,5,26.38,yes,Kyndryl spin-off 1 KD per 5 IBM (ratio reproduces the vendors' 1.046 factor); KD first regular-way close 2021-11-04 (Alpaca SIP); missing from Alpaca corporate actions
+MRK,2021-06-03,OGN,1.0,10,37.0,yes,Organon spin-off 1 OGN per 10 MRK (reproduces the vendors' 1.048 factor); OGN first regular-way close 2021-06-03 (Alpaca SIP); missing from Alpaca
+YUM,2016-11-01,YUMC,1.0,1,26.19,yes,Yum China spin-off 1:1 (reproduces the vendors' 1.391 factor); YUMC first regular-way close 2016-11-01 (Alpaca SIP); missing from Alpaca
+DHR,2016-07-05,FTV,1.0,2,48.6,yes,Fortive spin-off 1 FTV per 2 DHR (reproduces the 1.319 factor Alpaca coded as a split); FTV first regular-way close 2016-07-05
+XRX,2017-01-03,CNDT,1.0,5,13.72,yes,Conduent spin-off 1 CNDT per 5 XRX (reproduces the 1.518 factor Alpaca coded as a split); CNDT first regular-way close 2017-01-03

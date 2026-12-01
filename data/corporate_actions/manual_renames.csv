@@ -1,0 +1,18 @@
+old_symbol,new_symbol,process_date,note
+SYMC,NLOK,2019-11-01,window cut between last SYMC dividend (2019-08-23) and first NLOK dividend (2019-11-22) in Alpaca's table
+BHGE,BKR,2019-10-01,cut between last BHGE dividend (2019-08-12) and first BKR dividend (2019-11-07)
+TMK,GL,2019-08-01,cut between last TMK dividend (2019-07-03) and first GL dividend (2019-10-03)
+HRS,LHX,2019-07-01,cut between last HRS dividend (2019-05-16) and first LHX dividend (2019-09-03)
+GDI,IR,2020-03-02,IR before 2020-03-02 is Ingersoll-Rand plc (now TT); Gardner Denver took the IR ticker that day
+AA,ARNC,2016-11-01,Alcoa Inc renamed Arconic; AA ticker went to the new Alcoa Corp
+ARNC,HWM,2020-04-01,Arconic Inc renamed Howmet; ARNC ticker went to the new Arconic Corp
+WYN,WYND,2018-06-01,Wyndham Worldwide -> Wyndham Destinations
+WYND,TNL,2021-02-17,first TNL bar
+DD,DWDP,2017-09-01,DuPont merged into DowDuPont
+HFC,DINO,2022-03-15,first DINO bar
+GPS,GAP,2024-08-22,first GAP bar
+FBHS,FBIN,2022-12-15,first FBIN bar
+ADS,BFH,2022-04-04,first BFH bar
+DLPH,APTV,2017-12-05,Delphi Automotive -> Aptiv
+YHOO,AABA,2017-06-19,Yahoo -> Altaba
+UA,UAA,2016-12-07,class A moved from UA to UAA (Under Armour 10-K)

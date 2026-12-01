@@ -1,0 +1,19 @@
+symbol,ex_date,rate,verified,source_url
+VMRK,2016-03-01,8.0,yes,https://www.sec.gov/Archives/edgar/data/0000906107/000090610716000037/Financial_Report.xlsx
+VMRK,2016-09-22,3.50375,yes,https://www.sec.gov/Archives/edgar/data/0000906107/000090610717000007/eqr-20161231x10k.htm
+GEN,2016-03-04,4.0,yes,https://boxoptions.com/assets/BOXOnnMemo203779.pdf
+EXE,2022-11-14,3.16,yes,https://investors.expandenergy.com/node/6296/pdf
+ELV,2022-06-09,1.28,yes,"Alpaca's own dividend row, filed under the new ticker a few days before the rename (window edge)"
+FBIN,2022-11-23,0.28,yes,"Alpaca's own dividend row, filed under the new ticker a few days before the rename (window edge)"
+LUMN,2020-08-28,0.25,yes,"Alpaca's own dividend row, filed under the new ticker a few days before the rename (window edge)"
+WTW,2021-12-30,0.8,yes,"Alpaca's own dividend row, filed under the new ticker a few days before the rename (window edge)"
+MAC,2020-04-21,0.5,yes,https://prnewswire.com/news-releases/macerich-announces-results-of-dividend-payable-on-june-3-2020-301067360.html (Alpaca row says 1.90)
+AIV,2020-11-03,0.82,yes,https://www.businesswire.com/news/home/20201023005075/en cash part of the $8.20 special dividend (Alpaca row says 16.40)
+TDG,2025-09-02,90.0,yes,https://www.sec.gov/Archives/edgar/data/1260221/000119312525183753/d49796dex991.htm (Alpaca lists $90 twice)
+F,2016-01-27,0.4,yes,"Ford regular $0.15 + supplemental $0.25, record 2016-01-29 (8-K 2016-01-12); Alpaca has only $0.15"
+SLG,2020-12-14,2.0,yes,"https://www.sec.gov/Archives/edgar/data/1040971/000110465920132238/tm2037666d1_ex99-1.htm total dividend $2.00 (ordinary + special, cash/stock election); value treated as cash, so the offsetting 1.02918 reverse split (2021-01-21) is neutralised in manual_splits"
+IR,2020-03-12,0.0,yes,"the $0.53 on 2020-03-12 is Trane (TT, old Ingersoll-Rand plc) - recorded on TT; the new Ingersoll Rand (Gardner Denver) paid nothing"
+COST,2026-11-24,30.0,yes,special dividend $30 on the ex-date per Yahoo actions; Alpaca adjusted series agrees (+2.23%); Alpaca cash-dividend table misses it
+FOXA,2019-03-19,38.0003,yes,"cash part of the Disney exchange (0.736817 x $51.572626); https://www.sec.gov/Archives/edgar/data/1754301/ (Fox Corp 8-K12B ex99.1, 2019-03-19) + 21CF release 2019-03-18: 0.263183 of each 21CF share -> 1/3 FOX share; remaining 0.736817 -> Disney $51.572626"
+FOX,2019-03-19,38.0003,yes,"cash part of the Disney exchange (0.736817 x $51.572626); https://www.sec.gov/Archives/edgar/data/1754301/ (Fox Corp 8-K12B ex99.1, 2019-03-19) + 21CF release 2019-03-18: 0.263183 of each 21CF share -> 1/3 FOX share; remaining 0.736817 -> Disney $51.572626"
+GAP,2020-04-07,0.0,yes,"Q1-2020 $0.2425 was DEFERRED a year (record 2021-04-07, paid 2021-04-28) - Gap 10-Q Q1 FY2020 https://www.sec.gov/Archives/edgar/data/39911/000003991120000069/q1202010-qdocument.htm ; Alpaca lists it on both dates, the 2021-04-06 row is the real one"

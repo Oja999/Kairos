@@ -1,0 +1,415 @@
+date,add_ticker,add_name,rem_ticker,rem_name,reason,refs,d
+"October 30, 2026",OKTA,"Okta, Inc.",KVUE,Kenvue,S&P 500 constituent Kimberly-Clark acquired Kenvue.,[2],2026-10-30
+"October 6, 2026",TWLO,Twilio,WBD,Warner Bros. Discovery,Paramount Skydance acquired Warner Bros. Discovery,[3],2026-10-06
+"October 6, 2026",,,CTVA,Corteva,Market capitalization changes.,[3],2026-10-06
+"October 1, 2026",VYLR,Vylor,,,Corteva completed the corporate spin-off of Vylor,[3],2026-10-01
+"September 21, 2026",BE,Bloom Energy,TAP,Molson Coors,Market capitalization changes.,[4],2026-09-21
+"September 21, 2026",P,Everpure,TTD,The Trade Desk,Market capitalization changes.,[4],2026-09-21
+"September 21, 2026",ILMN,"Illumina, Inc.",BLDR,Builders FirstSource,Market capitalization changes.,[4],2026-09-21
+"August 18, 2026",RDDT,Reddit,AVB,AvalonBay Communities,Equity Residential (now Vivmark Residential) acquired AvalonBay Communities.,[5],2026-08-18
+"August 5, 2026",FERG,Ferguson Enterprises,EA,Electronic Arts,"An investor consortium comprising Saudi Arabia's Public Investment Fund (PIF), Silver Lake, and Affinity Partners acquired Electronic Arts.",[6],2026-08-05
+"June 30, 2026",,,CAG,Conagra Brands,Market capitalization changes.,[7],2026-06-30
+"June 29, 2026",HONA,Honeywell Aerospace,,,Honeywell completed the corporate spin-off of Honeywell Aerospace.,[7],2026-06-29
+"June 22, 2026",MRVL,Marvell Technology,POOL,Pool Corporation,Market capitalization changes.,[8],2026-06-22
+"June 22, 2026",FLEX,Flex Ltd.,CPB,Campbell's,Market capitalization changes.,[8],2026-06-22
+"June 2, 2026",,,EPAM,EPAM Systems,Market capitalization changes.,[9],2026-06-02
+"June 1, 2026",FDXF,FedEx Freight,,,FedEx Corp. completed the corporate spin-off of FedEx Freight Holding.,[9],2026-06-01
+"May 7, 2026",VEEV,Veeva Systems,CTRA,Coterra Energy,Devon Energy acquired Coterra Energy.,[10][11],2026-05-07
+"April 9, 2026",CASY,Casey's,HOLX,Hologic,Blackstone Inc. and TPG Inc. acquired Hologic.,[12],2026-04-09
+"March 23, 2026",VRT,Vertiv,MTCH,Match Group,Market capitalization changes.,[13],2026-03-23
+"March 23, 2026",LITE,Lumentum,MOH,Molina Healthcare,Market capitalization changes.,[13],2026-03-23
+"March 23, 2026",COHR,Coherent Corp.,LW,Lamb Weston,Market capitalization changes.,[13],2026-03-23
+"March 23, 2026",SATS,EchoStar,PAYC,Paycom,Market capitalization changes.,[13],2026-03-23
+"February 9, 2026",CIEN,Ciena,DAY,Dayforce,Thoma Bravo L.P. acquired Dayforce.,[14],2026-02-09
+"December 22, 2025",CRH,CRH,LKQ,LKQ Corporation,Market capitalization changes.,[15],2025-12-22
+"December 22, 2025",CVNA,Carvana,SOLS,Solstice Advanced Materials,Market capitalization changes.,[15],2025-12-22
+"December 22, 2025",FIX,Comfort Systems USA,MHK,Mohawk Industries,Market capitalization changes.,[15],2025-12-22
+"December 11, 2025",ARES,Ares Management,K,Kellanova,Mars Inc. acquired Kellanova.,[16],2025-12-11
+"November 28, 2025",SNDK,Sandisk,IPG,Interpublic Group,Omnicom Group acquired (The) Interpublic Group.,[17][18],2025-11-28
+"November 4, 2025",,,EMN,Eastman Chemical Co.,Market capitalization changes.,[19],2025-11-04
+"November 3, 2025",Q,Qnity Electronics,,,Dupont completed the corporate spin-off of Qnity Electronics.,[19],2025-11-03
+"October 31, 2025",,,KMX,CarMax,Market capitalization changes.,[19],2025-10-31
+"October 30, 2025",SOLS,Solstice Advanced Materials,,,Honeywell International completed the corporate spin-off of Solstice Advanced Materials.,[19],2025-10-30
+"September 22, 2025",EME,Emcor,ENPH,Enphase Energy,Market capitalization changes.,[20],2025-09-22
+"September 22, 2025",HOOD,Robinhood Markets,CZR,Caesars Entertainment,Market capitalization changes.,[20],2025-09-22
+"September 22, 2025",APP,AppLovin,MKTX,MarketAxess,Market capitalization changes.,[20],2025-09-22
+"August 28, 2025",IBKR,Interactive Brokers,WBA,Walgreens Boots Alliance,Sycamore Partners acquired Walgreen Boots Alliance.,[21],2025-08-28
+"July 23, 2025",XYZ,"Block, Inc.",HES,Hess Corporation,Chevron acquired Hess.,[22],2025-07-23
+"July 18, 2025",TTD,The Trade Desk,ANSS,Ansys,Synopsys acquired Ansys.,[23],2025-07-18
+"July 9, 2025",DDOG,Datadog,JNPR,Juniper Networks,Hewlett Packard Enterprise acquired Juniper Networks.,[24],2025-07-09
+"May 19, 2025",COIN,Coinbase,DFS,Discover Financial,Capital One acquired Discover Financial.,[25],2025-05-19
+"March 24, 2025",DASH,DoorDash,BWA,BorgWarner,Market capitalization changes.,[26],2025-03-24
+"March 24, 2025",TKO,TKO Group Holdings,TFX,Teleflex,Market capitalization changes.,[26],2025-03-24
+"March 24, 2025",WSM,"Williams-Sonoma, Inc.",CE,Celanese,Market capitalization changes.,[26],2025-03-24
+"March 24, 2025",EXE,Expand Energy,FMC,FMC Corporation,Market capitalization changes.,[26],2025-03-24
+"December 23, 2024",APO,Apollo Global Management,QRVO,Qorvo,Market capitalization changes.,[27],2024-12-23
+"December 23, 2024",WDAY,"Workday, Inc.",AMTM,Amentum,Market capitalization changes.,[27],2024-12-23
+"December 23, 2024",LII,Lennox International,CTLT,Catalent,Novo Holdings A/S acquired Catalent.,[28],2024-12-23
+"November 26, 2024",TPL,Texas Pacific Land Corporation,MRO,Marathon Oil,ConocoPhillips acquired Marathon Oil.,[29],2024-11-26
+"October 1, 2024",,,BBWI,"Bath & Body Works, Inc.",Market capitalization changes.,[30],2024-10-01
+"September 30, 2024",AMTM,Amentum,,,"Jacobs Solutions completed the corporate spin-off of its Critical Mission Solutions and Cyber Intelligence business, which merged with private Amentum to create newly publicly traded Amentum Holdings.",[30],2024-09-30
+"September 23, 2024",PLTR,Palantir Technologies,AAL,American Airlines Group,Market capitalization changes.,[31],2024-09-23
+"September 23, 2024",DELL,Dell Technologies,ETSY,Etsy,Market capitalization changes.,[31],2024-09-23
+"September 23, 2024",ERIE,Erie Indemnity,BIO,Bio-Rad Laboratories,Market capitalization changes.,[31],2024-09-23
+"June 24, 2024",KKR,KKR,RHI,Robert Half,Market capitalization changes.,[32],2024-06-24
+"June 24, 2024",CRWD,CrowdStrike,CMA,Comerica,Market capitalization changes.,[32],2024-06-24
+"June 24, 2024",GDDY,GoDaddy,ILMN,"Illumina, Inc.",Market capitalization changes.,[32],2024-06-24
+"May 8, 2024",VST,Vistra,PXD,Pioneer Natural Resources,ExxonMobil acquired Pioneer Natural Resources.,[33],2024-05-08
+"April 3, 2024",,,XRAY,Dentsply Sirona,Market capitalization changes.,[34],2024-04-03
+"April 3, 2024",,,VFC,VF Corporation,Market capitalization changes.,[34],2024-04-03
+"April 2, 2024",GEV,GE Vernova,,,General Electric completed the corporate spin-off of GE Vernova.,[34],2024-04-02
+"April 1, 2024",SOLV,Solventum,,,3M completed the corporate spin-off of Solventum.,[34],2024-04-01
+"March 18, 2024",SMCI,Supermicro,WHR,Whirlpool Corporation,Market capitalization changes.,[35],2024-03-18
+"March 18, 2024",DECK,Deckers Brands,ZION,Zions Bancorporation,Market capitalization changes.,[35],2024-03-18
+"December 18, 2023",UBER,Uber,SEE,Sealed Air,Market capitalization changes.,[36],2023-12-18
+"December 18, 2023",JBL,Jabil,ALK,Alaska Air Group,Market capitalization changes.,[36],2023-12-18
+"December 18, 2023",BLDR,Builders FirstSource,SEDG,SolarEdge,Market capitalization changes.,[36],2023-12-18
+"October 18, 2023",HUBB,Hubbell,OGN,Organon & Co.,Market capitalization changes.,[37],2023-10-18
+"October 18, 2023",LULU,Lululemon Athletica,ATVI,Activision Blizzard,Acquisition of Activision Blizzard by Microsoft.,[37],2023-10-18
+"October 3, 2023",,,DXC,DXC Technology,Market capitalization changes.,[38],2023-10-03
+"October 2, 2023",VLTO,Veralto,,,Danaher Corporation completed the corporate spin-off of Veralto.,[38],2023-10-02
+"September 18, 2023",BX,Blackstone,LNC,Lincoln National Corporation,Market capitalization changes.,[39],2023-09-18
+"September 18, 2023",ABNB,Airbnb,NWL,Newell Brands,Market capitalization changes.,[39],2023-09-18
+"August 25, 2023",KVUE,Kenvue,AAP,Advance Auto Parts,Johnson & Johnson offered to exchange the shares of Kenvue held for shares of Johnson & Johnson in a split-off exchange offer.,[40],2023-08-25
+"June 20, 2023",PANW,Palo Alto Networks,DISH,Dish Network,Market capitalization changes.,[41],2023-06-20
+"May 4, 2023",AXON,Axon Enterprise,FRC,First Republic Bank,The Federal Deposit Insurance Corporation (FDIC) placed First Republic Bank into receivership.,[42],2023-05-04
+"March 20, 2023",FICO,Fair Isaac,LUMN,Lumen Technologies,Market capitalization changes.,[43],2023-03-20
+"March 15, 2023",BG,Bunge Global,SBNY,Signature Bank,The FDIC placed Signature Bank into FDIC Receivership.,[44],2023-03-15
+"March 15, 2023",PODD,Insulet,SIVB,SVB Financial Group,"The FDIC placed SVB's main subsidiary, Silicon Valley Bank, into receivership.",[45],2023-03-15
+"January 5, 2023",,,VNO,Vornado Realty Trust,Market capitalization changes.,[46],2023-01-05
+"January 4, 2023",GEHC,GE HealthCare,,,General Electric completed the corporate spin-off of GE HealthCare.,[46],2023-01-04
+"December 22, 2022",STLD,Steel Dynamics,ABMD,Abiomed,Johnson & Johnson acquired Abiomed.,[47],2022-12-22
+"December 19, 2022",FSLR,First Solar,FBHS,Fortune Brands Home & Security,Market capitalization changes.,[48],2022-12-19
+"December 19, 2022",,,MBC,MasterBrand,Market capitalization changes.,[48],2022-12-19
+"December 15, 2022",MBC,MasterBrand,,,Fortune Brands Home & Security completed the corporate spin-off of MasterBrand.,[48],2022-12-15
+"November 1, 2022",ACGL,Arch Capital Group,TWTR,Twitter,Elon Musk acquired Twitter.,[49],2022-11-01
+"October 12, 2022",TRGP,Targa Resources,NLSN,Nielsen Holdings,Elliott Investment Management acquired Nielsen Holdings.,[50],2022-10-12
+"October 3, 2022",PCG,PG&E,CTXS,Citrix Systems,Vista Equity Partners acquired Citrix Systems.,[51],2022-10-03
+"October 3, 2022",EQT,EQT Corporation,DRE,Duke Realty,Prologis acquired Duke Realty.,[51],2022-10-03
+"September 19, 2022",CSGP,CoStar Group,PVH,PVH,Market capitalization changes.,[52],2022-09-19
+"September 19, 2022",INVH,Invitation Homes,PENN,Penn Entertainment,Market capitalization changes.,[52],2022-09-19
+"June 21, 2022",,,UA,Under Armour (Class C),Market capitalization changes.,[53],2022-06-21
+"June 21, 2022",KDP,Keurig Dr Pepper,UAA,Under Armour (Class A),Market capitalization changes.,[53],2022-06-21
+"June 21, 2022",ON,ON Semiconductor,IPGP,IPG Photonics,Market capitalization changes.,[53],2022-06-21
+"June 8, 2022",VICI,Vici Properties,CERN,Cerner,Oracle acquired Cerner.,[53],2022-06-08
+"April 11, 2022",WBD,Warner Bros. Discovery,DISCA,"Discovery, Inc.",WarnerMedia and Discovery merged to create Warner Bros. Discovery.,[54],2022-04-11
+"April 11, 2022",,,DISCK,"Discovery, Inc.",WarnerMedia and Discovery merged to create Warner Bros. Discovery.,[54],2022-04-11
+"April 4, 2022",CPT,Camden Property Trust,PBCT,People's United Financial,M&T Bank acquired People's United Financial.,[55],2022-04-04
+"March 2, 2022",MOH,Molina Healthcare,INFO,IHS Markit,S&P Global acquired IHS Markit.,[56],2022-03-02
+"February 15, 2022",NDSN,Nordson Corporation,XLNX,Xilinx,Advanced Micro Devices acquired Xilinx.,[57],2022-02-15
+"February 3, 2022",,,GPS,Gap,Market capitalization changes.,[58],2022-02-03
+"February 2, 2022",CEG,Constellation Energy,,,Exelon completed the corporate spin-off of Constellation Energy.,[58],2022-02-02
+"December 20, 2021",SBNY,Signature Bank,LEG,Leggett & Platt,Market capitalization changes.,[59],2021-12-20
+"January 10, 2022",WTW,Willis Towers Watson,WLTW,Willis Towers Watson,Willis Towers Watson changed its ticker symbol from WLTW to WTW.,[60],2022-01-10
+"December 20, 2021",SEDG,SolarEdge,HBI,Hanesbrands,Market capitalization changes.,[59],2021-12-20
+"December 20, 2021",FDS,FactSet,WU,Western Union,Market capitalization changes.,[59],2021-12-20
+"December 14, 2021",EPAM,EPAM Systems,KSU,Kansas City Southern,Canadian Pacific acquired Kansas City Southern.,[61],2021-12-14
+"September 20, 2021",MTCH,Match Group,PRGO,Perrigo,Market capitalization changes.,[62],2021-09-20
+"September 20, 2021",CDAY,Ceridian,UNM,Unum,Market capitalization changes.,[62],2021-09-20
+"September 20, 2021",BRO,Brown & Brown,NOV,Nov,Market capitalization changes.,[62],2021-09-20
+"August 30, 2021",TECH,Bio-Techne,MXIM,Maxim Integrated,Analog Devices acquired Maxim Integrated Products.,[63],2021-08-30
+"July 21, 2021",MRNA,Moderna,ALXN,Alexion Pharmaceuticals,AstraZeneca acquired Alexion Pharmaceuticals.,[64],2021-07-21
+"June 4, 2021",,,HFC,HollyFrontier,Market capitalization changes.,[58],2021-06-04
+"June 3, 2021",OGN,Organon & Co.,,,Merck completed the corporate spin-off of Organon.,[58],2021-06-03
+"May 14, 2021",CRL,Charles River Laboratories,FLIR,FLIR Systems,Teledyne Technologies acquired FLIR Systems.,[65],2021-05-14
+"April 20, 2021",PTC,PTC,VAR,Varian Medical Systems,Siemens Healthineers acquired Varian Medical Systems.,[66],2021-04-20
+"March 22, 2021",NXPI,NXP,FLS,Flowserve,Market capitalization changes.,[67],2021-03-22
+"March 22, 2021",PENN,Penn National Gaming,SLG,SL Green Realty,Market capitalization changes.,[67],2021-03-22
+"March 22, 2021",GNRC,Generac Holdings,XRX,Xerox,Market capitalization changes.,[67],2021-03-22
+"March 22, 2021",CZR,Caesars Entertainment,VNT,Vontier,Market capitalization changes.,[67],2021-03-22
+"February 12, 2021",MPWR,Monolithic Power Systems,FTI,TechnipFMC,Corporate spin-off of Technip Energies.,[68],2021-02-12
+"January 21, 2021",TRMB,Trimble,CXO,Concho Resources,ConocoPhillips acquired Concho Resources.,[69],2021-01-21
+"January 7, 2021",ENPH,Enphase Energy,TIF,Tiffany & Co,LVMH Moet Hennessy-Louis Vuitton SE acquired Tiffany & Co.,[70],2021-01-07
+"December 21, 2020",TSLA,Tesla,AIV,Aimco,Aimco completed the corporate spin-off of Apartment Income REIT.,[71],2020-12-21
+"October 12, 2020",,,NBL,Noble Energy,Chevron acquired Noble Energy.,[72],2020-10-12
+"October 9, 2020",VNT,Vontier,,,Fortive completed the corporate spin-off of Vontier.,[72],2020-10-09
+"October 7, 2020",POOL,Pool Corporation,ETFC,E-Trade,Morgan Stanley acquired E*Trade.,[73],2020-10-07
+"September 21, 2020",ETSY,Etsy,HRB,H&R Block,Market capitalization changes.,[74],2020-09-21
+"September 21, 2020",TER,Teradyne,COTY,Coty,Market capitalization changes.,[74],2020-09-21
+"September 21, 2020",CTLT,Catalent,KSS,Kohl's,Market capitalization changes.,[74],2020-09-21
+"June 22, 2020",BIO,Bio-Rad Laboratories,ADS,Alliance Data Systems,Market capitalization changes.,[75],2020-06-22
+"June 22, 2020",TDY,Teledyne,HOG,Harley-Davidson,Market capitalization changes.,[75],2020-06-22
+"June 22, 2020",TYL,Tyler Technologies,JWN,Nordstrom,Market capitalization changes.,[75],2020-06-22
+"May 22, 2020",WST,West Pharmaceutical Services,HP,Helmerich & Payne,Market capitalization changes.,[76],2020-05-22
+"May 12, 2020",DPZ,Domino's Pizza,CPRI,Capri Holdings,Market capitalization changes.,[77],2020-05-12
+"May 12, 2020",DXCM,Dexcom,AGN,Allergan,Allergan was acquired by AbbVie.,[77],2020-05-12
+"April 6, 2020",,,M,Macy's,Market capitalization changes.,[78],2020-04-06
+"April 6, 2020",,,RTN,Raytheon Company,United Technologies corporate spin-off of Otis and Carrier and acquired Raytheon Company.,[78],2020-04-06
+"April 3, 2020",OTIS,Otis Worldwide,,,United Technologies corporate spin-off of Otis and Carrier and acquired Raytheon Company.,[78],2020-04-03
+"April 3, 2020",CARR,Carrier,,,United Technologies completed the corporate spin-off of Otis and Carrier and acquired Raytheon Company.,[78],2020-04-03
+"April 1, 2020",HWM,Howmet Aerospace,ARNC,Arconic,Arconic separated into 2 companies - Howmet remained in the index.,[79],2020-04-01
+"March 3, 2020",IR,Ingersoll Rand,XEC,Cimarex Energy,"Gardner Denver acquired Ingersoll Rand's industrial businesses then changed its name to the ""new"" Ingersoll Rand Inc.",[80][81],2020-03-03
+"January 28, 2020",PAYC,Paycom,WCG,WellCare,Centene acquired Wellcare.,[82],2020-01-28
+"December 23, 2019",LYV,Live Nation Entertainment,AMG,Affiliated Managers Group,Market capitalization changes.,[83],2019-12-23
+"December 23, 2019",ZBRA,Zebra Technologies,TRIP,TripAdvisor,Market capitalization changes.,[83],2019-12-23
+"December 23, 2019",STE,Steris,MAC,Macerich,Market capitalization changes.,[83],2019-12-23
+"December 9, 2019",ODFL,Old Dominion Freight Line,STI,SunTrust Banks,BB&T acquired SunTrust to form Truist Financial.,[84],2019-12-09
+"December 5, 2019",WRB,W. R. Berkley Corporation,VIAB,Viacom,CBS acquired Viacom to form ViacomCBS.,[85],2019-12-05
+"November 21, 2019",NOW,ServiceNow,CELG,Celgene,Bristol-Myers Squibb acquired Celgene.,[86],2019-11-21
+"October 3, 2019",LVS,Las Vegas Sands,NKTR,Nektar Therapeutics,Market capitalization changes.,[87],2019-10-03
+"September 26, 2019",NVR,NVR,JEF,Jefferies Financial Group,SPB completed the corporate spin-off of Jefferies Financial Group.,[88],2019-09-26
+"September 23, 2019",CDW,CDW,TSS,TSYS,Global Payments acquired TSS.,[89],2019-09-23
+"August 9, 2019",LDOS,Leidos,APC,Anadarko Petroleum,Occidental Petroleum acquired Anadarko Petroleum.,[90],2019-08-09
+"August 9, 2019",IEX,IDEX Corporation,FL,Foot Locker,Market capitalization changes.,[90],2019-08-09
+"July 15, 2019",TMUS,T-Mobile US,RHT,Red Hat,IBM acquired Red Hat.,[91],2019-07-15
+"July 1, 2019",MKTX,MarketAxess,LLL,L3 Technologies,L3 was acquired by Harris Corporation.,[92],2019-07-01
+"June 11, 2019",AMCR,Amcor,BMS,Bemis,BMS changed to AMCR post merger with Amcor; subsequently renamed to Amcor.,[93][94],2019-06-11
+"June 7, 2019",BMS,Bemis,MAT,Mattel,Merger of Bemis and Amcor; Bemis was the surviving entity.,[94],2019-06-07
+"June 3, 2019",DD,DuPont,DWDP,DuPont,DWDP changed to DD after spinning off Corteva.,[95],2019-06-03
+"June 3, 2019",CTVA,Corteva,FLR,Fluor Corporation,DowDuPont completed the corporate spin-off of Corteva.,[95],2019-06-03
+"April 2, 2019",DOW,Dow,BHF,Brighthouse Financial,DowDuPont completed the corporate spin-off of Dow Inc.,[96],2019-04-02
+"March 20, 2019",,,TFCFA,21st Century Fox,21st Century Fox's Class A shares changed ticker from FOXA to TFCFA effective March 19; the company was removed from the index on March 20.,[97],2019-03-20
+"March 20, 2019",,,TFCF,21st Century Fox,21st Century Fox's Class B shares changed ticker from FOX to TFCF effective March 19; the company was removed from the index on March 20.,[97],2019-03-20
+"March 19, 2019",FOXA,Fox Corporation,,,Fox Corporation was added following its spin-off from 21st Century Fox.,[97],2019-03-19
+"March 19, 2019",FOX,Fox Corporation,,,Fox Corporation was added following its spin-off from 21st Century Fox.,[97],2019-03-19
+"February 27, 2019",WAB,Wabtec,GT,The Goodyear Tire & Rubber Company,Wabtec acquired GE transportation business,[98],2019-02-27
+"February 15, 2019",ATO,Atmos Energy,NFX,Newfield Exploration,Encana acquired Newfield Exploration.,[99],2019-02-15
+"January 18, 2019",TFX,Teleflex,PCG,Pacific Gas & Electric Company,Pacific Gas & Electric Company filed for bankruptcy.,[100],2019-01-18
+"January 2, 2019",FRC,First Republic Bank,SCG,SCANA,Dominion Energy acquired SCANA.,[101],2019-01-02
+"December 24, 2018",CE,Celanese,ESRX,Express Scripts,Cigna acquired Express Scripts.,[102],2018-12-24
+"December 3, 2018",LW,Lamb Weston,COL,Rockwell Collins,UTX acquired Rockwell Collins.,[103],2018-12-03
+"December 3, 2018",MXIM,Maxim Integrated,AET,Aetna,CVS acquired Aetna.,[103],2018-12-03
+"December 3, 2018",FANG,Diamondback Energy,SRCL,Stericycle,Market capitalization changes.,[103],2018-12-03
+"November 13, 2018",JKHY,Jack Henry & Associates,EQT,EQT Corporation,EQT completed the corporate spin-off of ETRN.,[104],2018-11-13
+"November 6, 2018",KEYS,Keysight,CA,CA Technologies,CA was acquired by Broadcom.,[105],2018-11-06
+"October 11, 2018",FTNT,Fortinet,EVHC,Envision Healthcare,EVHC was acquired by KKR.,[106],2018-10-11
+"October 1, 2018",ROL,Rollins,ANDV,Andeavor,ANDV was acquired by Marathon Petroleum.,[107],2018-10-01
+"September 14, 2018",WCG,WellCare,XL,XL Group,XL was acquired by Axa.,[108],2018-09-14
+"August 28, 2018",ANET,Arista Networks,GGP,GGP Inc.,GGP was acquired by Brookfield Property Partners.,[109],2018-08-28
+"July 2, 2018",CPRT,Copart,DPS,Dr Pepper Snapple Group,DPS was acquired by Keurig Green Mountain.,[110],2018-07-02
+"June 20, 2018",FLT,FleetCor Technologies,TWX,Time Warner,AT&T acquired Time Warner.,[111],2018-06-20
+"June 18, 2018",BR,Broadridge Financial Solutions,RRC,Range Resources,Market capitalization changes.,[112],2018-06-18
+"June 18, 2018",HFC,HollyFrontier,AYI,Acuity Brands,Market capitalization changes.,[112],2018-06-18
+"June 7, 2018",TWTR,Twitter,MON,Monsanto,Bayer acquired Monsanto.,[113],2018-06-07
+"June 5, 2018",EVRG,Evergy,NAVI,Navient,Westar Energy acquired Great Plains Energy and changed name to Evergy.,[114],2018-06-05
+"May 31, 2018",ABMD,Abiomed,WYN,Wyndham Worldwide,Wyndham Worldwide completed the corporate spin-off of Wyndham Hotels & Resorts.,[115],2018-05-31
+"April 4, 2018",MSCI,MSCI,CSRA,CSRA,General Dynamics acquired CSRA.,[116],2018-04-04
+"March 19, 2018",TTWO,Take-Two Interactive,SIG,Signet Jewelers,Market capitalization changes.,[117],2018-03-19
+"March 19, 2018",SIVB,SVB Financial Group,PDCO,Patterson Companies,Market capitalization changes.,[117],2018-03-19
+"March 19, 2018",NKTR,Nektar Therapeutics,CHK,Chesapeake Energy,Market capitalization changes.,[117],2018-03-19
+"March 7, 2018",IPGP,IPG Photonics,SNI,Scripps Networks Interactive,Discovery Communications acquired Scripps Networks Interactive.,[118],2018-03-07
+"January 3, 2018",HII,Huntington Ingalls Industries,BCR,CR Bard,Becton Dickinson acquired CR Bard.,[119],2018-01-03
+"November 15, 2017",IQV,IQVIA,Q,QuintilesIMS,QuintilesIMS changed its name to IQVIA and ticker symbol from Q to IQV.,[120],2017-11-15
+"October 13, 2017",NCLH,Norwegian Cruise Line Holdings,LVLT,Level 3 Communications,CenturyLink acquired Level 3 Communications.,[121],2017-10-13
+"September 18, 2017",CDNS,Cadence Design Systems,SPLS,Staples,Sycamore Partners acquired Staples.,[122],2017-09-18
+"September 1, 2017",DWDP,DuPont,DOW,Dow Chemical Company,The Dow Chemical Company renamed to DowDuPont Inc.,[123],2017-09-01
+"September 1, 2017",SBAC,SBA Communications,DD,DuPont,The Dow Chemical Company acquired DuPont.,[123],2017-09-01
+"August 29, 2017",Q,QuintilesIMS,WFM,Whole Foods Market,Amazon acquired Whole Foods Market.,[123],2017-08-29
+"August 8, 2017",BHF,Brighthouse Financial,AN,AutoNation,MetLife completed the corporate spin-off of Brighthouse Financial.,[124],2017-08-08
+"July 26, 2017",DRE,Duke Realty,RIG,Transocean,Market capitalization changes.,[125],2017-07-26
+"July 26, 2017",AOS,A. O. Smith,BBBY,Bed Bath & Beyond,Market capitalization changes.,[125],2017-07-26
+"July 26, 2017",PKG,Packaging Corporation of America,MUR,Murphy Oil,Market capitalization changes.,[125],2017-07-26
+"July 26, 2017",RMD,ResMed,MNK,Mallinckrodt,Market capitalization changes.,[125],2017-07-26
+"July 26, 2017",MGM,MGM Resorts International,RAI,Reynolds American,British American Tobacco (NYSE MKT:BTI) acquired Reynolds American.,[125],2017-07-26
+"July 7, 2017",BKR,Baker Hughes,BHI,Baker Hughes,Baker Hughes merged with GE Oil & Gas to form a new company.,[126],2017-07-07
+"June 19, 2017",HLT,Hilton,YHOO,Yahoo!,Verizon acquired Yahoo operations; remainder of Yahoo became Altaba.,[127],2017-06-19
+"June 19, 2017",ALGN,Align Technology,TDC,Teradata,Market capitalization changes.,[127],2017-06-19
+"June 19, 2017",ANSS,Ansys,R,Ryder System,Market capitalization changes.,[127],2017-06-19
+"June 19, 2017",RE,Everest Re,MJN,Mead Johnson,Reckitt Benckiser acquired Mead Johnson Nutrition.,[128],2017-06-19
+"June 2, 2017",INFO,IHS Markit,TGNA,Tegna,TGNA completed the corporate spin-off of Cars.com.,[129],2017-06-02
+"April 5, 2017",IT,Gartner,DNB,Dun & Bradstreet,Gartner acquired CEB.,[130],2017-04-05
+"April 4, 2017",DXC,DXC Technology,SWN,Southwestern Energy,"HPE completed the corporate spin-off of Everett, merged with CSC to form DXC Technology.",[131][132],2017-04-04
+"March 20, 2017",AMD,Advanced Micro Devices,URBN,Urban Outfitters,Market capitalization changes.,[133],2017-03-20
+"March 20, 2017",RJF,Raymond James Financial,FTR,Frontier Communications,Market capitalization changes.,[133],2017-03-20
+"March 20, 2017",ARE,Alexandria Real Estate Equities,FSLR,First Solar,Market capitalization changes.,[133],2017-03-20
+"March 16, 2017",SNPS,Synopsys,HAR,Harman International,Samsung Electronics acquired Harman International Industries.,[134],2017-03-16
+"March 13, 2017",DISH,Dish Network,LLTC,Linear Technology,Analog Devices acquired Linear Technology.,[135],2017-03-13
+"March 2, 2017",REG,Regency Centers,ENDP,Endo International,Regency Centers acquired EQY.,[136],2017-03-02
+"March 1, 2017",CBOE,Cboe Holdings,PBI,Pitney Bowes,CBOE acquired BATS.,[136],2017-03-01
+"February 28, 2017",INCY,Incyte,SE,Spectra Energy,SE was acquired by ENB,[136],2017-02-28
+"January 5, 2017",IDXX,Idexx Laboratories,STJ,St Jude Medical,Abbott Laboratories acquired St. Jude Medical.,[137],2017-01-05
+"December 2, 2016",MAA,Mid-America Apartments,OI,Owens-Illinois,Market capitalization changes.,[138],2016-12-02
+"December 2, 2016",EVHC,Envision Healthcare,LM,Legg Mason,Market capitalization changes.,[138],2016-12-02
+"November 1, 2016",ARNC,Arconic,AA,Alcoa,Alcoa completed the corporate spin-off off Arconic.,,2016-11-01
+"September 30, 2016",COTY,Coty,DO,Diamond Offshore Drilling,Siris Capital Group acquired Polycom.,[139],2016-09-30
+"September 22, 2016",COO,The Cooper Companies,HOT,Starwood Hotels and Resorts,MAR acquired Starwood Hotels,[140],2016-09-22
+"September 8, 2016",CHTR,Charter Communications,EMC,EMC Corporation,Dell acquired EMC.,[141],2016-09-08
+"September 6, 2016",MTD,Mettler Toledo,TYC,Tyco International,TYC acquired JCI and retained JCI ticker.,[142],2016-09-06
+"July 5, 2016",FTV,Fortive Corp,CPGX,Columbia Pipeline Group,CPGX was acquired by TRP.,[143],2016-07-05
+"July 1, 2016",LNT,Alliant Energy Corp,GAS,AGL Resources,AGL Resources was acquired by Southern Company.,[144],2016-07-01
+"July 1, 2016",ALB,Albemarle Corporation,TE,TECO Energy,TECO Energy was acquired by EMA.,[143],2016-07-01
+"June 22, 2016",FBHS,Fortune Brands Home & Security,CVC,Cablevision Systems,Cablevision Systems was acquired by Altice.,[145],2016-06-22
+"June 3, 2016",TDG,TransDigm Group,BXLT,Baxalta,SHPG acquired Baxalta.,[146],2016-06-03
+"May 31, 2016",AJG,Arthur J. Gallagher & Co.,CCE,Coca-Cola Enterprises,Coca-Cola Enterprises merged with European bottlers.,[147],2016-05-31
+"May 23, 2016",LKQ,LKQ Corporation,ARG,Airgas,Airgas was acquired by Air Liquide.,[148],2016-05-23
+"May 18, 2016",DLR,Digital Realty,TWC,Time Warner Cable,Time Warner Cable was acquired by Charter.,[149],2016-05-18
+"May 13, 2016",ALK,Alaska Air Group,SNDK,SanDisk,Sandisk was acquired by Western Digital.,[150],2016-05-13
+"May 3, 2016",AYI,Acuity Brands,ADT,ADT,ADT was acquired by Apollo.,[151],2016-05-03
+"April 25, 2016",GPN,Global Payments,GME,GameStop,Global Payments acquired Heartland Payment Systems.,[152],2016-04-25
+"April 18, 2016",ULTA,Ulta Beauty,THC,Tenet Healthcare,,[153],2016-04-18
+"April 8, 2016",UA.C,Under Armour (Class C),,,Under Armour distribution of second class of stock.,[154][155],2016-04-08
+"April 4, 2016",FL,Foot Locker,CAM,Cameron International,Schlumberger acquired Cameron.,[156],2016-04-04
+"March 30, 2016",HOLX,Hologic,POM,Pepco Holdings,Exelon acquired Pepco.,[157],2016-03-30
+"March 30, 2016",CNC,Centene Corporation,ESV,Ensco,Centene acquired Health Net.,[157],2016-03-30
+"March 7, 2016",UDR,UDR,GMCR,Keurig Green Mountain,JAB Holding Company acquired Keurig Green Mountain.,[158],2016-03-07
+"March 4, 2016",AWK,American Water Works,CNX,Consol Energy,,[159],2016-03-04
+"February 22, 2016",CXO,Concho Resources,PCL,Plum Creek Timber,Weyerhaeuser acquired Plum Creek Timber.,[160],2016-02-22
+"February 1, 2016",CFG,Citizens,PCP,Precision Castparts Corporation,,[161],2016-02-01
+"February 1, 2016",FRT,Federal Realty Investment Trust,BRCM,Broadcom Corporation,,[162],2016-02-01
+"January 19, 2016",EXR,Extra Space Storage,ACE,Chubb,ACE Ltd acquired Chubb and retained the CB ticker.,[163],2016-01-19
+"January 5, 2016",WLTW,Willis Towers Watson,FOSL,Fossil Group,Willis Holdings merged with Towers Watson and was renamed Willis Towers Watson.,[164],2016-01-05
+"December 29, 2015",CHD,Church & Dwight,ALTR,Altera,Altera was acquired by Intel.,[165],2015-12-29
+"December 15, 2015",,,CMCSK,Comcast Series K,CMCSK shares were no longer listed.,[166],2015-12-15
+"December 1, 2015",CSRA,CSRA,CSC,Computer Sciences Corporation,CSC completed the corporate spin-off off CSRA.,[167],2015-12-01
+"November 19, 2015",ILMN,Illumina,SIAL,Sigma-Aldrich,Sigma-Aldrich was acquired by Merck KGaA.,[168],2015-11-19
+"November 18, 2015",SYF,Synchrony Financial,GNW,Genworth Financial,GE completed the corporate spin-off of Synchrony Financial.,[169],2015-11-18
+"November 2, 2015",HPE,Hewlett Packard Enterprise,HCBK,Hudson City Bancorp,HPQ completed the corporate spin-off of Hewlett Packard Enterprise.,[170],2015-11-02
+"October 7, 2015",VRSK,Verisk Analytics,JOY,Joy Global,Market capitalization changes.,[171],2015-10-07
+"September 18, 2015",CMCSK,Comcast Class K Special,,,Share class methodology change.,[1],2015-09-18
+"September 18, 2015",FOX,Twenty-First Century Fox Class B,,,Share class methodology change.,,2015-09-18
+"September 18, 2015",NWS,News Corporation Class B,,,Share class methodology change.,,2015-09-18
+"September 2, 2015",UAL,United Continental Holdings,HSP,Hospira,Hospira was acquired.,[172],2015-09-02
+"August 28, 2015",ATVI,Activision Blizzard,PLL,Pall Corporation,Pall was acquired.,[172],2015-08-28
+"July 29, 2015",SIG,Signet Jewelers,DTV,DirecTV,DirecTV was acquired by AT&T.,[173],2015-07-29
+"July 20, 2015",PYPL,PayPal,NE,Noble Corporation,eBay completed the corporate spin-off of PayPal.,[174],2015-07-20
+"July 8, 2015",AAP,Advance Auto Parts,FDO,Family Dollar,Family Dollar was acquired.,[175],2015-07-08
+"July 6, 2015",KHC,Kraft Heinz,KRFT,Kraft Foods,Kraft merged with Heinz.,,2015-07-06
+"July 2, 2015",CPGX,Columbia Pipeline Group,ATI,Allegheny Technologies,Spin off of Columbia Pipeline.,[176],2015-07-02
+"July 1, 2015",JBHT,J.B. Hunt,TEG,Integrys Energy Group,Integrys was acquired.,[177],2015-07-01
+"July 1, 2015",BXLT,Baxalta,QEP,QEP Resources,Baxter completed the corporate spin-off of Baxalta.,[178],2015-07-01
+"June 11, 2015",QRVO,Qorvo,LO,Lorillard Tobacco Company,Lorillard was acquired.,[179],2015-06-11
+"April 7, 2015",O,Realty Income Corporation,WIN,Windstream Communications,Market capitalization changes.,[180],2015-04-07
+"March 23, 2015",AAL,American Airlines Group,AGN,Allergan,Allergan was acquired by Actavis (and changed its name to Allergan).,[181],2015-03-23
+"March 23, 2015",EQIX,Equinix,DNR,Denbury Resources,Market capitalization changes.,[182],2015-03-23
+"March 23, 2015",SLG,SL Green Realty,NBR,Nabors Industries,Market capitalization changes.,,2015-03-23
+"March 23, 2015",HBI,Hanesbrands,AVP,Avon Products,Market capitalization changes.,,2015-03-23
+"March 18, 2015",HSIC,Henry Schein,CFN,Carefusion,Carefusion was acquired by Becton Dickinson.,[182],2015-03-18
+"March 12, 2015",SWKS,Skyworks,PETM,PetSmart,PetSmart was acquired by private equity consortium.,[183],2015-03-12
+"January 27, 2015",HCA,HCA Holdings,SWY,Safeway,Safeway was acquired by a private equity consortium.,[184],2015-01-27
+"January 27, 2015",ENDP,Endo International,COV,Covidien,Covidien was acquired by Medtronic.,[185],2015-01-27
+"December 5, 2014",RCL,Royal Caribbean Cruises,BMS,Bemis Company,Market capitalization changes.,[186],2014-12-05
+"November 5, 2014",LVLT,Level 3 Communications,JBL,Jabil Circuit,Market capitalization changes.,[187],2014-11-05
+"September 20, 2014",URI,United Rentals,BTU,Peabody Energy,Market capitalization changes.,[188],2014-09-20
+"September 20, 2014",UHS,Universal Health Services,GHC,Graham Holdings,Market capitalization changes.,,2014-09-20
+"August 18, 2014",MNK,Mallinckrodt,RDC,Rowan Companies,Market capitalization changes.,[189],2014-08-18
+"August 6, 2014",DISCK,Discovery Communications,,,Class C share distribution.,[190],2014-08-06
+"July 2, 2014",MLM,Martin Marietta,X,United States Steel,Market capitalization changes.,[191],2014-07-02
+"July 1, 2014",AMG,Affiliated Managers Group,FRX,Forest Laboratories,Actavis acquired Forest Laboratories.,[192],2014-07-01
+"June 20, 2014",XEC,Cimarex Energy,IGT,International Game Technology,Market capitalization changes.,[193],2014-06-20
+"May 8, 2014",AVGO,Avago Technologies,LSI,LSI Corporation,Avago acquired LSI.,[194],2014-05-08
+"May 1, 2014",UA,Under Armour,BEAM,Suntory Global Spirits,Beam was acquired by Suntory.,[195],2014-05-01
+"May 1, 2014",NAVI,Navient,SLM,SLM Corporation,SLM completed the corporate spin-off of Navient.,[195],2014-05-01
+"April 3, 2014",GOOGL,Google,,,Google Class C share distribution.,[196],2014-04-03
+"April 2, 2014",ESS,Essex Property Trust,CLF,Cliffs Natural Resources,Market capitalization changes.,[197],2014-04-02
+"March 21, 2014",GMCR,Keurig Green Mountain,WPX,WPX Energy,Market capitalization changes.,[198],2014-03-21
+"January 24, 2014",TSCO,Tractor Supply,LIFE,Life Technologies,Life Technologies was acquired by Thermo Fisher Scientific.,[199],2014-01-24
+"December 23, 2013",ADS,Alliance Data Systems,ANF,Abercrombie & Fitch,Market capitalization changes.,[200],2013-12-23
+"December 23, 2013",MHK,Mohawk Industries,JDSU,JDS Uniphase,Market capitalization changes.,[200],2013-12-23
+"December 23, 2013",FB,Facebook,TER,Teradyne,Market capitalization changes.,[200],2013-12-23
+"December 10, 2013",GGP,General Growth Properties,MOLX,Molex,MOLX was acquired by Koch Industries.,[201],2013-12-10
+"December 2, 2013",ALLE |,Allegion,JCP |,JCPenney,Ingersoll Rand completed the corporate spin-off of Allegion.,[202],2013-12-02
+"November 13, 2013",KORS,Michael Kors,NYX,NYSE Euronext,ICE Exchange acquired NYSE Euronext.,[203],2013-11-13
+"October 29, 2013",RIG,Transocean,DELL,Dell,Founder Michael Dell and Silver Lake Partners acquired Dell.,[204],2013-10-29
+"September 20, 2013",VRTX,Vertex Pharmaceuticals,AMD,Advanced Micro Devices,Market capitalization changes.,[205],2013-09-20
+"September 20, 2013",AME,Ametek,SAI,SAIC,Market capitalization changes.,[205],2013-09-20
+"September 10, 2013",DAL,Delta Air Lines,BMC,BMC Software,BMC was acquired by a consortium.,[206],2013-09-10
+"July 8, 2013",NLSN,Nielsen Holdings,S,Sprint Nextel,Softbank consortium purchase resulted in public float below 50%.,[207],2013-07-08
+"July 1, 2013",NWSA,21st Century Fox,APOL,Apollo Education Group,Market capitalization changes.,[208],2013-07-01
+"June 21, 2013",ZTS,Zoetis,FHN,First Horizon,Pfizer completed the corporate spin-off of Zoetis.,[209],2013-06-21
+"June 6, 2013",GM,General Motors,HNZ,Heinz,HNZ was acquired by a consortium.,[210],2013-06-06
+"May 23, 2013",KSU,Kansas City Southern,DF,Dean Foods,DF was too small after spinoff of White Wave Foods.,[211],2013-05-23
+"May 8, 2013",MAC,Macerich,CVH,Coventry Health Care,CVH was acquired by Aetna.,[212],2013-05-08
+"April 30, 2013",REGN,Regeneron Pharmaceuticals,PCS,MetroPCS,A majority of MetroPCS was acquired by T-Mobile.,[213],2013-04-30
+"February 15, 2013",PVH,PVH,BIG,Big Lots,Market capitalization changes.,[214],2013-02-15
+"January 2, 2013",ABBV,AbbVie,FII,Federated Investors,Abbott Labs completed the corporate spin-off of AbbVie.,[215],2013-01-02
+"December 21, 2012",DLPH,Delphi Automotive,TIE,Titanium Metals,TIE was acquired by Precision Cast Parts.,[216],2012-12-21
+"December 11, 2012",GRMN,Garmin,RRD,RR Donnelley,Market capitalization changes.,[217],2012-12-11
+"December 3, 2012",DG,Dollar General,CBE,Cooper Industries,Cooper was acquired by Eaton Corp. (ETN),[218],2012-12-03
+"October 10, 2012",PETM,PetSmart,SUN,Sunoco,Sunoco was acquired by Energy Transfer Partners (ETP),[219],2012-10-10
+"October 2, 2012",KRFT,Kraft Foods,ANR,Alpha Natural Resources,Kraft split into two companies.,[220],2012-10-02
+"October 2, 2012",MDLZ,Mondelez,KFT,Kraft Foods,Old Kraft Foods was renamed Mondelez.,[221],2012-10-02
+"October 1, 2012",ADT,ADT,LXK,Lexmark,Tyco completed the corporate spin-off of ADT.,[222],2012-10-01
+"October 1, 2012",PNR,Pentair,DV,DeVry,Tyco spin-off merged with Pentair.,[222],2012-10-01
+"September 5, 2012",LYB,LyondellBasell,SHLD,Sears Holdings,SHLD below public float threshold.,[223],2012-09-05
+"July 31, 2012",ESV,Ensco plc,GR,Goodrich Corporation,Goodrich was acquired by United Technologies.,[224],2012-07-31
+"July 2, 2012",STX,Seagate Technology,PGN,Progress Energy,Progress Energy was acquired by Duke Energy.,[225],2012-07-02
+"June 29, 2012",MNST,Monster Beverage,SLE,Sara Lee Corporation,Split up of Sara Lee.,[226],2012-06-29
+"June 5, 2012",LRCX,Lam Research,NVLS,Novellus Systems,Novellus Systems was acquired by Lam Research.,[227],2012-06-05
+"May 21, 2012",ALXN,Alexion Pharmaceuticals,MMI,Motorola Mobility,Motorola Mobility was acquired by Google.,[228],2012-05-21
+"May 17, 2012",KMI,Kinder Morgan,EP,El Paso Corporation,El Paso was acquired by Kinder Morgan.,[229],2012-05-17
+"April 23, 2012",PSX,Phillips 66,SVU,Supervalu,ConocoPhillips completed the corporate spin-off of Phillips 66.,[230],2012-04-23
+"April 3, 2012",FOSL,Fossil Group,MHS,Medco Health Solutions,Medco was acquired by Express Scripts.,[231],2012-04-03
+"March 13, 2012",CCI,Crown Castle,CEG,Constellation Energy Group,Constellation was acquired by Exelon,[232],2012-03-13
+"December 31, 2011",WPX,WPX Energy,CPWR,Compuware,Market capitalization changes.,[233],2011-12-31
+"December 20, 2011",TRIP,TripAdvisor,TLAB,Tellabs,Expedia completed the corporate spin-off of TripAdvisor.,[234],2011-12-20
+"December 16, 2011",BWA,BorgWarner,AKS,AK Steel,Market capitalization changes.,[235],2011-12-16
+"December 16, 2011",PRGO,Perrigo,MWW,Monster Worldwide,Market capitalization changes.,,2011-12-16
+"December 16, 2011",DLTR,Dollar Tree,WFR,MEMC Electronic Materials,Market capitalization changes.,,2011-12-16
+"December 12, 2011",GAS,AGL Resources.,GAS,Nicor Gas,"Nicor was acquired by AGL, which retained the GAS ticker.",[236],2011-12-12
+"November 18, 2011",CBE,Cooper Industries,JNS,Janus Capital Group,Market capitalization changes.,[237],2011-11-18
+"October 31, 2011",XYL,Xylem,ITT |,ITT,ITT Corp. completed the corporate spin-off of Xylem.,[238],2011-10-31
+"October 14, 2011",TEL,TE Connectivity,CEPH,Cephalon,Cephalon was acquired by Teva Pharmaceutical Industries.,[239],2011-10-14
+"September 23, 2011",MOS,The Mosaic Company,NSM,National Semiconductor,National Semi was acquired by Texas Instruments.,[240],2011-09-23
+"July 5, 2011",ACN,Accenture,MI,Marshall & Ilsley,Marshall & Ilsley was acquired by Bank of Montreal.,[241][242],2011-07-05
+"June 30, 2011",MPC,Marathon Oil,RSH,RadioShack,Market capitalization changes.,[243],2011-06-30
+"June 1, 2011",ANR,Alpha Natural Resources,MEE,Massey Energy,Alpha Natural Resources acquired Massey Energy.,[244],2011-06-01
+"April 27, 2011",CMG,Chipotle Mexican Grill,NOVL,Novell,Novell was acquired by private equity firms.,[245],2011-04-27
+"April 1, 2011",BLK,BlackRock,GENZ,Genzyme,Genzyme was acquired by Sanofi Aventis.,[246],2011-04-01
+"March 31, 2011",EW,Edwards Lifesciences,Q,Qwest Communications,Qwest was acquired by CenturyLink.,[247],2011-03-31
+"February 28, 2011",COV,Covidien,MFE,McAfee,McAfee was acquired by Intel.,[248],2011-02-28
+"February 25, 2011",JOYG,Joy Global,AYE,Allegheny Energy,Alleghany was acquired by First Energy.,[249],2011-02-25
+"January 3, 2011",MMI,Motorola Mobility,MDP,Meredith Corp,Motorola completed the corporate spin-off of Motorola Mobility.,[250],2011-01-03
+"December 17, 2010",CVC,Cablevision,KG,King Pharmaceuticals,King was acquired by Pfizer.,[251],2010-12-17
+"December 17, 2010",FFIV,F5 Networks,EK,Eastman Kodak,Market capitalization changes.,[251],2010-12-17
+"December 17, 2010",NFLX,Netflix,ODP,Office Depot,Market capitalization changes.,,2010-12-17
+"December 17, 2010",NFX,Newfield Exploration,NYT,The New York Times Company,Market capitalization changes.,,2010-12-17
+"November 17, 2010",IR,Ingersoll-Rand,PTV,Pactiv,Reynolds Group Holdings acquired Pactiv.,[252],2010-11-17
+"August 26, 2010",TYC,Tyco International,SII,Smith International,Smith was acquired by Schlumberger.,[253],2010-08-26
+"July 14, 2010",CB,Chubb,MIL,Millipore,Millipore was acquired by Merck KGaA.,[254],2010-07-14
+"June 30, 2010",QEP,QEP Resources,STR,Questar,"Company split. QEP retained, but ticker changed.",[255],2010-06-30
+"June 28, 2010",KMX,CarMax,XTO,XTO Energy,XTO was acquired by ExxonMobil.,[256],2010-06-28
+"April 29, 2010",CERN,Cerner,BJS,BJ Services,BJ Services was acquired by Baker Hughes.,[257],2010-04-29
+"February 26, 2010",HP,Helmerich & Payne,RX,IMS Health,IMS was acquired by affiliates of TPG Capital,[258],2010-02-26
+"December 18, 2009",V,Visa,CIEN,Ciena,Market capitalization changes.,[259],2009-12-18
+"December 18, 2009",MJN,Mead Johnson Nutrition,DYN,Dynegy,Market capitalization changes.,[259],2009-12-18
+"December 18, 2009",CLF,Cliffs Natural Resources,KBH,KB Home,Market capitalization changes.,[259],2009-12-18
+"December 18, 2009",SAI,SAIC,CVG,Convergys,Market capitalization changes.,[259],2009-12-18
+"December 18, 2009",ROST,Ross Stores,MBI,MBIA,Market capitalization changes.,[259],2009-12-18
+"November 3, 2009",PCLN,Priceline.com,SGP,Schering-Plough,Schering-Plough was acquired by Merck & Co.,[260],2009-11-03
+"September 28, 2009",ARG,Airgas,CBE,Cooper Industries,Cooper redomesticated to Ireland.,[261],2009-09-28
+"August 19, 2009",FMC,FMC Corporation,CTX,Centex Corp.,Centex was acquired by Pulte Homes.,[262],2009-08-19
+"June 29, 2009",PCS,MetroPCS,,,,[263],2009-06-29
+"June 25, 2009",,,TEL,TE Connectivity,"Tyco Electronics was removed because it was reincorporating in Switzerland, making it ineligible for inclusion.",[263],2009-06-25
+"June 5, 2009",FTI,FMC Technologies,COV,Covidien,"Covidien moved its place of incorporation to Ireland, making it ineligible for inclusion in the index.",,2009-06-05
+"March 3, 2009",HRL,Hormel Foods,ACAS,American Capital,Market capitalization changes.,[264],2009-03-03
+"March 3, 2009",VTR,Ventas,JNY,Jones Apparel Group,Market capitalization changes.,[264],2009-03-03
+"December 31, 2008",OI,Owens-Illinois,WB,Wachovia Bank,Wachovia Bank was acquired by Wells Fargo.,[265],2008-12-31
+"September 16, 2008",HRS,Harris Corporation,LEH,Lehman Brothers,Lehman Brothers filed for bankruptcy.,[266],2008-09-16
+"September 12, 2008",CRM,Salesforce,FRE,Freddie Mac,Market capitalization changes.,[267],2008-09-12
+"September 12, 2008",FAST,Fastenal,FNM,Fannie Mae,Market capitalization changes.,[267],2008-09-12
+"July 1, 2008",AKS,AK Steel,CFC,Countrywide Financial Corp,Market capitalization changes.,[268],2008-07-01
+"June 23, 2008",COG,Cabot Oil & Gas,BC,Brunswick,Market capitalization changes.,[269],2008-06-23
+"June 23, 2008",MEE,Massey Energy,OMX,OfficeMax,Market capitalization changes.,[269],2008-06-23
+"June 10, 2008",LO,Lorillard Tobacco Company,ABK,Ambac Financial,Market capitalization changes.,[270][271],2008-06-10
+"December 20, 2007",RRC,Range Resources,TRB,Tribune Media,Tribune was acquired.,[272],2007-12-20
+"December 13, 2007",GME,GameStop,DJ,Dow Jones,Dow Jones was acquired by News Corporation.,[273],2007-12-13
+"October 26, 2007",JEC,Jacobs Engineering Group,AV,Avaya,Avaya was acquired.,[274],2007-10-26
+"October 2, 2007",EXPE,Expedia,SLR,Solectron,Solectron was acquired by Flextronics.,[275],2007-10-02
+"October 1, 2007",TDC,Teradata,NCR,NCR Corporation,NCR Corporation completed the corporate spin-off of Teradata.,[275],2007-10-01
+"September 27, 2007",TSO,Tesoro Corporation,MXIM,Maxim Integrated Products,MXIM was delisted from NASDAQ exchange.,[275],2007-09-27
+"September 26, 2007",ICE,Intercontinental Exchange,FDC,First Data,FDC was acquired by KKR.,[275],2007-09-26
+"August 24, 2007",LUK,Leucadia National,KSE,KeySpan,KeySpan was acquired by National Grid plc.,[276],2007-08-24
+"July 2, 2007",DFS,Discover Financial,ADCT,ADC Telecommunications,Discover Financial Services was listed on New York Stock Exchange.,[277],2007-07-02
+"March 30, 2007",KFT,Kraft Foods,TSG,Sabre Corporation,Sabre was acquired.,[278],2007-03-30
+"January 10, 2007",AVB,AvalonBay Communities,SBL,Symbol Technologies,Symbol Technologies was acquired by Motorola.,[279],2007-01-10
+"June 2, 2006",JNPR,Juniper Networks,ABS,Albertsons,Albertsons was acquired by SuperValu and CVS Corp.,[280],2006-06-02
+"November 18, 2005",AMZN,Amazon,T,AT&T Corporation,AT&T Corp. was acquired by SBC Communications,[281],2005-11-18
+"July 1, 2005",STZ,Constellation Brands,GLK,Great Lakes Chemical,Great Lakes Chemical was acquired by Crompton Corp.,[282],2005-07-01
+"September 25, 2003",ESRX,Express Scripts,QTRN,Quintiles Transnational,Acquired.,,2003-09-25
+"December 5, 2000",INTU,Intuit,BS,Bethlehem Steel,Market capitalization changes.,[283],2000-12-05
+"December 5, 2000",SBL,Symbol Technologies,OI,Owens-Illinois,Market capitalization changes.,[283],2000-12-05
+"December 5, 2000",AYE,Allegheny Energy,GRA,WR Grace,Market capitalization changes.,[283],2000-12-05
+"December 5, 2000",ABK,Ambac Financial,CCK,Crown Holdings,Market capitalization changes.,[283],2000-12-05
+"July 27, 2000",JDSU,JDS Uniphase,RAD,Rite Aid,Market capitalization changes.,[284],2000-07-27
+"June 12, 2000",CVG,Convergys,TMC,Times Mirror,Tribune Co. acquired Times Mirror.,,2000-06-12
+"June 7, 2000",SBUX,Starbucks,SMS,Shared Medical Systems,Siemens AG acquired Shared Medical Systems.,[285],2000-06-07
+"December 8, 1999",YHOO,Yahoo!,LDW,Laidlaw,Market capitalization changes.,[286],1999-12-08
+"June 9, 1999",WLP,Wellpoint,HPH,Harnischfeger Industries,Harnischfeger filed for bankruptcy.,[287],1999-06-09
+"April 12, 1999",ACT,Actavis,,,Actavis plc was added to the S&P 500.,,1999-04-12
+"December 11, 1998",FSR,Firstar,AN,Amoco,BP purchased Amoco.,[288],1998-12-11
+"December 11, 1998",CCL,Carnival Corporation,GRN,General Re,Berkshire Hathaway acquired General Re.,[288],1998-12-11
+"December 11, 1998",CPWR,Compuware,SUN,SunAmerica,AIG acquired SunAmerica.,[288],1998-12-11
+"June 17, 1997",CCR,Countrywide Credit Industries,USL,USLife,AIG acquired USLife.,[289],1997-06-17
+"September 30, 1994",NCC,National City,MCK,McKesson,McKesson sold PCS Health Services to Eli Lilly.,[290],1994-09-30
+"July 1, 1976",BUD,Anheuser Busch,HNG,Houston Natural Gas,"S&P 500 reorganized to have fewer industrials and utilities, and more financial companies to add ""new strength and breadth"".",[291],1976-07-01
+"July 1, 1976",DIS,The Walt Disney Company,AYE,Allegheny Energy,"S&P 500 reorganized to have fewer industrials and utilities, and more financial companies to add ""new strength and breadth"".",[291],1976-07-01

@@ -1,0 +1,7 @@
+/content/drive/MyDrive/Kairos/code/kairos/panel.py:14: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  w["in_index"] = p.pivot(index="date", columns="symbol", values="in_index").fillna(False).astype(bool)
+h 1 done 985 s
+h 5 done 1194 s
+h 10 done 1302 s
+h 20 done 1360 s
+{"run": "baselines_20261201-203708", "settings": {"panel": "data/panel/daily_v4.parquet", "start": "2017-01-03", "exam_start": "2025-11-28", "horizons": [1, 5, 10, 20], "N": [10, 20, 30], "cost_bps": [5, 15], "sector_cap": 0.25, "random_seeds": 20}, "code_sha1": "ca1bbacfcf", "panel_rows": 1479972, "seconds": 1360, "first_rebalance": "2017-01-03", "note": "pre-exam only; exam period untouched"}
