@@ -1,2 +1,2 @@
-# Project-Argos
-Trader
+# Kairos
+Trading oracle
