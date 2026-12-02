@@ -45,6 +45,17 @@ These are the Colab session notebooks, saved with their outputs. They are a reco
 - **Cells 32+:** saving and filing these notebooks.
 - Note: cells 0 and 25 were overwritten during the session (setup cells), so their first versions are lost.
 
+## 06_2026-12-01to02 (kairos 6), RECONSTRUCTED
+- The original scratchpad was never saved. This file rebuilds its steps (setup, Tiingo download thread, keep-alive) and records its result on Drive: 499 company files + 9 empty markers in `data/checks/sweep_20261130/tiingo/`. Not a verbatim copy.
+
+## 07_2026-12-02 (kairos 7), 38 cells
+- **Cells 1-5:** full Tiingo comparison, closing-auction check of close mismatches, Nordstrom minute data. -> `c14_*`, `c14b_*`
+- **Cells 6-13:** dividend audit (Yahoo third source, Irish/Dutch net-of-tax, CUSIP duplicates, COR check). -> `c14c_*`, `c14d_*`, `c14e_*`
+- **Cells 18-24:** CUSIP dedupe installed in `kairos/returns.py`; 347 dividend corrections; 14 close fixes.
+- **Cells 25-33:** spin-off audit, split-ratio scan, filings-based spin values, BKR rule B. -> `manual_*.csv`
+- **Cells 34-36:** v4.2 inputs and rebuild (`data_rebuild/20261202-220640_v42`).
+- Note: the browser connection dropped before the final save; the last 12 cells were written back from the exact code sent, without outputs (results are in the files above).
+
 ## Not yet in a rerunnable script (being fixed: `code/scripts/rebuild_dataset.py`)
 - Universe and entity mapping, the download, and the first clean panel (notebook 01, cells 7–20).
 - Duplicate-history removal, recovered histories and joins, membership relabels (notebook 03, cells 5–15).
