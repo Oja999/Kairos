@@ -1,0 +1,47 @@
+[     0s] inputs from /content/drive/MyDrive/Kairos/data_rebuild/20261202_v42_inputs/data | derive March 2020 fixes: True
+/content/drive/MyDrive/Kairos/code/scripts/rebuild_dataset.py:104: FutureWarning: The behavior of DataFrame concatenation with empty or all-NA entries is deprecated. In a future version, this will no longer exclude empty or all-NA columns when determining the result dtypes. To retain the old behavior, exclude the relevant entries before the concat operation.
+  raw = pd.concat([pd.read_parquet(f"{DI}/bars_raw/{f}") for f in fr], ignore_index=True)
+/content/drive/MyDrive/Kairos/code/scripts/rebuild_dataset.py:105: FutureWarning: The behavior of DataFrame concatenation with empty or all-NA entries is deprecated. In a future version, this will no longer exclude empty or all-NA columns when determining the result dtypes. To retain the old behavior, exclude the relevant entries before the concat operation.
+  adj = pd.concat([pd.read_parquet(f"{DI}/bars_all/{f}") for f in fa], ignore_index=True)
+[     5s] bar files 187 187 rows (1790398, 10) (1790398, 10)
+[    11s] base panel (1773904, 16) 738
+[    30s] coverage gaps refetched: 20 [('AABA', 'AABA'), ('ADS', 'BFH'), ('APTV', 'APTV'), ('ARNC', 'ARNC'), ('BBBY', 'NXH'), ('BHGE', 'BKR'), ('CCEP', 'CCEP'), ('DD', 'DD'), ('FBHS', 'FBIN'), ('FTI', 'FTI'), ('GPS', 'GAP'), ('HFC', 'DINO'), ('IR', 'IR'), ('LLL', 'JXJT'), ('MNK', 'MNKTQ'), ('PX', 'RPC'), ('SNDK', 'SNDK'), ('UAA', 'UAA'), ('WYND', 'TNL'), ('XL', 'SPRU')]
+[    35s] AA asof 2016-10-05 192
+[    35s] AA asof 2016-06-01 192
+[    36s] DLPH asof 2017-11-16 474
+[    36s] DLPH asof 2017-06-01 474
+[    44s] fetched 47 | empty or failed: [('AABA', 'AABA'), ('CCEP', 'CCEP'), ('WYND', 'TNL')]
+[    49s] joined panel (1780624, 11) 736 dup sym/date: 0
+[    50s] already open BE
+[    50s] already open P
+[    50s] already open VYLR
+[    50s] already open TWLO
+[    50s] already open OKTA
+[    50s] membership v2 (795, 7) v3 (796, 7)
+[    66s] sourced corrections that overrode Alpaca's adjusted series: [['AIV', '2019-02-21'], ['BKR', '2017-07-05'], ['FOX', '2019-03-19'], ['FOXA', '2019-03-19'], ['GAP', '2020-04-07'], ['JCI', '2016-09-06'], ['TDG', '2025-09-02']]
+[    66s] why: {'agree': 1776672, 'no_return_first_gap_or_filler': 3047, 'dividend_from_alpaca': 806, 'spinoff_own_child_priced': 74, 'raw_continuous_own': 9, 'manual_correction_own': 7, 'unrecorded_event_alpaca': 7, 'split_own': 2}
+[    66s] blank where a return should exist: []
+[    76s] spells under 99% coverage: []
+[   113s] PSKY (11.74, 43107823)
+[   115s] exit terms for an entity with no exit: PX
+[   116s] exit terms for an entity with no exit: DISCA
+[   116s] exits still without sourced terms: [['DTV', '2019-09-30', '2015-07-26'], ['AABA', '2019-10-02', '2017-06-18']]
+[   116s] manual exit values: [['BRCM', 0.0338], ['PCP', 0.0002], ['PCL', 0.0014], ['GMCR', 0.0036], ['POM', 0.2042], ['CAM', 0.001], ['ADT', 0.0005], ['SNDK@2016', 0.0012], ['TWC', 0.0021], ['ARG', 0.0003], ['CCE', 0.0341], ['BXLT', 0.0031], ['CVC', 0.0009], ['CPGX', 0.0004], ['GAS', 0.0005], ['TE', -0.0033], ['JCI@2016', 0.0038], ['EMC', 0.0121], ['HOT', -0.0032], ['STJ', 0.0025], ['SE', -0.0], ['LLTC', -0.0], ['HAR', 0.0045], ['JOY', 0.0], ['MJN', 0.0002], ['RAI', 0.0071], ['WFM', 0.0002], ['SPLS', 0.0], ['LVLT', 0.0031], ['BCR', 0.0015], ['SNI', -0.0003], ['CSRA', 0.0005], ['MON', 0.0004], ['TWX', 0.0173], ['GGP', 0.0037], ['XL', 0.0002], ['ANDV', -0.023], ['EVHC', 0.0002], ['CA', 0.0014], ['COL', 0.0022], ['AET', -0.0021], ['ESRX', 0.002], ['SCG', 0.0006], ['DNB', 0.0003], ['NFX', -0.0015], ['LLL', 0.0029], ['RHT', 0.0122], ['APC', 0.0008], ['TSS', -0.0047], ['CELG', 0.0039], ['VIAB', 0.0037], ['STI', 0.0016], ['WCG', -0.0], ['RTN', -0.0033], ['DISCK', 0.002], ['ABMD', 0.0]]
+[   116s] delistings 119 in window 96
+[   116s] sector snapshot rows 22680 unmapped 3
+[   257s] v2 (1780624, 23) in-index names/day 502 506
+
+64 Failed downloads:
+['JNPR', 'DISCK', 'PLL', 'RTN', 'MXIM', 'QEP', 'HOLX', 'NLSN', 'DFS', 'LM', 'JWN', 'ATVI', 'CERN', 'CTLT', 'FTR', 'DAY', 'KSU', 'SWN', 'FRC', 'ETFC', 'FLIR', 'FL', 'XLNX', 'PXD', 'ENDP', 'XEC', 'MRO', 'PDCO', 'WBA', 'DRE', 'PBCT', 'SRCL', 'TWTR', 'HES', 'SIVB', 'CTXS', 'ALXN', 'DISH', 'ABMD', 'VAR', 'DO', 'NBL', 'CXO', 'AGN', 'ESV', 'TIF']: YFTzMissingError('possibly delisted; no timezone found')
+['IPG', 'TGNA', 'K', 'NE', 'HBI', 'EXE', 'CMA', 'QRVO', 'INFO', 'EA', 'LEG', 'CTRA', 'SEE', 'PARA', 'AVB', 'SBNY', 'ANSS', 'WBD']: YFPricesMissingError('possibly delisted; no price data found  (1d 2020-02-03 -> 2020-05-01) (Yahoo error = "Data doesn\'t exist for startDate = 1580706000, endDate = 1588305600")')
+/content/drive/MyDrive/Kairos/code/scripts/rebuild_dataset.py:478: DeprecationWarning: DataFrameGroupBy.apply operated on the grouping columns. This behavior is deprecated, and in a future version of pandas the grouping columns will be excluded from the operation. Either pass `include_groups=False` to exclude the groupings or explicitly select the grouping columns after groupby to silence this warning.
+  calm = w[w.date.between("2020-02-03", "2020-02-21")].groupby("symbol").apply(lambda x: (x.c / x.c_y).median())
+[   334s] March fix: Yahoo not trusted for ['CBOE', 'HWM', 'ODFL', 'RTX', 'SW', 'TT']
+[   366s] March fixes derived 293 | saved 292 | both 292 | only saved 0 | only derived 1 | |c_fixed diff| > 0.1%: 0
+[   486s] trimmed rows: 300652 | entities removed entirely: ['ATI', 'DTV', 'NE', 'PLL', 'QEP']
+[   489s] halt days kept with return 0: [['BHF', '2017-07-26'], ['BIIB', '2020-11-06'], ['BIIB', '2023-06-09'], ['XLRE', '2016-01-25'], ['XLRE', '2016-02-16']]
+[   492s] v3 (1479972, 25) fixed closes 332 returns recomputed 660
+[   492s] SPY total return 3.2671
+[   492s] RSP total return 2.4685
+[   507s] COMPARE {"rows_old": 1479972, "rows_new": 1479972, "only_old": 378, "only_new": 378, "cols_only_old": [], "cols_only_new": [], "o": 0, "h": 0, "l": 0, "c": 14, "v": 0, "vwap": 0, "c_adj": 0, "r": 392, "r_tr": 393, "r_alp": 1, "split_mult": 11, "dividend": 364, "dividend_used": 363, "delist_r": 0, "why": 75, "in_index": 0, "gics": 0, "sector_source": 62, "life": 0, "asof_date": 0, "delist_basis": 0, "membership_windows_v2.csv": "DIFFERENT (795, 7) vs (795, 7)", "membership_windows_v3.csv": "DIFFERENT (796, 7) vs (796, 7)", "sector_snapshots_by_entity.csv": "DIFFERENT (22680, 3) vs (22680, 3)", "panel/delisting_returns.csv": "DIFFERENT (120, 14) vs (119, 14)"}
+[   507s] DONE /content/drive/MyDrive/Kairos/data_rebuild/20261202-220640_v42
