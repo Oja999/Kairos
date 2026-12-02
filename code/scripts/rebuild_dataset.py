@@ -197,7 +197,8 @@ plan = {
     "EVHC": [todf(("AMSG_pre", "EVHC"), "EVHC"), keep("EVHC", a="2016-12-02")],
     "MNK": [todf(("MNK", "MNKTQ"), "MNK"), todf(("MNK_late", "MNK"), "MNK")],
     "SNDK@2016": [todf(("SNDK", "SNDK"), "SNDK@2016"), todf(("SNDK_late", "SNDK@2016"), "SNDK@2016")],
-    "BHI": [todf(("BHI", "BHI"), "BHI")],
+    # Baker Hughes Inc -> BHGE Class A 1:1 + $17.50 special dividend (2017-07-03 close; BHGE trades from 07-05): merger rule B
+    "BKR": [todf(("BHI", "BHI"), "BKR"), keep("BKR", a="2017-07-05")],
     "FTI": [todf(("FTI", "FTI"), "FTI", b="2017-01-13"), keep("FTI", a="2017-01-17")],
     "APTV": [todf(("DLPH_early", "APTV"), "APTV", b="2017-11-16"), keep("APTV", a="2017-11-17")],
     # Under Armour: until 2016-12-06 class A traded as "UA" and class C as "UA.C"; on 2016-12-07 they became UAA and UA.
@@ -211,7 +212,7 @@ plan = {
     "BBWI": [keep("LB", b="2021-08-02", ent="BBWI"), keep("BBWI", a="2021-08-03")],   # L Brands renamed BBWI after the VSCO spin; "LB" later = LandBridge
     "SNDK": [keep("SNDK", a="2024-01-01")],
 }
-drop = set(plan) | {"ARNC", "SPRU", "JXJT", "NXH", "RPC", "MNKTQ", "CCEP", "LB", "PX", "MYL", "DISCA"}
+drop = set(plan) | {"ARNC", "SPRU", "JXJT", "NXH", "RPC", "MNKTQ", "CCEP", "LB", "PX", "MYL", "DISCA", "BHI"}
 p2 = pd.concat([p[~p.symbol.isin(drop)][COLS]] + [pd.concat(v, ignore_index=True).drop_duplicates("date") for v in plan.values()], ignore_index=True)
 p2 = p2.sort_values(["symbol", "date"]).reset_index(drop=True)
 log("joined panel", p2.shape, p2.symbol.nunique(), "dup sym/date:", int(p2.duplicated(["symbol", "date"]).sum()))
@@ -245,10 +246,12 @@ for tk, ent in [("IR", "TT"), ("BHGE", "BHI"), ("JCI", "JCI@2016")]:
     i = m2[(m2.ticker == tk) & (m2.entity == ent)].index; m2.loc[i, "w1"] = (pd.to_datetime(m2.loc[i, "max"]) + pd.Timedelta(days=130)).dt.strftime("%Y-%m-%d")
 for tk, ent in [("IR", "IR"), ("BHGE", "BKR"), ("JCI", "JCI")]:
     i = m2[(m2.ticker == tk) & (m2.entity == ent)].index; m2.loc[i, "w0"] = (pd.to_datetime(m2.loc[i, "min"]) - pd.Timedelta(days=400)).dt.strftime("%Y-%m-%d")
+m2.loc[(m2.ticker == "BHGE") & (m2.entity == "BHI"), "entity"] = "BKR"   # merger rule B: BHI history continues as BKR (spells still meet 07-03/07-05)
 m2.to_csv(f"{OUT}/membership_windows_v2.csv", index=False)
 m_ca = m2.copy()                                            # relabels are not renames: stop them acting as rename links for corporate actions
-fix = (m_ca.ticker == "CCEP") & (m_ca.entity == "CCE") | (m_ca.ticker == "BHGE") & (m_ca.entity == "BHI") | (m_ca.ticker == "SNDK") & (m_ca.entity == "SNDK@2016")
+fix = (m_ca.ticker == "CCEP") & (m_ca.entity == "CCE") | (m_ca.ticker == "SNDK") & (m_ca.entity == "SNDK@2016")
 m_ca.loc[fix, "ticker"] = m_ca.loc[fix, "entity"]
+m_ca.loc[(m_ca.ticker == "BHGE") & (m_ca["max"] == "2017-07-03"), "ticker"] = "BHI"   # Alpaca files Baker Hughes Inc actions under BHI
 # ticker JCI belongs to old Johnson Controls until 2016-09-02 and to the combined company after: no overlap for corporate actions
 m_ca.loc[(m_ca.ticker == "JCI") & (m_ca.entity == "JCI@2016"), "w1"] = "2016-09-02"
 m_ca.loc[(m_ca.ticker == "JCI") & (m_ca.entity == "JCI"), "w0"] = "2016-09-03"

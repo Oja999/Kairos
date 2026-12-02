@@ -17,3 +17,352 @@ COST,2026-11-24,30.0,yes,special dividend $30 on the ex-date per Yahoo actions; 
 FOXA,2019-03-19,38.0003,yes,"cash part of the Disney exchange (0.736817 x $51.572626); https://www.sec.gov/Archives/edgar/data/1754301/ (Fox Corp 8-K12B ex99.1, 2019-03-19) + 21CF release 2019-03-18: 0.263183 of each 21CF share -> 1/3 FOX share; remaining 0.736817 -> Disney $51.572626"
 FOX,2019-03-19,38.0003,yes,"cash part of the Disney exchange (0.736817 x $51.572626); https://www.sec.gov/Archives/edgar/data/1754301/ (Fox Corp 8-K12B ex99.1, 2019-03-19) + 21CF release 2019-03-18: 0.263183 of each 21CF share -> 1/3 FOX share; remaining 0.736817 -> Disney $51.572626"
 GAP,2020-04-07,0.0,yes,"Q1-2020 $0.2425 was DEFERRED a year (record 2021-04-07, paid 2021-04-28) - Gap 10-Q Q1 FY2020 https://www.sec.gov/Archives/edgar/data/39911/000003991120000069/q1202010-qdocument.htm ; Alpaca lists it on both dates, the 2021-04-06 row is the real one"
+ACN,2023-04-12,1.12,yes,gross declared amount: Yahoo + Tiingo agree; Alpaca stored net of withholding tax (0.84) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+ACN,2023-07-12,1.12,yes,gross declared amount: Yahoo + Tiingo agree; Alpaca stored net of withholding tax (0.84) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+ACN,2024-01-17,1.29,yes,gross declared amount: Yahoo + Tiingo agree; Alpaca stored net of withholding tax (0.9675) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+ACN,2024-04-10,1.29,yes,gross declared amount: Yahoo + Tiingo agree; Alpaca stored net of withholding tax (0.9675) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+ACN,2024-07-11,1.29,yes,gross declared amount: Yahoo + Tiingo agree; Alpaca stored net of withholding tax (0.9675) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+ACN,2024-10-10,1.48,yes,gross declared amount: Yahoo + Tiingo agree; Alpaca stored net of withholding tax (1.11) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+ACN,2025-01-16,1.48,yes,gross declared amount: Yahoo + Tiingo agree; Alpaca stored net of withholding tax (1.11) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+ACN,2025-04-10,1.48,yes,gross declared amount: Yahoo + Tiingo agree; Alpaca stored net of withholding tax (1.11) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+ACN,2025-07-10,1.48,yes,gross declared amount: Yahoo + Tiingo agree; Alpaca stored net of withholding tax (1.11) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+ACN,2026-04-09,1.63,yes,gross declared amount: Yahoo + Tiingo agree; Alpaca stored net of withholding tax (1.2225) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+ACN,2026-07-09,1.63,yes,gross declared amount: Yahoo + Tiingo agree; Alpaca stored net of withholding tax (1.2225) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+ACN,2026-10-13,1.71,yes,gross declared amount: Yahoo + Tiingo agree; Alpaca stored net of withholding tax (1.2825) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+ALLE,2023-06-14,0.45,yes,gross declared amount: Yahoo + Tiingo agree; Alpaca stored net of withholding tax (0.3375) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+ALLE,2023-09-15,0.45,yes,gross declared amount: Yahoo + Tiingo agree; Alpaca stored net of withholding tax (0.3375) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+ALLE,2023-12-15,0.45,yes,gross declared amount: Yahoo + Tiingo agree; Alpaca stored net of withholding tax (0.3375) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+ALLE,2024-03-14,0.48,yes,gross declared amount: Yahoo + Tiingo agree; Alpaca stored net of withholding tax (0.36) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+ALLE,2024-06-14,0.48,yes,gross declared amount: Yahoo + Tiingo agree; Alpaca stored net of withholding tax (0.36) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+ALLE,2024-09-20,0.48,yes,gross declared amount: Yahoo + Tiingo agree; Alpaca stored net of withholding tax (0.36) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+ALLE,2024-12-17,0.48,yes,gross declared amount: Yahoo + Tiingo agree; Alpaca stored net of withholding tax (0.36) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+ALLE,2025-03-14,0.51,yes,gross declared amount: Yahoo + Tiingo agree; Alpaca stored net of withholding tax (0.3825) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+ALLE,2025-06-13,0.51,yes,gross declared amount: Yahoo + Tiingo agree; Alpaca stored net of withholding tax (0.3825) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+ALLE,2026-03-13,0.55,yes,gross declared amount: Yahoo + Tiingo agree; Alpaca stored net of withholding tax (0.4125) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+ALLE,2026-06-15,0.55,yes,gross declared amount: Yahoo + Tiingo agree; Alpaca stored net of withholding tax (0.4125) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+ALLE,2026-09-15,0.55,yes,gross declared amount: Yahoo + Tiingo agree; Alpaca stored net of withholding tax (0.4125) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+AON,2023-04-28,0.615,yes,gross declared amount: Yahoo + Tiingo agree; Alpaca stored net of withholding tax (0.46125) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+AON,2023-07-31,0.615,yes,gross declared amount: Yahoo + Tiingo agree; Alpaca stored net of withholding tax (0.46125) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+AON,2023-10-31,0.615,yes,gross declared amount: Yahoo + Tiingo agree; Alpaca stored net of withholding tax (0.46125) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+AON,2024-01-31,0.615,yes,gross declared amount: Yahoo + Tiingo agree; Alpaca stored net of withholding tax (0.46125) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+AON,2024-04-30,0.675,yes,gross declared amount: Yahoo + Tiingo agree; Alpaca stored net of withholding tax (0.50625) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+AON,2024-08-01,0.675,yes,gross declared amount: Yahoo + Tiingo agree; Alpaca stored net of withholding tax (0.50625) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+AON,2024-11-01,0.675,yes,gross declared amount: Yahoo + Tiingo agree; Alpaca stored net of withholding tax (0.50625) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+AON,2025-02-03,0.675,yes,gross declared amount: Yahoo + Tiingo agree; Alpaca stored net of withholding tax (0.50625) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+AON,2025-05-01,0.745,yes,gross declared amount: Yahoo + Tiingo agree; Alpaca stored net of withholding tax (0.55875) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+AON,2025-08-01,0.745,yes,gross declared amount: Yahoo + Tiingo agree; Alpaca stored net of withholding tax (0.55875) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+AON,2026-05-01,0.82,yes,gross declared amount: Yahoo + Tiingo agree; Alpaca stored net of withholding tax (0.615) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+AON,2026-08-03,0.82,yes,gross declared amount: Yahoo + Tiingo agree; Alpaca stored net of withholding tax (0.615) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+AON,2026-11-02,0.82,yes,gross declared amount: Yahoo + Tiingo agree; Alpaca stored net of withholding tax (0.615) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+CRH,2023-03-16,1.03,yes,gross declared amount: Yahoo agree; Alpaca stored net of withholding tax (0.772969) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+CRH,2023-10-19,0.25,yes,gross declared amount: Yahoo agree; Alpaca stored net of withholding tax (0.1875) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+CRH,2023-12-14,1.08,yes,gross declared amount: Yahoo agree; Alpaca stored net of withholding tax (0.81) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+CRH,2024-03-14,0.35,yes,gross declared amount: Yahoo agree; Alpaca stored net of withholding tax (0.2625) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+CRH,2024-05-23,0.35,yes,gross declared amount: Yahoo agree; Alpaca stored net of withholding tax (0.2625) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+CRH,2024-08-23,0.35,yes,gross declared amount: Yahoo agree; Alpaca stored net of withholding tax (0.2625) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+CRH,2024-11-22,0.35,yes,gross declared amount: Yahoo agree; Alpaca stored net of withholding tax (0.2625) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+CRH,2025-03-14,0.37,yes,gross declared amount: Yahoo agree; Alpaca stored net of withholding tax (0.2775) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+CRH,2025-05-23,0.37,yes,gross declared amount: Yahoo agree; Alpaca stored net of withholding tax (0.2775) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+CRH,2026-03-06,0.39,yes,gross declared amount: Yahoo agree; Alpaca stored net of withholding tax (0.2925) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+CRH,2026-05-15,0.39,yes,gross declared amount: Yahoo agree; Alpaca stored net of withholding tax (0.2925) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+CRH,2026-08-14,0.39,yes,gross declared amount: Yahoo agree; Alpaca stored net of withholding tax (0.2925) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+ETN,2023-05-05,0.86,yes,gross declared amount: Yahoo + Tiingo agree; Alpaca stored net of withholding tax (0.645) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+ETN,2023-08-04,0.86,yes,gross declared amount: Yahoo + Tiingo agree; Alpaca stored net of withholding tax (0.645) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+ETN,2023-11-03,0.86,yes,gross declared amount: Yahoo + Tiingo agree; Alpaca stored net of withholding tax (0.645) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+ETN,2024-03-08,0.94,yes,gross declared amount: Yahoo + Tiingo agree; Alpaca stored net of withholding tax (0.705) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+ETN,2024-05-03,0.94,yes,gross declared amount: Yahoo + Tiingo agree; Alpaca stored net of withholding tax (0.705) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+ETN,2024-08-05,0.94,yes,gross declared amount: Yahoo + Tiingo agree; Alpaca stored net of withholding tax (0.705) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+ETN,2024-11-04,0.94,yes,gross declared amount: Yahoo + Tiingo agree; Alpaca stored net of withholding tax (0.705) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+ETN,2025-03-10,1.04,yes,gross declared amount: Yahoo + Tiingo agree; Alpaca stored net of withholding tax (0.78) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+ETN,2025-05-05,1.04,yes,gross declared amount: Yahoo + Tiingo agree; Alpaca stored net of withholding tax (0.78) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+ETN,2025-08-07,1.04,yes,gross declared amount: Yahoo + Tiingo agree; Alpaca stored net of withholding tax (0.78) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+ETN,2025-11-06,1.04,yes,gross declared amount: Yahoo + Tiingo agree; Alpaca stored net of withholding tax (0.78) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+ETN,2026-03-10,1.1,yes,gross declared amount: Yahoo + Tiingo agree; Alpaca stored net of withholding tax (0.825) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+ETN,2026-05-08,1.1,yes,gross declared amount: Yahoo + Tiingo agree; Alpaca stored net of withholding tax (0.825) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+ETN,2026-08-07,1.1,yes,gross declared amount: Yahoo + Tiingo agree; Alpaca stored net of withholding tax (0.825) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+ETN,2026-11-10,1.1,yes,gross declared amount: Yahoo + Tiingo agree; Alpaca stored net of withholding tax (0.825) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+JCI,2023-06-16,0.37,yes,gross declared amount: Yahoo + Tiingo agree; Alpaca stored net of withholding tax (0.2775) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+JCI,2023-09-22,0.37,yes,gross declared amount: Yahoo + Tiingo agree; Alpaca stored net of withholding tax (0.2775) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+JCI,2023-12-15,0.37,yes,gross declared amount: Yahoo + Tiingo agree; Alpaca stored net of withholding tax (0.2775) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+JCI,2024-03-22,0.37,yes,gross declared amount: Yahoo + Tiingo agree; Alpaca stored net of withholding tax (0.2775) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+JCI,2024-06-24,0.37,yes,gross declared amount: Yahoo + Tiingo agree; Alpaca stored net of withholding tax (0.2775) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+JCI,2024-09-25,0.37,yes,gross declared amount: Yahoo + Tiingo agree; Alpaca stored net of withholding tax (0.2775) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+JCI,2024-12-23,0.37,yes,gross declared amount: Yahoo + Tiingo agree; Alpaca stored net of withholding tax (0.2775) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+JCI,2025-03-24,0.37,yes,gross declared amount: Yahoo + Tiingo agree; Alpaca stored net of withholding tax (0.2775) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+JCI,2025-06-23,0.37,yes,gross declared amount: Yahoo + Tiingo agree; Alpaca stored net of withholding tax (0.2775) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+JCI,2026-03-16,0.4,yes,gross declared amount: Yahoo + Tiingo agree; Alpaca stored net of withholding tax (0.3) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+JCI,2026-06-15,0.4,yes,gross declared amount: Yahoo + Tiingo agree; Alpaca stored net of withholding tax (0.3) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+JCI,2026-09-21,0.4,yes,gross declared amount: Yahoo + Tiingo agree; Alpaca stored net of withholding tax (0.3) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+MDT,2023-06-22,0.69,yes,gross declared amount: Yahoo + Tiingo agree; Alpaca stored net of withholding tax (0.5175) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+MDT,2023-09-21,0.69,yes,gross declared amount: Yahoo + Tiingo agree; Alpaca stored net of withholding tax (0.5175) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+MDT,2023-12-19,0.69,yes,gross declared amount: Yahoo + Tiingo agree; Alpaca stored net of withholding tax (0.5175) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+MDT,2024-03-21,0.69,yes,gross declared amount: Yahoo + Tiingo agree; Alpaca stored net of withholding tax (0.5175) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+MDT,2024-06-28,0.7,yes,gross declared amount: Yahoo + Tiingo agree; Alpaca stored net of withholding tax (0.525) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+MDT,2024-09-27,0.7,yes,gross declared amount: Yahoo + Tiingo agree; Alpaca stored net of withholding tax (0.525) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+MDT,2024-12-27,0.7,yes,gross declared amount: Yahoo + Tiingo agree; Alpaca stored net of withholding tax (0.525) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+MDT,2025-03-28,0.7,yes,gross declared amount: Yahoo + Tiingo agree; Alpaca stored net of withholding tax (0.525) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+MDT,2025-06-27,0.71,yes,gross declared amount: Yahoo + Tiingo agree; Alpaca stored net of withholding tax (0.5325) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+MDT,2025-09-26,0.71,yes,gross declared amount: Yahoo + Tiingo agree; Alpaca stored net of withholding tax (0.5325) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+MDT,2025-12-26,0.71,yes,gross declared amount: Yahoo + Tiingo agree; Alpaca stored net of withholding tax (0.5325) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+MDT,2026-06-26,0.72,yes,gross declared amount: Yahoo + Tiingo agree; Alpaca stored net of withholding tax (0.54) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+MDT,2026-09-25,0.72,yes,gross declared amount: Yahoo + Tiingo agree; Alpaca stored net of withholding tax (0.54) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+NXPI,2023-06-13,1.014,yes,gross declared amount: Yahoo agree; Alpaca stored net of withholding tax (0.8619) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+NXPI,2023-12-12,1.014,yes,gross declared amount: Yahoo agree; Alpaca stored net of withholding tax (0.8619) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+NXPI,2024-03-20,1.014,yes,gross declared amount: Yahoo agree; Alpaca stored net of withholding tax (0.8619) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+NXPI,2024-06-13,1.014,yes,gross declared amount: Yahoo agree; Alpaca stored net of withholding tax (0.8619) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+NXPI,2024-09-12,1.014,yes,gross declared amount: Yahoo agree; Alpaca stored net of withholding tax (0.8619) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+NXPI,2024-12-05,1.014,yes,gross declared amount: Yahoo agree; Alpaca stored net of withholding tax (0.8619) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+NXPI,2025-03-19,1.014,yes,gross declared amount: Yahoo agree; Alpaca stored net of withholding tax (0.8619) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+NXPI,2025-06-25,1.014,yes,gross declared amount: Yahoo agree; Alpaca stored net of withholding tax (0.8619) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+NXPI,2025-09-17,1.014,yes,gross declared amount: Yahoo agree; Alpaca stored net of withholding tax (0.8619) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+NXPI,2025-12-10,1.014,yes,gross declared amount: Yahoo agree; Alpaca stored net of withholding tax (0.8619) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+NXPI,2026-03-25,1.014,yes,gross declared amount: Yahoo agree; Alpaca stored net of withholding tax (0.8619) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+NXPI,2026-06-24,1.014,yes,gross declared amount: Yahoo agree; Alpaca stored net of withholding tax (0.8619) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+NXPI,2026-09-16,1.014,yes,gross declared amount: Yahoo agree; Alpaca stored net of withholding tax (0.8619) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+PRGO,2023-06-01,0.273,yes,gross declared amount: Yahoo agree; Alpaca stored net of withholding tax (0.20475) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+PRGO,2023-08-31,0.273,yes,gross declared amount: Yahoo agree; Alpaca stored net of withholding tax (0.20475) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+PRGO,2023-11-30,0.273,yes,gross declared amount: Yahoo agree; Alpaca stored net of withholding tax (0.20475) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+PRGO,2024-03-07,0.276,yes,gross declared amount: Yahoo agree; Alpaca stored net of withholding tax (0.207) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+PRGO,2024-05-31,0.276,yes,gross declared amount: Yahoo agree; Alpaca stored net of withholding tax (0.207) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+PRGO,2024-08-30,0.276,yes,gross declared amount: Yahoo agree; Alpaca stored net of withholding tax (0.207) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+PRGO,2024-11-29,0.276,yes,gross declared amount: Yahoo agree; Alpaca stored net of withholding tax (0.207) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+PRGO,2025-03-07,0.29,yes,gross declared amount: Yahoo agree; Alpaca stored net of withholding tax (0.2175) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+PRGO,2025-05-30,0.29,yes,gross declared amount: Yahoo agree; Alpaca stored net of withholding tax (0.2175) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+PRGO,2025-08-29,0.29,yes,gross declared amount: Yahoo agree; Alpaca stored net of withholding tax (0.2175) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+PRGO,2026-03-02,0.29,yes,gross declared amount: Yahoo agree; Alpaca stored net of withholding tax (0.2175) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+PRGO,2026-05-29,0.29,yes,gross declared amount: Yahoo agree; Alpaca stored net of withholding tax (0.2175) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+PRGO,2026-08-28,0.29,yes,gross declared amount: Yahoo agree; Alpaca stored net of withholding tax (0.2175) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+STE,2023-06-13,0.47,yes,gross declared amount: Yahoo agree; Alpaca stored net of withholding tax (0.3525) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+STE,2023-09-05,0.52,yes,gross declared amount: Yahoo agree; Alpaca stored net of withholding tax (0.39) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+STE,2023-11-20,0.52,yes,gross declared amount: Yahoo agree; Alpaca stored net of withholding tax (0.39) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+STE,2024-02-22,0.52,yes,gross declared amount: Yahoo agree; Alpaca stored net of withholding tax (0.39) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+STE,2024-06-12,0.52,yes,gross declared amount: Yahoo agree; Alpaca stored net of withholding tax (0.39) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+STE,2024-09-05,0.57,yes,gross declared amount: Yahoo agree; Alpaca stored net of withholding tax (0.4275) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+STE,2024-11-19,0.57,yes,gross declared amount: Yahoo agree; Alpaca stored net of withholding tax (0.4275) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+STE,2025-02-20,0.57,yes,gross declared amount: Yahoo agree; Alpaca stored net of withholding tax (0.4275) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+STE,2025-06-10,0.57,yes,gross declared amount: Yahoo agree; Alpaca stored net of withholding tax (0.4275) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+STE,2025-09-04,0.63,yes,gross declared amount: Yahoo agree; Alpaca stored net of withholding tax (0.4725) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+STE,2026-02-17,0.63,yes,gross declared amount: Yahoo agree; Alpaca stored net of withholding tax (0.4725) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+STE,2026-06-08,0.63,yes,gross declared amount: Yahoo agree; Alpaca stored net of withholding tax (0.4725) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+STE,2026-09-04,0.69,yes,gross declared amount: Yahoo agree; Alpaca stored net of withholding tax (0.5175) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+STX,2023-06-20,0.7,yes,gross declared amount: Yahoo + Tiingo agree; Alpaca stored net of withholding tax (0.525) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+STX,2023-12-20,0.7,yes,gross declared amount: Yahoo + Tiingo agree; Alpaca stored net of withholding tax (0.525) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+SW,2024-08-15,0.303,yes,gross declared amount: Yahoo + Tiingo agree; Alpaca stored net of withholding tax (0.226875) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+SW,2024-11-15,0.303,yes,gross declared amount: Yahoo + Tiingo agree; Alpaca stored net of withholding tax (0.226875) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+SW,2025-02-14,0.431,yes,gross declared amount: Yahoo + Tiingo agree; Alpaca stored net of withholding tax (0.3231) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+SW,2025-05-16,0.431,yes,gross declared amount: Yahoo + Tiingo agree; Alpaca stored net of withholding tax (0.3231) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+SW,2025-08-15,0.431,yes,gross declared amount: Yahoo + Tiingo agree; Alpaca stored net of withholding tax (0.3231) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+SW,2026-02-17,0.452,yes,gross declared amount: Yahoo + Tiingo agree; Alpaca stored net of withholding tax (0.339225) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+SW,2026-05-15,0.452,yes,gross declared amount: Yahoo + Tiingo agree; Alpaca stored net of withholding tax (0.339225) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+SW,2026-08-14,0.452,yes,gross declared amount: Yahoo + Tiingo agree; Alpaca stored net of withholding tax (0.339225) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+TEL,2024-11-22,0.65,yes,gross declared amount: Yahoo + Tiingo agree; Alpaca stored net of withholding tax (0.4875) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+TEL,2025-02-21,0.65,yes,gross declared amount: Yahoo + Tiingo agree; Alpaca stored net of withholding tax (0.4875) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+TEL,2025-05-21,0.71,yes,gross declared amount: Yahoo + Tiingo agree; Alpaca stored net of withholding tax (0.5325) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+TEL,2025-08-22,0.71,yes,gross declared amount: Yahoo + Tiingo agree; Alpaca stored net of withholding tax (0.5325) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+TEL,2026-02-20,0.71,yes,gross declared amount: Yahoo + Tiingo agree; Alpaca stored net of withholding tax (0.5325) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+TEL,2026-05-22,0.78,yes,gross declared amount: Yahoo + Tiingo agree; Alpaca stored net of withholding tax (0.585) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+TEL,2026-08-21,0.78,yes,gross declared amount: Yahoo + Tiingo agree; Alpaca stored net of withholding tax (0.585) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+TT,2023-06-01,0.75,yes,gross declared amount: Yahoo + Tiingo agree; Alpaca stored net of withholding tax (0.5625) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+TT,2023-08-31,0.75,yes,gross declared amount: Yahoo + Tiingo agree; Alpaca stored net of withholding tax (0.5625) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+TT,2023-11-30,0.75,yes,gross declared amount: Yahoo + Tiingo agree; Alpaca stored net of withholding tax (0.5625) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+TT,2024-02-29,0.84,yes,gross declared amount: Yahoo + Tiingo agree; Alpaca stored net of withholding tax (0.63) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+TT,2024-06-07,0.84,yes,gross declared amount: Yahoo + Tiingo agree; Alpaca stored net of withholding tax (0.63) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+TT,2024-09-06,0.84,yes,gross declared amount: Yahoo + Tiingo agree; Alpaca stored net of withholding tax (0.63) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+TT,2024-12-06,0.84,yes,gross declared amount: Yahoo + Tiingo agree; Alpaca stored net of withholding tax (0.63) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+TT,2025-03-07,0.94,yes,gross declared amount: Yahoo + Tiingo agree; Alpaca stored net of withholding tax (0.705) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+TT,2025-06-06,0.94,yes,gross declared amount: Yahoo + Tiingo agree; Alpaca stored net of withholding tax (0.705) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+TT,2025-09-05,0.94,yes,gross declared amount: Yahoo + Tiingo agree; Alpaca stored net of withholding tax (0.705) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+TT,2026-03-06,1.05,yes,gross declared amount: Yahoo + Tiingo agree; Alpaca stored net of withholding tax (0.7875) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+TT,2026-06-05,1.05,yes,gross declared amount: Yahoo + Tiingo agree; Alpaca stored net of withholding tax (0.7875) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+TT,2026-09-04,1.05,yes,gross declared amount: Yahoo + Tiingo agree; Alpaca stored net of withholding tax (0.7875) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+WTW,2023-06-29,0.84,yes,gross declared amount: Yahoo + Tiingo agree; Alpaca stored net of withholding tax (0.63) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+WTW,2023-09-28,0.84,yes,gross declared amount: Yahoo + Tiingo agree; Alpaca stored net of withholding tax (0.63) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+WTW,2023-12-28,0.84,yes,gross declared amount: Yahoo + Tiingo agree; Alpaca stored net of withholding tax (0.63) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+WTW,2024-03-27,0.88,yes,gross declared amount: Yahoo + Tiingo agree; Alpaca stored net of withholding tax (0.66) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+WTW,2024-06-28,0.88,yes,gross declared amount: Yahoo + Tiingo agree; Alpaca stored net of withholding tax (0.66) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+WTW,2024-09-30,0.88,yes,gross declared amount: Yahoo + Tiingo agree; Alpaca stored net of withholding tax (0.66) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+WTW,2024-12-31,0.88,yes,gross declared amount: Yahoo + Tiingo agree; Alpaca stored net of withholding tax (0.66) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+WTW,2025-03-31,0.92,yes,gross declared amount: Yahoo + Tiingo agree; Alpaca stored net of withholding tax (0.69) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+WTW,2025-06-30,0.92,yes,gross declared amount: Yahoo + Tiingo agree; Alpaca stored net of withholding tax (0.69) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+WTW,2025-09-30,0.92,yes,gross declared amount: Yahoo + Tiingo agree; Alpaca stored net of withholding tax (0.69) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+WTW,2025-12-31,0.92,yes,gross declared amount: Yahoo + Tiingo agree; Alpaca stored net of withholding tax (0.69) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+WTW,2026-03-31,0.96,yes,gross declared amount: Yahoo + Tiingo agree; Alpaca stored net of withholding tax (0.72) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+WTW,2026-06-30,0.96,yes,gross declared amount: Yahoo + Tiingo agree; Alpaca stored net of withholding tax (0.72) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+WTW,2026-09-30,0.96,yes,gross declared amount: Yahoo + Tiingo agree; Alpaca stored net of withholding tax (0.72) - data/checks/sweep_20261130/c14e_foreign_dividends_vs_yahoo.csv
+ACN,2025-10-10,1.63,yes,gross: Tiingo 1.63 = Alpaca 1.2225 / 0.75 (Irish withholding pattern) - data/checks/sweep_20261130/c14e
+ACN,2026-01-13,1.63,yes,gross: Tiingo 1.63 = Alpaca 1.2225 / 0.75 (Irish withholding pattern) - data/checks/sweep_20261130/c14e
+ALLE,2025-09-15,0.51,yes,gross: Tiingo 0.51 = Alpaca 0.3825 / 0.75 (Irish withholding pattern) - data/checks/sweep_20261130/c14e
+ALLE,2025-12-16,0.51,yes,gross: Tiingo 0.51 = Alpaca 0.3825 / 0.75 (Irish withholding pattern) - data/checks/sweep_20261130/c14e
+AON,2025-11-03,0.745,yes,gross: Tiingo 0.745 = Alpaca 0.55875 / 0.75 (Irish withholding pattern) - data/checks/sweep_20261130/c14e
+AON,2026-02-02,0.745,yes,gross: Tiingo 0.745 = Alpaca 0.55875 / 0.75 (Irish withholding pattern) - data/checks/sweep_20261130/c14e
+CRH,2025-08-22,0.37,pattern,gross = Alpaca 0.2775 / 0.75; every neighbouring CRH dividend in this period is confirmed net-of-25% by Yahoo - data/checks/sweep_20261130/c14e
+CRH,2025-11-21,0.37,pattern,gross = Alpaca 0.2775 / 0.75; every neighbouring CRH dividend in this period is confirmed net-of-25% by Yahoo - data/checks/sweep_20261130/c14e
+JCI,2025-09-22,0.4,yes,gross: Tiingo 0.4 = Alpaca 0.3 / 0.75 (Irish withholding pattern) - data/checks/sweep_20261130/c14e
+JCI,2025-12-22,0.4,yes,gross: Tiingo 0.4 = Alpaca 0.3 / 0.75 (Irish withholding pattern) - data/checks/sweep_20261130/c14e
+PRGO,2025-11-28,0.29,pattern,gross = Alpaca 0.2175 / 0.75; every neighbouring PRGO dividend in this period is confirmed net-of-25% by Yahoo - data/checks/sweep_20261130/c14e
+STE,2025-11-18,0.63,pattern,gross = Alpaca 0.4725 / 0.75; every neighbouring STE dividend in this period is confirmed net-of-25% by Yahoo - data/checks/sweep_20261130/c14e
+SW,2025-11-14,0.4308,yes,gross: Tiingo 0.4308 = Alpaca 0.3231 / 0.75 (Irish withholding pattern) - data/checks/sweep_20261130/c14e
+TEL,2025-11-21,0.71,yes,gross: Tiingo 0.71 = Alpaca 0.5325 / 0.75 (Irish withholding pattern) - data/checks/sweep_20261130/c14e
+TT,2025-12-05,0.94,yes,gross: Tiingo 0.94 = Alpaca 0.705 / 0.75 (Irish withholding pattern) - data/checks/sweep_20261130/c14e
+ADM,2026-11-18,0.52,yes,Tiingo 0.52 and Yahoo 0.52 agree; ours 0.0 (agree) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+AEP,2026-11-10,0.97,yes,Tiingo 0.97 and Yahoo 0.97 agree; ours 0.0 (agree) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+AFL,2026-11-18,0.61,yes,Tiingo 0.61 and Yahoo 0.61 agree; ours 0.0 (agree) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+AMAT,2026-11-19,0.53,yes,Tiingo 0.53 and Yahoo 0.53 agree; ours 0.0 (agree) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+AMGN,2026-11-20,2.52,yes,Tiingo 2.52 and Yahoo 2.52 agree; ours 0.0 (agree) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+APTV,2016-02-12,0.29,yes,Tiingo 0.29 and Yahoo 0.29 agree; ours 0.0 (dividend_from_alpaca) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+APTV,2016-05-09,0.29,yes,Tiingo 0.29 and Yahoo 0.29 agree; ours 0.0 (dividend_from_alpaca) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+APTV,2016-08-08,0.29,yes,Tiingo 0.29 and Yahoo 0.29 agree; ours 0.0 (dividend_from_alpaca) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+APTV,2016-11-07,0.29,yes,Tiingo 0.29 and Yahoo 0.29 agree; ours 0.0 (dividend_from_alpaca) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+APTV,2017-02-02,0.29,yes,Tiingo 0.29 and Yahoo 0.29 agree; ours 0.0 (dividend_from_alpaca) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+APTV,2017-05-08,0.29,yes,Tiingo 0.29 and Yahoo 0.29 agree; ours 0.0 (dividend_from_alpaca) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+APTV,2017-08-07,0.29,yes,Tiingo 0.29 and Yahoo 0.29 agree; ours 0.0 (dividend_from_alpaca) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+APTV,2017-11-07,0.29,yes,Tiingo 0.29 and Yahoo 0.29 agree; ours 0.0 (dividend_from_alpaca) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+AWK,2026-11-12,0.895,yes,Tiingo 0.895 and Yahoo 0.895 agree; ours 0.0 (agree) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+BAX,2026-11-27,0.01,yes,Tiingo 0.01 and Yahoo 0.01 agree; ours 0.0 (agree) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+CF,2026-11-16,0.6,yes,Tiingo 0.6 and Yahoo 0.6 agree; ours 0.0 (agree) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+CHD,2026-11-13,0.3075,yes,Tiingo 0.3075 and Yahoo 0.308 agree; ours 0.0 (agree) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+CMI,2026-11-20,2.2,yes,Tiingo 2.2 and Yahoo 2.2 agree; ours 0.0 (agree) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+CMS,2026-11-06,0.57,yes,Tiingo 0.57 and Yahoo 0.57 agree; ours 0.0 (agree) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+CNP,2026-11-19,0.24,yes,Tiingo 0.24 and Yahoo 0.24 agree; ours 0.0 (agree) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+COF,2026-11-16,0.8,yes,Tiingo 0.8 and Yahoo 0.8 agree; ours 0.0 (agree) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+COP,2026-11-16,0.93,yes,Tiingo 0.93 and Yahoo 0.93 agree; ours 0.0 (agree) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+COR,2026-11-13,0.66,yes,Tiingo 0.66 and Yahoo 0.66 agree; ours 0.0 (agree) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+CTAS,2026-11-13,0.52,yes,Tiingo 0.52 and Yahoo 0.52 agree; ours 0.0 (agree) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+CVX,2026-11-18,1.78,yes,Tiingo 1.78 and Yahoo 1.78 agree; ours 0.0 (agree) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+DUK,2026-11-13,1.085,yes,Tiingo 1.085 and Yahoo 1.085 agree; ours 0.0 (agree) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+DVN,2024-09-13,0.44,yes,Tiingo 0.44 and Yahoo 0.44 agree; ours 0.22 (agree) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+ED,2026-11-18,0.8875,yes,Tiingo 0.8875 and Yahoo 0.888 agree; ours 0.0 (agree) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+EFX,2026-11-25,0.56,yes,Tiingo 0.56 and Yahoo 0.56 agree; ours 0.0 (agree) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+EG,2023-03-15,1.65,yes,Tiingo 1.65 and Yahoo 1.65 agree; ours 0.0 (agree) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+EMR,2026-11-13,0.595,yes,Tiingo 0.595 and Yahoo 0.595 agree; ours 0.0 (agree) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+EQIX,2026-11-18,5.16,yes,Tiingo 5.16 and Yahoo 5.16 agree; ours 0.0 (agree) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+EQT,2026-11-04,0.17,yes,Tiingo 0.17 and Yahoo 0.17 agree; ours 0.0 (agree) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+ETN,2020-05-13,0.073,yes,Tiingo 0.073 and Yahoo 0.073 agree; ours 0.73 (agree) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+ETR,2026-11-13,0.68,yes,Tiingo 0.68 and Yahoo 0.68 agree; ours 0.0 (agree) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+EVRG,2026-11-20,0.7225,yes,Tiingo 0.7225 and Yahoo 0.723 agree; ours 0.0 (agree) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+EXPE,2026-11-18,0.48,yes,Tiingo 0.48 and Yahoo 0.48 agree; ours 0.0 (agree) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+F,2017-01-18,0.2,yes,Tiingo 0.2 and Yahoo 0.2 agree; ours 0.05 (agree) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+F,2018-01-29,0.28,yes,Tiingo 0.28 and Yahoo 0.28 agree; ours 0.15 (agree) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+F,2026-11-10,0.15,yes,Tiingo 0.15 and Yahoo 0.15 agree; ours 0.0 (agree) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+FCX,2023-01-12,0.15,yes,Tiingo 0.15 and Yahoo 0.15 agree; ours 0.075 (agree) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+FCX,2023-04-13,0.15,yes,Tiingo 0.15 and Yahoo 0.15 agree; ours 0.075 (agree) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+FCX,2023-07-13,0.15,yes,Tiingo 0.15 and Yahoo 0.15 agree; ours 0.075 (agree) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+FCX,2023-10-12,0.15,yes,Tiingo 0.15 and Yahoo 0.15 agree; ours 0.22499999999999998 (agree) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+FCX,2024-01-11,0.15,yes,Tiingo 0.15 and Yahoo 0.15 agree; ours 0.075 (agree) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+FCX,2024-04-12,0.15,yes,Tiingo 0.15 and Yahoo 0.15 agree; ours 0.22499999999999998 (agree) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+FCX,2024-07-15,0.15,yes,Tiingo 0.15 and Yahoo 0.15 agree; ours 0.22499999999999998 (agree) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+FCX,2024-10-15,0.15,yes,Tiingo 0.15 and Yahoo 0.15 agree; ours 0.075 (agree) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+FCX,2025-04-15,0.15,yes,Tiingo 0.15 and Yahoo 0.15 agree; ours 0.22499999999999998 (agree) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+FCX,2025-07-15,0.15,yes,Tiingo 0.15 and Yahoo 0.15 agree; ours 0.22499999999999998 (agree) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+FCX,2026-10-15,0.15,yes,Tiingo 0.15 and Yahoo 0.15 agree; ours 0.22499999999999998 (agree) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+FE,2026-11-06,0.465,yes,Tiingo 0.465 and Yahoo 0.465 agree; ours 0.0 (agree) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+FTV,2026-11-27,0.07,yes,Tiingo 0.07 and Yahoo 0.07 agree; ours 0.0 (agree) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+GEN,2018-11-16,0.075,yes,Tiingo 0.075 and Yahoo 0.075 agree; ours 0.0 (agree) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+GEN,2026-11-16,0.125,yes,Tiingo 0.125 and Yahoo 0.125 agree; ours 0.0 (agree) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+GLW,2026-11-13,0.28,yes,Tiingo 0.28 and Yahoo 0.28 agree; ours 0.0 (agree) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+GWW,2026-11-09,2.49,yes,Tiingo 2.49 and Yahoo 2.49 agree; ours 0.0 (agree) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+HAS,2026-11-18,0.7,yes,Tiingo 0.7 and Yahoo 0.7 agree; ours 0.0 (agree) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+HON,2026-11-13,0.7,yes,Tiingo 0.7 and Yahoo 0.7 agree; ours 0.0 (agree) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+HST,2016-09-28,0.2,yes,Tiingo 0.2 and Yahoo 0.2 agree; ours 0.0 (agree) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+HSY,2026-11-16,1.452,yes,Tiingo 1.452 and Yahoo 1.452 agree; ours 0.0 (agree) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+IBM,2026-11-10,1.69,yes,Tiingo 1.69 and Yahoo 1.69 agree; ours 0.0 (agree) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+IP,2026-11-16,0.4625,yes,Tiingo 0.4625 and Yahoo 0.463 agree; ours 0.0 (agree) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+IR,2026-11-12,0.02,yes,Tiingo 0.02 and Yahoo 0.02 agree; ours 0.0 (agree) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+IVZ,2026-11-13,0.215,yes,Tiingo 0.215 and Yahoo 0.215 agree; ours 0.0 (agree) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+JCI,2016-01-20,0.205,yes,Tiingo 0.205 and Yahoo 0.205 agree; ours 0.0 (agree) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+JCI,2016-04-20,0.205,yes,Tiingo 0.205 and Yahoo 0.205 agree; ours 0.0 (agree) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+JCI,2016-07-20,0.205,yes,Tiingo 0.205 and Yahoo 0.205 agree; ours 0.0 (agree) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+JCI,2016-08-03,0.23,yes,Tiingo 0.23 and Yahoo 0.23 agree; ours 0.0 (agree) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+JNJ,2026-11-24,1.34,yes,Tiingo 1.34 and Yahoo 1.34 agree; ours 0.0 (agree) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+KLAC,2026-11-16,0.23,yes,Tiingo 0.23 and Yahoo 0.23 agree; ours 0.0 (agree) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+KR,2026-11-16,0.39,yes,Tiingo 0.39 and Yahoo 0.39 agree; ours 0.0 (agree) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+L,2026-11-25,0.0625,yes,Tiingo 0.0625 and Yahoo 0.063 agree; ours 0.0 (agree) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+LH,2026-11-24,0.72,yes,Tiingo 0.72 and Yahoo 0.72 agree; ours 0.0 (agree) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+LLY,2026-11-13,1.73,yes,Tiingo 1.73 and Yahoo 1.73 agree; ours 0.0 (agree) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+LNT,2018-01-30,0.335,yes,Tiingo 0.335 and Yahoo 0.336 agree; ours 0.0005 (agree) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+MAR,2026-11-19,0.73,yes,Tiingo 0.73 and Yahoo 0.73 agree; ours 0.0 (agree) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+MCHP,2026-11-23,0.455,yes,Tiingo 0.455 and Yahoo 0.455 agree; ours 0.0 (agree) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+MCO,2026-11-20,1.03,yes,Tiingo 1.03 and Yahoo 1.03 agree; ours 0.0 (agree) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+MET,2026-11-03,0.5925,yes,Tiingo 0.5925 and Yahoo 0.593 agree; ours 0.0 (agree) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+MMM,2026-11-13,0.78,yes,Tiingo 0.78 and Yahoo 0.78 agree; ours 0.0 (agree) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+MPC,2026-11-18,1.1,yes,Tiingo 1.1 and Yahoo 1.1 agree; ours 0.0 (agree) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+MSFT,2026-11-19,0.98,yes,Tiingo 0.98 and Yahoo 0.98 agree; ours 0.0 (agree) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+NEE,2026-11-27,0.6232,yes,Tiingo 0.6232 and Yahoo 0.623 agree; ours 0.0 (agree) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+NEM,2026-11-25,0.26,yes,Tiingo 0.26 and Yahoo 0.26 agree; ours 0.0 (agree) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+PCAR,2026-11-10,0.35,yes,Tiingo 0.35 and Yahoo 0.35 agree; ours 0.0 (agree) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+PFE,2026-11-06,0.43,yes,Tiingo 0.43 and Yahoo 0.43 agree; ours 0.0 (agree) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+PGR,2020-01-07,2.35,yes,Tiingo 2.35 and Yahoo 2.35 agree; ours 2.25 (agree) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+PH,2026-11-13,2.0,yes,Tiingo 2.0 and Yahoo 2.0 agree; ours 0.0 (agree) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+PHM,2016-09-16,0.09,yes,Tiingo 0.09 and Yahoo 0.09 agree; ours 0.0 (agree) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+PM,2016-09-26,1.04,yes,Tiingo 1.04 and Yahoo 1.04 agree; ours 0.0 (agree) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+PNW,2026-11-02,0.925,yes,Tiingo 0.925 and Yahoo 0.925 agree; ours 0.0 (agree) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+PPG,2026-11-10,0.74,yes,Tiingo 0.74 and Yahoo 0.74 agree; ours 0.0 (agree) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+PRU,2026-11-24,1.4,yes,Tiingo 1.4 and Yahoo 1.4 agree; ours 0.0 (agree) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+PSX,2026-11-17,1.33,yes,Tiingo 1.33 and Yahoo 1.33 agree; ours 0.0 (agree) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+REGN,2026-11-20,0.94,yes,Tiingo 0.94 and Yahoo 0.94 agree; ours 0.0 (agree) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+RL,2016-06-29,0.5,yes,Tiingo 0.5 and Yahoo 0.5 agree; ours 0.0 (agree) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+ROK,2026-11-16,1.45,yes,Tiingo 1.45 and Yahoo 1.45 agree; ours 0.0 (agree) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+RTX,2026-11-20,0.73,yes,Tiingo 0.73 and Yahoo 0.73 agree; ours 0.0 (agree) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+SBUX,2018-11-14,0.36,yes,Tiingo 0.36 and Yahoo 0.36 agree; ours 0.0 (agree) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+SHW,2026-11-13,0.8,yes,Tiingo 0.8 and Yahoo 0.8 agree; ours 0.0 (agree) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+SJM,2026-11-13,1.12,yes,Tiingo 1.12 and Yahoo 1.12 agree; ours 0.0 (agree) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+SNA,2026-11-20,2.75,yes,Tiingo 2.75 and Yahoo 2.75 agree; ours 0.0 (agree) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+SO,2026-11-16,0.76,yes,Tiingo 0.76 and Yahoo 0.76 agree; ours 0.0 (agree) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+SPGI,2016-02-23,0.36,yes,Tiingo 0.36 and Yahoo 0.36 agree; ours 0.0 (agree) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+SPGI,2016-05-24,0.36,yes,Tiingo 0.36 and Yahoo 0.36 agree; ours 0.0 (agree) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+SPGI,2026-11-25,0.97,yes,Tiingo 0.97 and Yahoo 0.97 agree; ours 0.0 (agree) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+SRE,2016-09-27,0.755,yes,Tiingo 0.755 and Yahoo 0.755 agree; ours 0.0 (agree) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+STX,2018-12-18,0.63,yes,Tiingo 0.63 and Yahoo 0.63 agree; ours 0.0 (agree) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+SYK,2019-09-27,0.52,yes,Tiingo 0.52 and Yahoo 0.52 agree; ours 0.0 (agree) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+TEL,2026-11-20,0.78,yes,Tiingo 0.78 and Yahoo 0.78 agree; ours 0.0 (agree) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+TFC,2026-11-13,0.52,yes,Tiingo 0.52 and Yahoo 0.52 agree; ours 0.0 (agree) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+TGT,2026-11-10,1.16,yes,Tiingo 1.16 and Yahoo 1.16 agree; ours 0.0 (agree) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+TJX,2026-11-12,0.48,yes,Tiingo 0.48 and Yahoo 0.48 agree; ours 0.0 (agree) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+TNL,2016-03-09,0.5,yes,Tiingo 0.5 and Yahoo 0.500001 agree; ours 0.0 (dividend_from_alpaca) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+TNL,2016-05-25,0.5,yes,Tiingo 0.5 and Yahoo 0.500001 agree; ours 0.0 (dividend_from_alpaca) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+TNL,2016-08-24,0.5,yes,Tiingo 0.5 and Yahoo 0.500001 agree; ours 0.0 (dividend_from_alpaca) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+TNL,2016-11-23,0.5,yes,Tiingo 0.5 and Yahoo 0.500001 agree; ours 0.0 (dividend_from_alpaca) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+TNL,2017-03-15,0.58,yes,Tiingo 0.58 and Yahoo 0.58 agree; ours 0.0 (dividend_from_alpaca) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+TNL,2017-05-24,0.58,yes,Tiingo 0.58 and Yahoo 0.58 agree; ours 0.0 (dividend_from_alpaca) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+TNL,2017-08-23,0.58,yes,Tiingo 0.58 and Yahoo 0.58 agree; ours 0.0 (dividend_from_alpaca) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+TNL,2017-11-24,0.58,yes,Tiingo 0.58 and Yahoo 0.58 agree; ours 0.0 (dividend_from_alpaca) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+TNL,2018-03-14,0.66,yes,Tiingo 0.66 and Yahoo 0.659999 agree; ours 0.0 (dividend_from_alpaca) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+TPR,2016-03-02,0.3375,yes,Tiingo 0.3375 and Yahoo 0.338 agree; ours 0.0 (dividend_from_alpaca) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+TPR,2016-06-01,0.3375,yes,Tiingo 0.3375 and Yahoo 0.338 agree; ours 0.0 (dividend_from_alpaca) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+TPR,2016-09-08,0.3375,yes,Tiingo 0.3375 and Yahoo 0.338 agree; ours 0.0 (dividend_from_alpaca) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+TPR,2016-12-07,0.3375,yes,Tiingo 0.3375 and Yahoo 0.338 agree; ours 0.0 (dividend_from_alpaca) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+TPR,2017-03-08,0.338,yes,Tiingo 0.338 and Yahoo 0.338 agree; ours 0.0 (dividend_from_alpaca) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+TPR,2017-06-07,0.338,yes,Tiingo 0.338 and Yahoo 0.338 agree; ours 0.0 (dividend_from_alpaca) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+TPR,2017-09-07,0.338,yes,Tiingo 0.338 and Yahoo 0.338 agree; ours 0.0 (dividend_from_alpaca) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+TSCO,2026-11-23,0.24,yes,Tiingo 0.24 and Yahoo 0.24 agree; ours 0.0 (agree) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+UDR,2026-11-16,0.145,yes,Tiingo 0.145 and Yahoo 0.145 agree; ours 0.0 (agree) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+UPS,2026-11-16,1.64,yes,Tiingo 1.64 and Yahoo 1.64 agree; ours 0.0 (agree) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+V,2026-11-10,0.78,yes,Tiingo 0.78 and Yahoo 0.78 agree; ours 0.0 (agree) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+VLO,2026-11-24,1.2,yes,Tiingo 1.2 and Yahoo 1.2 agree; ours 0.0 (agree) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+VTRS,2026-11-23,0.12,yes,Tiingo 0.12 and Yahoo 0.12 agree; ours 0.0 (agree) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+WEC,2026-11-13,0.9525,yes,Tiingo 0.9525 and Yahoo 0.953 agree; ours 0.0 (agree) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+WELL,2016-02-05,0.86,yes,Tiingo 0.86 and Yahoo 0.86 agree; ours 0.0 (dividend_from_alpaca) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+WELL,2016-05-06,0.86,yes,Tiingo 0.86 and Yahoo 0.86 agree; ours 0.0 (dividend_from_alpaca) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+WELL,2016-08-05,0.86,yes,Tiingo 0.86 and Yahoo 0.86 agree; ours 0.0 (dividend_from_alpaca) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+WELL,2016-11-04,0.86,yes,Tiingo 0.86 and Yahoo 0.86 agree; ours 0.0 (dividend_from_alpaca) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+WELL,2017-02-03,0.87,yes,Tiingo 0.87 and Yahoo 0.87 agree; ours 0.0 (dividend_from_alpaca) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+WELL,2017-05-05,0.87,yes,Tiingo 0.87 and Yahoo 0.87 agree; ours 0.0 (dividend_from_alpaca) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+WELL,2017-08-04,0.87,yes,Tiingo 0.87 and Yahoo 0.87 agree; ours 0.0 (dividend_from_alpaca) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+WELL,2017-11-06,0.87,yes,Tiingo 0.87 and Yahoo 0.87 agree; ours 0.0 (dividend_from_alpaca) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+WELL,2018-02-12,0.87,yes,Tiingo 0.87 and Yahoo 0.87 agree; ours 0.0 (dividend_from_alpaca) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+WFC,2026-11-06,0.5,yes,Tiingo 0.5 and Yahoo 0.5 agree; ours 0.0 (agree) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+WYNN,2026-11-16,0.25,yes,Tiingo 0.25 and Yahoo 0.25 agree; ours 0.0 (agree) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+XEL,2024-06-14,0.5475,yes,Tiingo 0.5475 and Yahoo 0.548 agree; ours 1.095 (agree) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+XOM,2026-11-16,1.07,yes,Tiingo 1.07 and Yahoo 1.07 agree; ours 0.0 (agree) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+XYL,2026-11-24,0.43,yes,Tiingo 0.43 and Yahoo 0.43 agree; ours 0.0 (agree) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+YUM,2026-11-27,0.75,yes,Tiingo 0.75 and Yahoo 0.75 agree; ours 0.0 (agree) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+ZTS,2026-10-30,0.53,yes,Tiingo 0.53 and Yahoo 0.53 agree; ours 0.0 (agree) - data/checks/sweep_20261130/c14d_tiingo_dividend_full_scan.csv
+ANDV,2016-02-25,0.5,yes,Tiingo 0.5 and Alpaca cash_dividend under TSO (the ticker then) agree
+ANDV,2016-05-26,0.5,yes,Tiingo 0.5 and Alpaca cash_dividend under TSO (the ticker then) agree
+ANDV,2016-08-29,0.55,yes,Tiingo 0.55 and Alpaca cash_dividend under TSO (the ticker then) agree
+ANDV,2016-11-28,0.55,yes,Tiingo 0.55 and Alpaca cash_dividend under TSO (the ticker then) agree
+ANDV,2017-02-24,0.55,yes,Tiingo 0.55 and Alpaca cash_dividend under TSO (the ticker then) agree
+ANDV,2017-05-17,0.55,yes,Tiingo 0.55 and Alpaca cash_dividend under TSO (the ticker then) agree
+HWM,2016-11-08,0.09,yes,Tiingo 0.09 and Alpaca cash_dividend under AA (the ticker then) agree
+BKR,2017-07-05,17.5,yes,"BHI holders got 1 BHGE Class A + $17.50 special dividend; BHI traded with both rights through 2017-07-03, BHGE from 07-05 | https://www.sec.gov/Archives/edgar/data/0001701605/000119312517220954/d421375dex991.htm"
+AIV,2019-02-21,1.93,estimate,"special dividend (mostly stock, offset by the same-day 1-for-1.03119 reverse split) valued by Aimco at ~$1.93/share at the 2019-02-01 close; final value set by March VWAP | https://www.sec.gov/Archives/edgar/data/922864/000092286419000003/a8-kq42018earningsrelease.htm"

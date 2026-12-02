@@ -23,3 +23,15 @@ VTRS,2020-11-17,1.0,1.0,yes,Mylan -> Viatris 1:1 (merger rule B) | Viatris 10-K 
 WBD,2022-04-11,1.0,1.0,yes,Discovery Series A -> WBD 1:1 (merger rule B; S&P: remains in the S&P 500) | https://www.sec.gov/Archives/edgar/data/1437107/000119312522103051/d328161d8k.htm
 EVRG,2018-06-05,1.0,1.0,yes,Westar -> Evergy 1:1 (merger rule B) | https://www.sec.gov/Archives/edgar/data/1711269/000119312518182964/d598560d8k12b.htm
 EVHC,2016-12-02,1.0,1.0,yes,AmSurg -> Envision Healthcare Corp 1:1 (merger rule B) | https://www.sec.gov/Archives/edgar/data/895930/000089593016000327/amsg8k20161207.htm
+APD,2016-10-03,1.0,1.0,yes,Alpaca coded the VSM spin-off as a split; no split happened -> neutralised; spin priced in manual_spin_offs
+CAG,2016-11-10,1.0,1.0,yes,Alpaca coded the LW spin-off as a split; no split happened -> neutralised; spin priced in manual_spin_offs
+VNO,2017-07-18,1.0,1.0,yes,Alpaca coded the JBGS spin-off as a split; no split happened -> neutralised; spin priced in manual_spin_offs
+DXC,2018-06-01,1.0,1.0,yes,Alpaca coded the PRSP spin-off as a split; no split happened -> neutralised; spin priced in manual_spin_offs
+HON,2018-10-01,1.0,1.0,yes,Alpaca coded the GTX spin-off as a split; no split happened -> neutralised; spin priced in manual_spin_offs
+HON,2018-10-29,1.0,1.0,yes,Alpaca coded the REZI spin-off as a split; no split happened -> neutralised; spin priced in manual_spin_offs
+HSIC,2019-02-08,1.0,1.0,yes,Alpaca coded the CVET spin-off as a split; no split happened -> neutralised; spin priced in manual_spin_offs
+FMC,2019-03-04,1.0,1.0,yes,Alpaca coded the LTHM spin-off as a split; no split happened -> neutralised; spin priced in manual_spin_offs
+VFC,2019-05-23,1.0,1.0,yes,Alpaca coded the KTB spin-off as a split; no split happened -> neutralised; spin priced in manual_spin_offs
+FTV,2020-10-09,1.0,1.0,yes,Alpaca coded the VNT spin-off as a split; no split happened -> neutralised; spin priced in manual_spin_offs
+IR,2020-03-02,1.0,1.0,yes,"Alpaca filed 0.8824 (the Gardner Denver shares each Ingersoll-Rand plc holder received, i.e. TT side) as a reverse split of new IR = Gardner Denver, whose own shares did not change; GDI 32.79 -> IR 32.80 | https://investors.tranetechnologies.com/news-and-events/news-releases/news-release-details/2020/Trane-Technologies-Completes-Reverse-Morris-Trust-Transaction-and-Begins-Trading-Today-on-NYSE/default.aspx"
+BKR,2017-07-05,1.0,1.0,yes,Baker Hughes Inc -> BHGE Class A 1:1 (+$17.50 special dividend in manual_dividends; merger rule B) | https://www.sec.gov/Archives/edgar/data/0001701605/000119312517220954/d421375dex991.htm

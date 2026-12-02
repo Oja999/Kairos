@@ -132,3 +132,24 @@ The runs are `runs/baselines_20261201-203708`, `runs/model_v1_20261201-222707` a
 - **There is no edge, and v4.1 makes that clearer.** Across 20 different start dates the model never beats SPY on the test years. Its prediction quality (IC 0.020) is now *below* what a model trained on scrambled labels reached (0.024).
 - **The rules that buy high-volatility stocks got worse.** That's expected: the restored days are mostly companies on their way out of the index, the kind of stock those rules buy.
 - **Single runs are unstable.** The tuning picked a different "best" setting on each dataset version. The seed-averaged headline moved 5 points down and 5 points back up from small data fixes (median 2.9, max 19.7 points per setting). One backtest number is therefore not evidence. The testing toolkit, the next stage, sets the bar: about 30 scrambled-label retrains plus seed and start-date spreads.
+
+## 8. Update, 2 Dec: v4.2 (third-source check with Tiingo) is now the main dataset
+Tiingo's free tier covered 499 of our companies (98.5% of in-index days; closes match ours exactly on 98.3%). Every disagreement was settled by a third source (Yahoo, the 16:00 closing-auction minute bar, or a filing) before anything changed. Run: `data_rebuild/20261202-220640_v42` (inputs `20261202_v42_inputs` = v4.1's pinned downloads + the corrected files). Same 1,479,972 rows; 392 returns and 14 closes changed. Panel sha 3aebf1e6; v4.1 kept in `data_rebuild/20261201-200311_v41b`.
+
+**Alpaca defects found (systematic):**
+- **Foreign dividends stored net of withholding tax since 2023.** Irish companies at 75% (ACN, ALLE, AON, CRH, ETN, JCI, MDT, PRGO, STE, TT, WTW, TEL, SW), NXPI at 85%. Restored to the declared gross amount (Yahoo + Tiingo), ~180 rows. 4 rows have no second source (CRH ×2, PRGO, STE) and are set from the pattern, marked `verified=pattern`.
+- **Same dividend under the old and new CUSIP** after a CUSIP change was counted twice (AIV, APA, BG, FRT, GE, LIN, MRVL, SLG, STX, TPL; 32 rows). Fixed in code: `kairos/returns.py` dedupes by CUSIP.
+- **Spin-offs filed as stock splits.** 10 found by scanning every split with an unusual ratio (APD, CAG, VNO, DXC, HON ×2, HSIC, FMC, VFC, FTV); Citrix/LogMeIn was missing entirely. All 11 now priced from the filing's ratio × the child's closing-cross print; the fake splits neutralised. Biggest effects: CTXS 2017-02-01 −21.9% → −1.8%; FTV 2020-10-09 +2.0% → −0.9% (vendor factor used the when-issued price); APD/CAG +0.7 to +1.1 pts.
+- **IR 2020-03-02:** the 0.8824 Gardner Denver ratio (what Ingersoll-Rand plc holders received) was applied as a reverse split of Gardner Denver itself: a fake −11.7%. Neutralised.
+
+**One-off corrections:** ~140 dividends where Tiingo and Yahoo agree and Alpaca is missing or wrong (Nov-2026 dividends not yet in Alpaca, Ford supplementals, Progressive's quarterly beside its annual, LNT 0.0005 → 0.335, Tyco 2016, S&P Global 2016, ...); Tesoro and Alcoa dividends confirmed by Alpaca under the old ticker; Aimco 2019-02-21 special dividend ≈ $1.93 (company estimate, mostly stock, `verified=estimate`); 14 closes (13 confirmed by the closing auction, plus JWN 2018-03-26 = 47.13).
+
+**Merger rule B extended to Baker Hughes:** BHI → BHGE Class A 1:1 + $17.50 cash. BKR now carries BHI's history from 2016; 2017-07-05 = (37.25 + 17.50) / 57.68 − 1 = −5.1% (the same value the old exit carried).
+
+**Vendor errors rejected (no change):** HCA's 2020 dividends in Tiingo and Yahoo (HCA's 10-K: suspended Q2 2020 – Feb 2021), so the two vendors are not fully independent; CoreSite's dividends filed under COR before 2023 (ours is correctly AmerisourceBergen); Tiingo's 2017-08-01 copied values, ticker-change placeholders and preferred-stock dividends.
+
+**Left as is (documented):** HON 2016/ASIX, HPE 2017 ×2, MET 2017/BHF and GE 2019/WAB use Alpaca's spin factor (within 0.6 pts of Tiingo). Four old dividends only Tiingo shows (LM 2016-02-08, MJN 2016-09-15, CTRA/COG 2021-05-12 and 08-11) wait for a filing. ~213 companies await Tiingo's monthly reset; BRK-B needs a retry. MRNA 2026-08-19 +177% is unconfirmed by a second source but looks real (199M shares).
+
+Details: `data/checks/sweep_20261130/c14*.csv`; notebook `07_2026-12-02_kairos-7_...`.
+
+**Results on v4.2:** pending. Colab would not reconnect after the rebuild; baselines, model and checks will be rerun once it does.

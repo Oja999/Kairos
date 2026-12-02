@@ -2797,13 +2797,6 @@ snap,entity,gics
 2018-10-01,BHF,Financials
 2019-01-01,BHF,Financials
 2019-04-01,BHF,Financials
-2016-01-01,BHI,Energy
-2016-04-01,BHI,Energy
-2016-07-01,BHI,Energy
-2016-10-01,BHI,Energy
-2017-01-01,BHI,Energy
-2017-04-01,BHI,Energy
-2017-07-01,BHI,Energy
 2016-01-01,BIIB,Health Care
 2016-04-01,BIIB,Health Care
 2016-07-01,BIIB,Health Care
@@ -2910,6 +2903,13 @@ snap,entity,gics
 2026-07-01,BKNG,Consumer Discretionary
 2026-10-01,BKNG,Consumer Discretionary
 2026-11-29,BKNG,Consumer Discretionary
+2016-01-01,BKR,Energy
+2016-04-01,BKR,Energy
+2016-07-01,BKR,Energy
+2016-10-01,BKR,Energy
+2017-01-01,BKR,Energy
+2017-04-01,BKR,Energy
+2017-07-01,BKR,Energy
 2017-10-01,BKR,Energy
 2018-01-01,BKR,Energy
 2018-04-01,BKR,Energy

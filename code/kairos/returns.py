@@ -96,7 +96,9 @@ def cash_dividends(ca_dir, windows=None, life=None):
     if windows is not None:
         d = to_entity(d, windows, life)
     # one dividend listed under the old AND the new ticker of one company (LB + BBWI, 2021-06-03) must count once
-    d = d[~(d.duplicated(["symbol", "date", "rate"]) & (d.groupby(["symbol", "date", "rate"]).orig_tk.transform("nunique") > 1))]
+    # ...and one dividend listed under the old AND the new CUSIP after a CUSIP change (FRT 2020-12-31, SLG 2020-21, LIN 2023-03-13)
+    g = d.groupby(["symbol", "date", "rate"])
+    d = d[~(d.duplicated(["symbol", "date", "rate"]) & ((g.orig_tk.transform("nunique") > 1) | (g.cusip.transform("nunique") > 1)))]
     div = d.groupby(["symbol", "date"]).rate.sum()
     man = _manual(ca_dir, "manual_dividends.csv")  # hand-verified rows missing from Alpaca (mostly specials); REPLACE that day
     if man is not None:
