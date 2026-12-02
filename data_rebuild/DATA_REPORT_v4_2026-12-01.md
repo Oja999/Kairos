@@ -89,3 +89,46 @@ All runs are pre-exam only; the exam period stays untouched.
   - Tuning picked a different winning setting (15 leaves / 500 trees instead of 63 / 150), and that flipped the tuned test result from −4.4 to +6.2.
   - The model's test IC (0.022) now sits just above the best of only 5 scrambled-label runs (0.020). 5 runs are too few to tell.
 - **The next stage settles that:** about 30 scrambled-label retrains as a fixed significance bar, plus seed and start-date spreads, for every future model.
+
+---
+
+## 6. Update, 1 Dec evening: v4.1 is now the main dataset
+**What changed after the review** (decided by Ojasvi):
+1. **Merger rule B.** A combined company carries the history of the shares that converted 1-for-1. Each junction day has a sourced 1-for-1 row in `manual_splits.csv`.
+   | New company | Carries the history of |
+   |---|---|
+   | LIN | Praxair |
+   | VTRS | Mylan |
+   | WBD | Discovery Series A |
+   | EVRG | Westar |
+   | EVHC | AmSurg |
+2. **Membership bug fixed.** Each row of the membership file is a *change date*. We had ended every company's membership at the last row that listed it, instead of the day before the next row. As a result, every removal ended early (median 11 trading days for acquired companies).
+   - SIVB was dropped on 2023-01-04 instead of 2023-03-14, so the backtest never held it through its collapse.
+   - The fix restores **2,722 in-index days across 178 companies**.
+3. **Linde:** the membership file's 2018-10-31 row lists neither Praxair nor Linde. Wikipedia gives Linde Praxair's 1992 "date added" and logs no change, so membership is continuous.
+4. **Index changes after 2026-08-18:** checked complete against Wikipedia's change log.
+5. **Third price source:** not done. Stooq has closed its free downloads, and FMP's free plan blocks about 90% of tickers. A free Tiingo key would allow it later.
+
+The run was `data_rebuild/20261201-200311_v41b`. Compared with v4, it changes only the five mergers' rows and the in-index flags. No other close or return changed. SPY and RSP are unchanged, and no in-index day is left without a return.
+
+**Switch:** `data/panel/daily_v4.parquet` now holds v4.1. v3 and the earlier v4 build are archived in `data/panel/_archive_20261201/`. Nothing was deleted.
+
+## 7. Results on v4.1
+The runs are `runs/baselines_20261201-203708`, `runs/model_v1_20261201-222707` and `runs/checks_*_20261201-222716`.
+
+| | v3 | v4 | v4.1 |
+|---|---|---|---|
+| Best baseline (winners, top 20, 20-day) vs SPY | +1.5 | +1.2 | +1.2 |
+| Model test vs SPY | +0.9 | −4.4 | +1.0 (range −11.8 to +17.7) |
+| Model test vs RSP | +13.1 | +7.8 | +13.2 (range +0.9 to +29.1) |
+| Check B, 20 start dates, test vs SPY | median −4.5, 3/20 beat | −2.0, 6/20 | **−8.1, 0/20** |
+| Check B, test vs RSP | +7.4, 20/20 | +9.6, 20/20 | +3.8, 16/20 |
+| Check C, scrambled-label IC (max of 5) vs model test IC | 0.020 vs 0.016 | 0.020 vs 0.022 | **0.024 vs 0.020** |
+| Check D, tuned settings chosen | 63/1000/150 | 15/1000/500 | 15/100/150 |
+| Check D, tuned test vs SPY | −4.4 | +6.2 | +1.1 |
+| Check A, high-volatility rules, test vs SPY | | −3.3 | −9.3 |
+
+**Verdict:**
+- **There is no edge, and v4.1 makes that clearer.** Across 20 different start dates the model never beats SPY on the test years. Its prediction quality (IC 0.020) is now *below* what a model trained on scrambled labels reached (0.024).
+- **The rules that buy high-volatility stocks got worse.** That's expected: the restored days are mostly companies on their way out of the index, the kind of stock those rules buy.
+- **Single runs are unstable.** The tuning picked a different "best" setting on each dataset version. The seed-averaged headline moved 5 points down and 5 points back up from small data fixes (median 2.9, max 19.7 points per setting). One backtest number is therefore not evidence. The testing toolkit, the next stage, sets the bar: about 30 scrambled-label retrains plus seed and start-date spreads.
