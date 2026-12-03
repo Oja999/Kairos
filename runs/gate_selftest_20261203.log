@@ -1,0 +1,27 @@
+/content/drive/MyDrive/Kairos/code/kairos/panel.py:14: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  w["in_index"] = p.pivot(index="date", columns="symbol", values="in_index").fillna(False).astype(bool)
+/usr/local/lib/python3.13/dist-packages/pandas/core/internals/blocks.py:393: RuntimeWarning: divide by zero encountered in log
+  result = func(self.values, **kwargs)
+34 setup: panel 3aebf1e6 | train rows 373073 | features 27
+260 random null p95 0.002
+337 # selftest_random: **FAIL**
+
+Mode full | null runs 30 | panel 3aebf1e6 | judged on validation years [2019, 2020, 2021, 2022] | p-value vs null 0.60
+
+| rule | result | detail |
+|---|---|---|
+| 1 better than luck | FAIL | median IC over seeds x offsets -0.0009 vs null p95 0.0020 |
+| 2 every seed clears the bar | FAIL | per-seed median IC -0.0031, 0.0018, -0.0002 |
+| 3 beats SPY consistently | FAIL | median -0.7 pts/yr; 7/20 start dates positive (need 15) |
+| 4 beats past winners | FAIL | beats winners on 13/20 start dates (need 15); winners median -2.0 pts/yr |
+337 # selftest_future_leak: **PASS**
+
+Mode full | null runs 30 | panel 3aebf1e6 | judged on validation years [2019, 2020, 2021, 2022] | p-value vs null 0.00
+
+| rule | result | detail |
+|---|---|---|
+| 1 better than luck | pass | median IC over seeds x offsets 0.0929 vs null p95 0.0020 |
+| 2 every seed clears the bar | pass | per-seed median IC 0.0917, 0.0920, 0.0948 |
+| 3 beats SPY consistently | pass | median +35.0 pts/yr; 20/20 start dates positive (need 15) |
+| 4 beats past winners | pass | beats winners on 20/20 start dates (need 15); winners median -2.0 pts/yr |
+337 SELFTEST OK: random fails, future leak passes
