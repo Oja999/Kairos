@@ -1,0 +1,26 @@
+/content/drive/MyDrive/Kairos/code/kairos/panel.py:14: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  w["in_index"] = p.pivot(index="date", columns="symbol", values="in_index").fillna(False).astype(bool)
+/usr/local/lib/python3.13/dist-packages/pandas/core/internals/blocks.py:393: RuntimeWarning: divide by zero encountered in log
+  result = func(self.values, **kwargs)
+/usr/local/lib/python3.13/dist-packages/pandas/core/internals/blocks.py:393: RuntimeWarning: divide by zero encountered in log
+  result = func(self.values, **kwargs)
+47 train rows 373073
+60 A done
+2499 B scores done
+2519 B done
+2879 C1 done
+3652 C2 shuffle 0
+4416 C2 shuffle 1
+5186 C2 shuffle 2
+5961 C2 shuffle 3
+6725 C2 shuffle 4
+6725 C done
+6885 D grid 0 {'num_leaves': 15, 'min_child_samples': 100, 'n_estimators': 150} 0.0235
+7409 D grid 1 {'num_leaves': 15, 'min_child_samples': 100, 'n_estimators': 500} 0.0255
+7575 D grid 2 {'num_leaves': 15, 'min_child_samples': 1000, 'n_estimators': 150} 0.0232
+8124 D grid 3 {'num_leaves': 15, 'min_child_samples': 1000, 'n_estimators': 500} 0.0252
+8302 D grid 4 {'num_leaves': 63, 'min_child_samples': 100, 'n_estimators': 150} 0.0137
+8906 D grid 5 {'num_leaves': 63, 'min_child_samples': 100, 'n_estimators': 500} 0.0095
+9098 D grid 6 {'num_leaves': 63, 'min_child_samples': 1000, 'n_estimators': 150} 0.0226
+9756 D grid 7 {'num_leaves': 63, 'min_child_samples': 1000, 'n_estimators': 500} 0.0221
+9757 {"run": "checks_20261202-224754", "settings": {"panel": "data/panel/daily_v4.parquet", "train_start": "2017-01-03", "exam_start": "2025-11-28", "h": 20, "N": [10, 20, 30], "cost": 5, "val": [2019, 2020, 2021, 2022], "test": [2023, 2024, 2025], "seeds": [0, 1, 2], "train_stride": 3, "n_random": 1000,

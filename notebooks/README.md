@@ -56,6 +56,10 @@ These are the Colab session notebooks, saved with their outputs. They are a reco
 - **Cells 34-36:** v4.2 inputs and rebuild (`data_rebuild/20261202-220640_v42`).
 - Note: the browser connection dropped before the final save; the last 12 cells were written back from the exact code sent, without outputs (results are in the files above).
 
+## 08_2026-12-02 (kairos 8), 3 cells
+- **Cell 1:** checks v4.2 panel (sha 3aebf1e6), starts baselines, then model and checks in parallel. -> `runs/*_20261202-224750/-224754`, `runs/model_v1_*_20261203-013720`, logs `runs/_logs_v42/`
+- **Cell 2:** keep-alive until done, then saves this notebook automatically.
+
 ## Not yet in a rerunnable script (being fixed: `code/scripts/rebuild_dataset.py`)
 - Universe and entity mapping, the download, and the first clean panel (notebook 01, cells 7–20).
 - Duplicate-history removal, recovered histories and joins, membership relabels (notebook 03, cells 5–15).

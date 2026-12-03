@@ -1,0 +1,27 @@
+/content/drive/MyDrive/Kairos/code/kairos/panel.py:14: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  w["in_index"] = p.pivot(index="date", columns="symbol", values="in_index").fillna(False).astype(bool)
+11 VIX loaded from CBOE 1990-01-02 2026-12-01
+/usr/local/lib/python3.13/dist-packages/pandas/core/internals/blocks.py:393: RuntimeWarning: divide by zero encountered in log
+  result = func(self.values, **kwargs)
+32 features built: 27
+59 h 1 ridge seed 0 done
+857 h 1 lgbm_rank seed 0 done
+1645 h 1 lgbm_rank seed 1 done
+2444 h 1 lgbm_rank seed 2 done
+3119 h 1 evaluated
+3135 h 5 ridge seed 0 done
+3912 h 5 lgbm_rank seed 0 done
+4693 h 5 lgbm_rank seed 1 done
+5472 h 5 lgbm_rank seed 2 done
+5606 h 5 evaluated
+5623 h 10 ridge seed 0 done
+6412 h 10 lgbm_rank seed 0 done
+7187 h 10 lgbm_rank seed 1 done
+7969 h 10 lgbm_rank seed 2 done
+8040 h 10 evaluated
+8054 h 20 ridge seed 0 done
+8844 h 20 lgbm_rank seed 0 done
+9641 h 20 lgbm_rank seed 1 done
+10142 h 20 lgbm_rank seed 2 done
+10166 h 20 evaluated
+10170 {"run": "model_v1_20261203-013720", "settings": {"panel": "data/panel/daily_v4.parquet", "train_start": "2017-01-03", "test_years": [2019, 2020, 2021, 2022, 2023, 2024, 2025], "exam_start": "2025-11-28", "validation_years": [2019, 2020, 2021, 2022], "horizons": [1, 5, 10, 20], "N": [10, 20, 30], "cost_bps": [5, 15], "sector_cap": 0.25, "train_stride": 3, "models": {"ridge": [0], "lgbm_rank": [0, 1
