@@ -1,0 +1,48 @@
+/content/drive/MyDrive/Kairos/code/kairos/panel.py:14: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  w["in_index"] = p.pivot(index="date", columns="symbol", values="in_index").fillna(False).astype(bool)
+/usr/local/lib/python3.13/dist-packages/pandas/core/internals/blocks.py:393: RuntimeWarning: divide by zero encountered in log
+  result = func(self.values, **kwargs)
+33 setup: panel 3aebf1e6 | train rows 373073 | features 27
+239 scores lgbm_rank seed 0 ready
+440 scores lgbm_rank seed 1 ready
+641 scores lgbm_rank seed 2 ready
+844 null lgbm_rank 1 / 30 0.0012 204s
+1047 null lgbm_rank 2 / 30 -0.0001 203s
+1247 null lgbm_rank 3 / 30 -0.0096 200s
+1450 null lgbm_rank 4 / 30 -0.0046 202s
+1653 null lgbm_rank 5 / 30 -0.0037 204s
+1854 null lgbm_rank 6 / 30 0.0016 201s
+2056 null lgbm_rank 7 / 30 -0.0062 201s
+2257 null lgbm_rank 8 / 30 0.0009 201s
+2459 null lgbm_rank 9 / 30 -0.002 202s
+2664 null lgbm_rank 10 / 30 0.0016 206s
+2866 null lgbm_rank 11 / 30 0.0016 202s
+3067 null lgbm_rank 12 / 30 -0.0062 201s
+3269 null lgbm_rank 13 / 30 -0.0096 202s
+3469 null lgbm_rank 14 / 30 0.0097 200s
+3670 null lgbm_rank 15 / 30 0.0004 201s
+3873 null lgbm_rank 16 / 30 0.0 203s
+4074 null lgbm_rank 17 / 30 -0.0074 201s
+4277 null lgbm_rank 18 / 30 -0.0034 203s
+4480 null lgbm_rank 19 / 30 0.005 203s
+4683 null lgbm_rank 20 / 30 0.0098 203s
+4882 null lgbm_rank 21 / 30 -0.0081 200s
+5083 null lgbm_rank 22 / 30 -0.005 201s
+5283 null lgbm_rank 23 / 30 -0.0036 200s
+5486 null lgbm_rank 24 / 30 -0.0027 202s
+5686 null lgbm_rank 25 / 30 -0.006 201s
+5889 null lgbm_rank 26 / 30 0.002 202s
+6089 null lgbm_rank 27 / 30 0.0088 200s
+6289 null lgbm_rank 28 / 30 -0.0077 200s
+6490 null lgbm_rank 29 / 30 0.017 201s
+6692 null lgbm_rank 30 / 30 -0.0128 202s
+6731 # lgbm_default: **FAIL**
+
+Mode full | null runs 30 | panel 3aebf1e6 | judged on validation years [2019, 2020, 2021, 2022] | p-value vs null 0.00
+
+| rule | result | detail |
+|---|---|---|
+| 1 better than luck | pass | median IC over seeds x offsets 0.0182 vs null p95 0.0098 |
+| 2 every seed clears the bar | pass | per-seed median IC 0.0165, 0.0191, 0.0185 |
+| 3 beats SPY consistently | FAIL | median +2.9 pts/yr; 11/20 start dates positive (need 15) |
+| 4 beats past winners | pass | beats winners on 15/20 start dates (need 15); winners median -2.0 pts/yr |

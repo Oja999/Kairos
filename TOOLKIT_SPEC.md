@@ -38,3 +38,20 @@ resumes and a later model with the same setup reuses its null.
 The gate itself was checked with no training: null = 30 random score sets (p95 IC 0.002).
 - Random scores: **FAIL** on all four rules (IC −0.001).
 - A signal that cheats by seeing the future target (IC 0.09): **PASS** on all four (+35 pts/yr, 20/20 start dates).
+
+## First verdicts (2026-12-03, panel 3aebf1e6, Colab notebook 09)
+- **Self-test in Colab** (27 features incl. VIX): random **FAIL** (IC −0.001), future leak **PASS** (IC 0.093, +35 pts/yr, 20/20).
+- **lgbm_default (current model): FAIL** — scorecard `runs/scorecards/20261203-124245_lgbm_default.md`, run time 1h52m.
+
+| rule | result | detail |
+|---|---|---|
+| 1 better than luck | pass | median IC 0.0182 vs null p95 0.0098 (null runs: mean −0.0013, max 0.0170; none of 30 reached the model) |
+| 2 every seed clears the bar | pass | 0.0165, 0.0191, 0.0185 |
+| 3 beats SPY consistently | **FAIL** | median +2.9 pts/yr but only 11/20 start dates positive (need 15) |
+| 4 beats past winners | pass | 15/20 start dates (exactly the bar); winners median −2.0 pts/yr |
+
+**Reading:** on 2019–2022 the model's ranking is better than luck: weak (IC ≈ 0.018) but real. It does not turn into a
+reliably better portfolio. Results depend on the start date in blocks: offsets 0–8 and 18–19 beat SPY by +1 to +18 pts/yr,
+offsets 9–17 lose 0.5 to 5 pts/yr. A portfolio that wins or loses depending on which day of the month it rebalances is not an edge.
+Earlier checks (5 null runs, test years) read the same IC as no better than chance; the 30-run gate on validation years is the
+stricter test and supersedes that reading for validation years. Test years stay closed (no PASS).

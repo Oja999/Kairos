@@ -60,6 +60,11 @@ These are the Colab session notebooks, saved with their outputs. They are a reco
 - **Cell 1:** checks v4.2 panel (sha 3aebf1e6), starts baselines, then model and checks in parallel. -> `runs/*_20261202-224750/-224754`, `runs/model_v1_*_20261203-013720`, logs `runs/_logs_v42/`
 - **Cell 2:** keep-alive until done, then saves this notebook automatically.
 
+## 09_2026-12-03 (kairos 9), testing-toolkit gate
+- **Cell 0:** setup; removes the stray file `code/kairos/_local_mirror_check.txt` (user-approved).
+- **Cell 1:** checks file fingerprints (evaluate 06667b5c, run_gate 916be3ce, panel 3aebf1e6); runs the gate self-test, then the full gate on lgbm_default. -> `runs/scorecards/`, `runs/gate_cache/`, logs `runs/_logs_gate/`
+- **Cell 2:** keep-alive until done, then saves this notebook automatically.
+
 ## Not yet in a rerunnable script (being fixed: `code/scripts/rebuild_dataset.py`)
 - Universe and entity mapping, the download, and the first clean panel (notebook 01, cells 7–20).
 - Duplicate-history removal, recovered histories and joins, membership relabels (notebook 03, cells 5–15).
