@@ -152,4 +152,24 @@ Tiingo's free tier covered 499 of our companies (98.5% of in-index days; closes 
 
 Details: `data/checks/sweep_20261130/c14*.csv`; notebook `07_2026-12-02_kairos-7_...`.
 
-**Results on v4.2:** pending. Colab would not reconnect after the rebuild; baselines, model and checks will be rerun once it does.
+See section 9 for results on v4.2.
+
+## 9. Results on v4.2 (runs of 2–3 Dec; notebook 08)
+Same settings as before: 20-day horizon, top 20, 5 bp cost, test years 2023–2025, exam period untouched.
+
+| | v4 | v4.1 | **v4.2** |
+|---|---|---|---|
+| Best baseline (winners, top 20, 20-day) vs SPY | +1.2 | +1.2 | unchanged (IC 0.026, same as v4.1) |
+| Model test vs SPY (seed-averaged) | −4.4 | +1.0 | **−2.5** |
+| Model test vs RSP | +7.8 | +13.2 | **+9.7** |
+| Check B, 20 start dates, test vs SPY | −2.0, 6/20 | −8.1, 0/20 | **−9.7, 0/20** |
+| Check B, test vs RSP | +9.6, 20/20 | +3.8, 16/20 | **+2.1** |
+| Check B, median test IC | | 0.0204 | **0.0203** |
+| Check C, model test IC (start date 0) vs best of 5 scrambled-label models | 0.022 vs 0.020 | 0.024 vs 0.024 | **0.024 vs 0.023** |
+| Check D, tuned setting chosen | 15/1000/500 | 15/100/150 | **none beat the default on validation; default kept** |
+| Check A, high-volatility rules, test vs SPY | −3.3 | −9.3 | −9.3 (unchanged) |
+
+**Verdict (unchanged):**
+- **No edge.** The model beats SPY on 0 of 20 start dates. Its prediction quality is at the level of models trained on scrambled labels, and the plain "past winners" signal (IC 0.026 at 20 days) is at least as good as the model (0.021).
+- **Single runs remain unstable.** v4.1 → v4.2 changed 0.03% of returns, yet the model's per-setting result moved by a median 1.7 and up to 14.9 points, and the headline flipped from +1.0 to −2.5 vs SPY. Small data changes swing single backtests more than any real signal does.
+- **The data sector is complete.** The next stage (testing toolkit) turns this into a standing rule: a result counts only if it clears ~30 scrambled-label retrains and holds across seeds and start dates.
