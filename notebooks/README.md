@@ -65,6 +65,10 @@ These are the Colab session notebooks, saved with their outputs. They are a reco
 - **Cell 1:** checks file fingerprints (evaluate 06667b5c, run_gate 916be3ce, panel 3aebf1e6); runs the gate self-test, then the full gate on lgbm_default. -> `runs/scorecards/`, `runs/gate_cache/`, logs `runs/_logs_gate/`
 - **Cell 2:** keep-alive until done, then saves this notebook automatically.
 
+## 10_2026-12-04 (kairos 10), sector-3 experiments
+- **Cell 0:** installs the checked code versions (evaluate 81cc64e0, backtest 1c3040b8, model ae64997b, features 3f843fbd, run_gate db2cfb7d; old copies in `code/_archive_20261204/`), starts `run_queue.py`.
+- **Cell 1:** keep-alive until the queue finished, then saved this notebook automatically. Results: `runs/scorecards/20261204-*`, logs `runs/_logs_gate/`.
+
 ## Not yet in a rerunnable script (being fixed: `code/scripts/rebuild_dataset.py`)
 - Universe and entity mapping, the download, and the first clean panel (notebook 01, cells 7–20).
 - Duplicate-history removal, recovered histories and joins, membership relabels (notebook 03, cells 5–15).
