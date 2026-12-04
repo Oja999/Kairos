@@ -1,0 +1,28 @@
+/content/drive/MyDrive/Kairos/code/kairos/panel.py:14: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  w["in_index"] = p.pivot(index="date", columns="symbol", values="in_index").fillna(False).astype(bool)
+/usr/local/lib/python3.13/dist-packages/pandas/core/internals/blocks.py:393: RuntimeWarning: divide by zero encountered in log
+  result = func(self.values, **kwargs)
+20 setup: panel 3aebf1e6 | h 20 | target sector | features v1 27 | train rows 373073
+22 scores ridge seed 0 ready
+25 scores ridge seed 1 ready
+26 scores ridge seed 2 ready
+33 null ridge 1 / 10 0.0106 6s
+40 null ridge 2 / 10 0.0058 7s
+46 null ridge 3 / 10 0.0132 6s
+53 null ridge 4 / 10 0.0014 7s
+59 null ridge 5 / 10 -0.0006 6s
+66 null ridge 6 / 10 -0.0156 7s
+73 null ridge 7 / 10 0.0011 6s
+80 null ridge 8 / 10 0.0083 7s
+86 null ridge 9 / 10 -0.0026 6s
+93 null ridge 10 / 10 0.0018 7s
+120 # e5a_ridge: **SCREEN: would fail**
+
+Mode screen | null runs 10 | panel 3aebf1e6 | judged on validation years [2019, 2020, 2021, 2022] | p-value vs null 0.20
+
+| rule | result | detail |
+|---|---|---|
+| 1 better than luck | FAIL | median IC over seeds x offsets 0.0095 vs null p95 0.0120 |
+| 2 every seed clears the bar | FAIL | per-seed median IC 0.0095, 0.0095, 0.0095 |
+| 3 beats SPY consistently | pass | median +4.0 pts/yr; 16/20 start dates positive (need 15) |
+| 4 beats past winners | pass | beats winners on 19/20 start dates (need 15); winners median -2.0 pts/yr |

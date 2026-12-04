@@ -1,0 +1,23 @@
+/content/drive/MyDrive/Kairos/code/kairos/panel.py:14: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  w["in_index"] = p.pivot(index="date", columns="symbol", values="in_index").fillna(False).astype(bool)
+/usr/local/lib/python3.13/dist-packages/pandas/core/internals/blocks.py:393: RuntimeWarning: divide by zero encountered in log
+  result = func(self.values, **kwargs)
+20 setup: panel 3aebf1e6 | h 20 | target sector | features v1 27 | train rows 373073
+20 scores lgbm_rank seed 0 ready
+20 scores lgbm_rank seed 1 ready
+20 scores lgbm_rank seed 2 ready
+227 scores lgbm_rank seed 0 ready
+401 scores lgbm_rank seed 1 ready
+571 scores lgbm_rank seed 2 ready
+576 # e2a_buffer40: **PASS**
+
+Mode full | null runs 30 | panel 3aebf1e6 | judged on validation years [2019, 2020, 2021, 2022] | p-value vs null 0.00
+
+| rule | result | detail |
+|---|---|---|
+| 1 better than luck | pass | median IC over seeds x offsets 0.0182 vs null p95 0.0098 |
+| 2 every seed clears the bar | pass | per-seed median IC 0.0165, 0.0191, 0.0185 |
+| 3 beats SPY consistently | pass | median +5.2 pts/yr; 16/20 start dates positive (need 15) |
+| 4 beats past winners | pass | beats winners on 17/20 start dates (need 15); winners median -2.4 pts/yr |
+
+Test-year confirmation: {'test_ic_median': 0.020294771035559364, 'test_vs_spy_median': -0.06019791789681783, 'test_offsets_positive': 2, 'test_vs_rsp_median': 0.05881607186297921, 'kept': False}

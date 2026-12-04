@@ -75,3 +75,20 @@ stricter test and supersedes that reading for validation years. Test years stay 
 | e3_market_target | learn the return vs all stocks instead of vs the stock's own sector (new null) |
 | e4_features_v2 | + 8 features: 1-day reversal, distance to 52-week high, max daily return (lottery), skewness, illiquidity (Amihud), residual momentum, industry momentum, same-month-last-year (new null) |
 | e5a_ridge / e5b_lgbm_reg | linear model / LightGBM predicting the return instead of a ranking (new null) |
+
+## Sector-3 results (2026-12-04, panel 3aebf1e6, Colab notebook 10; queue `run_queue.py`, 2h 15m)
+| experiment | mode | verdict | why (validation years 2019–2022) |
+|---|---|---|---|
+| e1_stagger | full | **FAIL** | rules 1, 2, 4 pass; staggered portfolio +4.5 pts/yr vs SPY but bootstrap 90% range −7.5 to +25.5 (low end must be > 0) |
+| e2a_buffer40 | full | **PASS → discarded at confirmation** | all four rules pass (IC 0.018 vs bar 0.0098; +5.2 pts/yr, 16/20 start dates; beats winners 17/20). Test years 2023–2025 (opened once): IC 0.020 (above the bar) but **−6.0 pts/yr vs SPY, positive on only 2/20 start dates** → amendment 2: not kept. Versus equal-weight RSP it was +5.9 pts/yr. |
+| e4_features_v2 | screen | would fail | IC 0.017 (bar 0.013); +1.4 pts/yr, 11/20; beats winners 11/20 |
+| e3_market_target | screen | would fail | IC 0.020 (bar 0.015); +4.4 pts/yr, 13/20; beats winners 14/20 |
+| e5b_lgbm_reg | screen | would fail | best IC so far 0.027 (bar 0.007); +2.6 pts/yr, 11/20; beats winners 14/20 |
+| e5a_ridge | screen | would fail | IC 0.0095 below the bar 0.012 (not better than luck); +4.0 pts/yr, 16/20; winners 19/20 |
+| e2b_h10 | screen | would fail | IC 0.008; −2.5 pts/yr, 4/10 start dates |
+| e2c_h5 | screen | would fail | IC 0.005, one seed below the bar; −5.3 pts/yr, 0/5 |
+
+**Reading:** every tree model ranks stocks better than luck (IC 0.017–0.027), but none turns that into a portfolio that
+reliably beats SPY. The one validation pass (buffer) did not hold in 2023–2025, a period when SPY was carried by a few very
+large companies: the picks still beat the average stock (RSP +5.9) but not SPY (−6.0). Shorter holding periods are worse.
+Tests run so far under the gate: 9 (lgbm_default + 8). Test years have now been opened once, for e2a_buffer40 only.
