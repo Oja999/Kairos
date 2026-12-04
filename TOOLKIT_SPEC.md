@@ -55,3 +55,23 @@ reliably better portfolio. Results depend on the start date in blocks: offsets 0
 offsets 9–17 lose 0.5 to 5 pts/yr. A portfolio that wins or loses depending on which day of the month it rebalances is not an edge.
 Earlier checks (5 null runs, test years) read the same IC as no better than chance; the 30-run gate on validation years is the
 stricter test and supersedes that reading for validation years. Test years stay closed (no PASS).
+
+## Amendments (2026-12-03 21:00 ET, approved by Ojasvi: "begin with all the experiments" after the sector-3 plan; written before any sector-3 result)
+1. **Staggered portfolio (experiment e1):** it produces one combined result, so rule 3 is replaced *for this portfolio only* by:
+   its excess return over SPY on the validation years is above zero **and** the low end of its bootstrap 90% range is above zero
+   (3-month block bootstrap, `metrics.summary`). Rules 1, 2 and 4 unchanged. Construction: 20 equal sleeves, sleeve k rebalances
+   on start date k; trades at the close one day after the signal; windows counted only once every sleeve is invested.
+2. **Confirmation:** a PASS is kept only if the test years (opened once) also show median IC above the rule-1 bar **and** a
+   positive result vs SPY (median over start dates; the staggered result for e1). Otherwise the model is discarded.
+3. **Other horizons (e2b 10-day, e2c 5-day):** there are h start dates instead of 20, so rule 3 and rule 4 need the same share,
+   75%: 8 of 10, 4 of 5.
+
+## Sector-3 experiment list (each = current model with one thing changed; screen first, full gate only if the screen looks promising)
+| name | change |
+|---|---|
+| e1_stagger | 20 staggered sleeves (amendment 1); reuses the full null of lgbm_default |
+| e2a_buffer40 | keep a held stock while it still ranks in the top 40; reuses the null |
+| e2b_h10 / e2c_h5 | 10-day / 5-day holding period (new null) |
+| e3_market_target | learn the return vs all stocks instead of vs the stock's own sector (new null) |
+| e4_features_v2 | + 8 features: 1-day reversal, distance to 52-week high, max daily return (lottery), skewness, illiquidity (Amihud), residual momentum, industry momentum, same-month-last-year (new null) |
+| e5a_ridge / e5b_lgbm_reg | linear model / LightGBM predicting the return instead of a ranking (new null) |
