@@ -66,6 +66,35 @@ def _prev_year(ev):
     return m
 
 
+def _share_counts(facts):
+    """Share count per filing = diluted weighted-average shares of the latest period in that filing (all share classes),
+    kept only if it agrees within 1.5x with net income / diluted EPS of the same period in the same filing (when both
+    exist). Cover-page shares are the fallback for filings without the income-statement count. This drops the
+    mis-scaled and placeholder counts found in the raw data (e.g. x1000 unit errors, 100-share holding companies)."""
+    d = facts[facts.start.notna()]
+    w = d[d.tag == "WeightedAverageNumberOfDilutedSharesOutstanding"][["cik", "accn", "start", "end", "filed", "val"]]
+    w = w.loc[w.groupby("accn").end.idxmax()]
+    ni = d[d.tag == "NetIncomeLoss"][["accn", "start", "end", "val"]].rename(columns={"val": "ni"})
+    eps = d[(d.tag == "EarningsPerShareDiluted")][["accn", "start", "end", "val"]].rename(columns={"val": "eps"})
+    w = w.merge(ni, on=["accn", "start", "end"], how="left").merge(eps, on=["accn", "start", "end"], how="left")
+    w = w.drop_duplicates(["accn"])
+    imp = (w.ni / w.eps).where(w.eps.abs() > 0.05)
+    ok = imp.isna() | ((w.val / imp).between(1 / 1.5, 1.5))
+    w = w[ok & (w.val > 0)][["cik", "end", "filed", "val"]]
+    cov = facts[(facts.tag == "EntityCommonStockSharesOutstanding") & (facts.val > 0)][["cik", "end", "filed", "val"]]
+    # cover-page count only where the income-statement count has a gap of more than 120 days
+    last_w = pd.merge_asof(cov.sort_values("filed"), w[["cik", "filed"]].rename(columns={"filed": "wf"}).sort_values("wf"),
+                           left_on="filed", right_on="wf", by="cik", direction="backward")
+    cov = last_w[last_w.wf.isna() | ((last_w.filed - last_w.wf).dt.days > 120)][["cik", "end", "filed", "val"]]
+    out = _first_reported(pd.concat([w, cov]).assign(start=pd.NaT, prio=0))[["cik", "end", "filed", "val"]].sort_values(["cik", "end"])
+    # neighbour check: drop a count more than 3x away from the median of its 7 neighbours (unit errors: thousands vs
+    # units, x1e5 typos). Real splits are carried separately by the panel's split_mult, so dropping is safe.
+    med = out.groupby("cik").val.transform(lambda v: np.log(v).rolling(7, center=True, min_periods=3).median())
+    # and below 1 million shares is a placeholder (new holding companies file 100-1,000 shares before a deal closes);
+    # the smallest S&P 500 share count (NVR) is about 3 million
+    return out[((np.log(out.val) - med).abs() <= np.log(3)) & (out.val >= 1e6)]
+
+
 def build(facts, cmap, panel_path, dates, syms):
     """Raw (unranked) fundamental features, date x symbol, all known at the close of each date."""
     facts = facts[facts.unit.isin(["USD", "USD/shares", "shares"])]
@@ -76,8 +105,7 @@ def build(facts, cmap, panel_path, dates, syms):
     p["date"] = pd.to_datetime(p.date).astype("datetime64[ns]")
     c = p.pivot(index="date", columns="symbol", values="c").reindex(index=dates, columns=syms)
     lsm = np.log(p.pivot(index="date", columns="symbol", values="split_mult").reindex(index=dates, columns=syms).fillna(1.0)).cumsum()
-    sh_ev = _series(facts, STOCK["shares"], "instant")
-    sh_ev = sh_ev[sh_ev.val > 0]
+    sh_ev = _share_counts(facts)
     sh = _asof(sh_ev, cmap, dates, syms)
     # split factor between the share-count filing and today: exp(lsm_t - lsm_at_avail); approximate with the as-of filing date
     av = _asof(sh_ev.assign(val=sh_ev.filed.astype("int64").astype(float)), cmap, dates, syms)          # filing date as a number
@@ -98,13 +126,24 @@ def build(facts, cmap, panel_path, dates, syms):
     f["gross_profitability"] = A["gp"] / S["assets"]
     f["roe"] = A["ni"] / S["equity"].where(S["equity"] > 0)
     f["accruals"] = (A["ni"] - A["cfo"]) / S["assets"]
-    f["leverage"] = S["liab"] / S["assets"]
+    eq_all = _asof(_series(facts, ["StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest", "StockholdersEquity"], "instant"), cmap, dates, syms)
+    liab = S["liab"].fillna(S["assets"] - eq_all)            # many filers tag no total liabilities: assets - total equity
+    f["leverage"] = liab / S["assets"]
     f["log_mcap"] = np.log(mcap)
     # asset growth and quarterly earnings change need the value one year earlier
     a_ev = _series(facts, STOCK["assets"], "instant"); ag = _prev_year(a_ev); ag["val"] = ag.val / ag.pval - 1
     f["asset_growth"] = _asof(ag.dropna(subset=["val"])[["cik", "end", "filed", "val"]], cmap, dates, syms)
-    q = _series(facts[facts.unit == "USD/shares"], ["EarningsPerShareDiluted"], "quarter"); qd = _prev_year(q); qd["val"] = qd.val - qd.pval
-    eps_chg = _asof(qd.dropna(subset=["val"])[["cik", "end", "filed", "val"]], cmap, dates, syms)
+    # quarterly EPS vs the same quarter a year earlier, both taken from the SAME filing (the prior-year comparative is
+    # restated for later splits, so a split between the two quarters does not fake an earnings drop)
+    q = facts[(facts.tag == "EarningsPerShareDiluted") & (facts.unit == "USD/shares") & facts.start.notna()
+              & (facts.end - facts.start).dt.days.between(80, 100)][["cik", "accn", "end", "filed", "val"]].dropna()
+    cur = q.loc[q.groupby("accn").end.idxmax()]
+    pri = q.rename(columns={"end": "pend", "val": "pval"})[["accn", "pend", "pval"]]
+    qd = cur.merge(pri, on="accn")
+    qd = qd[((qd.end - qd.pend).dt.days - 365).abs() <= 35]
+    qd = qd.assign(val=qd.val - qd.pval, start=pd.NaT, prio=0)
+    qd = _first_reported(qd)[["cik", "end", "filed", "val"]]
+    eps_chg = _asof(qd, cmap, dates, syms)
     split_since = np.exp(lsm - lsm_at)                      # EPS is per old share: scale price back to the filing's share basis
     f["eps_change_to_price"] = eps_chg / (c * split_since)
     # days since the latest quarterly or annual report (post-earnings drift timing)
@@ -112,4 +151,5 @@ def build(facts, cmap, panel_path, dates, syms):
     fl = fl.assign(end=fl.filed, val=fl.filed.astype("int64").astype(float))
     last = _asof(fl, cmap, dates, syms, avail_lag=1)
     f["days_since_report"] = (np.asarray(dates.astype("int64"))[:, None] - last) / 86400e9
-    return {k: v.replace([np.inf, -np.inf], np.nan) for k, v in f.items()}
+    # same axis names as the panel's wide tables (pandas joins on them)
+    return {k: v.replace([np.inf, -np.inf], np.nan).rename_axis(index="date", columns="symbol") for k, v in f.items()}
