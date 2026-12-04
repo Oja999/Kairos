@@ -92,3 +92,20 @@ stricter test and supersedes that reading for validation years. Test years stay 
 reliably beats SPY. The one validation pass (buffer) did not hold in 2023–2025, a period when SPY was carried by a few very
 large companies: the picks still beat the average stock (RSP +5.9) but not SPY (−6.0). Shorter holding periods are worse.
 Tests run so far under the gate: 9 (lgbm_default + 8). Test years have now been opened once, for e2a_buffer40 only.
+
+## e6_fundamentals: company financials from SEC filings (2026-12-04, notebook 13; test #10 under the gate)
+Data: 730 companies' XBRL financials from data.sec.gov (generic user agent), 1.47M reported values, each usable from the day
+after its filing date; first-reported values only (no restatements); 715/714 in-index symbols mapped to SEC ids
+(9 hand-confirmed against the SEC's own records, `data/fundamentals/cik_manual.csv`). 17 features: earnings, book, sales,
+cash-flow and payout yields (4 also within sector), gross profitability, ROE, accruals, leverage, size, asset growth, quarterly
+EPS change vs a year earlier (same filing, split-safe), days since last report. Share counts checked against NI/EPS.
+
+| step | result |
+|---|---|
+| screen (10 null runs) | all four rules pass |
+| **full gate (30 null runs), 2019–2022** | **PASS**: IC 0.0184 vs bar 0.0138 (p = 0.03); seeds 0.0215 / 0.0195 / 0.0163; +6.8 pts/yr vs SPY, 16/20 start dates; beats winners 19/20 |
+| **test years 2023–2025 (opened once)** | IC 0.0093 (below the bar); **−9.4 pts/yr vs SPY, 0/20 start dates**; +2.3 vs equal-weight RSP → amendment 2: **not kept** |
+
+**Reading:** the second validation pass in a row that did not survive the sealed years. Both failed the same way: in 2023–2025
+the picks did a little better than the average stock (RSP) but far worse than cap-weighted SPY, which a few mega-caps carried.
+With 10 tests at a 95% bar, 1–2 lucky validation passes are expected; the test-year rule caught both.

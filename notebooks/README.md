@@ -69,6 +69,15 @@ These are the Colab session notebooks, saved with their outputs. They are a reco
 - **Cell 0:** installs the checked code versions (evaluate 81cc64e0, backtest 1c3040b8, model ae64997b, features 3f843fbd, run_gate db2cfb7d; old copies in `code/_archive_20261204/`), starts `run_queue.py`.
 - **Cell 1:** keep-alive until the queue finished, then saved this notebook automatically. Results: `runs/scorecards/20261204-*`, logs `runs/_logs_gate/`.
 
+## 11_2026-12-04 (kairos 11), RECONSTRUCTED
+- Put the correct spec + index on Drive from Colab; SEC reachable from Colab (data.sec.gov 200, www.sec.gov 403); first CIK map from Wikipedia revisions.
+
+## 12_2026-12-04 (kairos 12), SEC download
+- `scripts/build_fundamentals.py` (a5c10457) in the background: CIK map, 721 companyfacts files, `data/fundamentals/facts.parquet`.
+
+## 13_2026-12-04 (kairos 13), RECONSTRUCTED (auto-save ran after the connection dropped)
+- 9 SEC ids confirmed by name -> `cik_manual.csv`; code installed; chain: rebuild facts (730 companies) -> screen -> full gate e6_fundamentals: PASS on 2019–2022, not kept after test years (see TOOLKIT_SPEC).
+
 ## Not yet in a rerunnable script (being fixed: `code/scripts/rebuild_dataset.py`)
 - Universe and entity mapping, the download, and the first clean panel (notebook 01, cells 7–20).
 - Duplicate-history removal, recovered histories and joins, membership relabels (notebook 03, cells 5–15).

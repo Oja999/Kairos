@@ -1,0 +1,29 @@
+/content/drive/MyDrive/Kairos/code/kairos/panel.py:14: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  w["in_index"] = p.pivot(index="date", columns="symbol", values="in_index").fillna(False).astype(bool)
+85 fundamentals: {'earnings_yield': 0.87, 'book_to_price': 0.98, 'sales_to_price': 0.92, 'cashflow_yield': 0.88, 'payout_yield': 0.85, 'gross_profitability': 0.37, 'roe': 0.83, 'accruals': 0.8, 'leverage': 0.99, 'log_mcap': 0.98, 'asset_growth': 0.99, 'eps_change_to_price': 0.96, 'days_since_report': 1.0}
+/usr/local/lib/python3.13/dist-packages/pandas/core/internals/blocks.py:393: RuntimeWarning: divide by zero encountered in log
+  result = func(self.values, **kwargs)
+131 setup: panel 3aebf1e6 | h 20 | target sector | features v3 44 | train rows 373073
+367 scores lgbm_rank seed 0 ready
+598 scores lgbm_rank seed 1 ready
+827 scores lgbm_rank seed 2 ready
+1051 null lgbm_rank 1 / 10 -0.0002 223s
+1277 null lgbm_rank 2 / 10 -0.0083 226s
+1499 null lgbm_rank 3 / 10 -0.0055 222s
+1722 null lgbm_rank 4 / 10 -0.0084 224s
+1951 null lgbm_rank 5 / 10 0.0127 229s
+2173 null lgbm_rank 6 / 10 0.0083 222s
+2397 null lgbm_rank 7 / 10 -0.0015 224s
+2623 null lgbm_rank 8 / 10 -0.0132 226s
+2847 null lgbm_rank 9 / 10 0.003 224s
+3072 null lgbm_rank 10 / 10 0.002 224s
+3111 # e6_fundamentals: **SCREEN: looks promising (not a pass)**
+
+Mode screen | null runs 10 | panel 3aebf1e6 | judged on validation years [2019, 2020, 2021, 2022] | p-value vs null 0.00
+
+| rule | result | detail |
+|---|---|---|
+| 1 better than luck | pass | median IC over seeds x offsets 0.0184 vs null p95 0.0107 |
+| 2 every seed clears the bar | pass | per-seed median IC 0.0215, 0.0195, 0.0163 |
+| 3 beats SPY consistently | pass | median +6.8 pts/yr; 16/20 start dates positive (need 15) |
+| 4 beats past winners | pass | beats winners on 19/20 start dates (need 15); winners median -2.0 pts/yr |
