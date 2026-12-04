@@ -1,0 +1,26 @@
+18:47:43 snapshot 2016 04 712739840 504
+18:47:51 snapshot 2016 10 741981720 505
+18:48:05 snapshot 2017 04 773052884 505
+18:48:11 snapshot 2017 10 801637797 505
+18:55:26 CIK map: 706 / 714 symbols, 724 CIKs | missing 8 ['AABA', 'BFH', 'DINO', 'FBIN', 'GAP', 'JCI@2016', 'SNDK@2016', 'TNL']
+18:56:09 companyfacts 50 / 724 42s
+18:56:50 companyfacts 100 / 724 84s
+18:57:31 companyfacts 150 / 724 125s
+18:58:11 companyfacts 200 / 724 165s
+18:58:48 companyfacts 250 / 724 201s
+18:59:26 companyfacts 300 / 724 240s
+19:00:04 companyfacts 350 / 724 277s
+19:00:49 companyfacts 400 / 724 322s
+19:01:43 companyfacts 450 / 724 377s
+19:02:28 companyfacts 500 / 724 422s
+19:03:08 companyfacts 550 / 724 462s
+19:03:46 companyfacts 600 / 724 500s
+19:04:21 companyfacts 650 / 724 535s
+19:04:53 companyfacts 700 / 724 567s
+19:05:05 companyfacts done: 721 files, 3 not found
+19:06:14 facts: 1473306 rows, 721 companies, filed 2009-04-15 to 2026-12-04
+BUILD_FUNDAMENTALS_DONE
+20:29:33 CIK map: 714 / 714 symbols, 730 CIKs | missing 0 []
+20:29:40 companyfacts done: 727 files, 3 not found
+20:30:55 facts: 1486291 rows, 727 companies, filed 2009-04-15 to 2026-12-04
+BUILD_FUNDAMENTALS_DONE
