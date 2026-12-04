@@ -63,7 +63,9 @@ def extra_features(w, P, f, r, g, mask):
     return x
 
 
-def build(w, P, ID, vix=None, version="v1"):
+def build(w, P, ID, vix=None, version="v1", fund=None):
+    """fund: raw fundamental features (kairos.fundamentals.build) for version 'v3'; valuation ratios are also ranked
+    within each sector, since what counts as cheap differs a lot between, say, banks and software."""
     mask = w["in_index"]
     f, r = raw_features(w, P, ID)
     g = w["gics"]
@@ -81,6 +83,11 @@ def build(w, P, ID, vix=None, version="v1"):
     f["sector_volume_shift"] = sec_dv
     if version == "v2":
         f.update(extra_features(w, P, f, r, g, mask))
+    if version == "v3" and fund:
+        f.update(fund)
+        for k in ("earnings_yield", "book_to_price", "sales_to_price", "cashflow_yield"):
+            x = fund[k].where(mask)
+            f[k + "_in_sector"] = x - sector_mean(x, g, mask)
     # cross-sectional percentile ranks among in-index names
     ranked = {k: v.where(mask).rank(axis=1, pct=True) for k, v in f.items()}
     # market regime (same value across stocks)

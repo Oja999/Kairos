@@ -27,6 +27,7 @@ EXPS = {
     "e4_features_v2":    dict(kind="lgbm_rank", feats="v2"),            # + 8 anomaly features
     "e5a_ridge":         dict(kind="ridge"),                            # linear model
     "e5b_lgbm_reg":      dict(kind="lgbm_reg"),                         # LightGBM predicting the return, not a ranking
+    "e6_fundamentals":   dict(kind="lgbm_rank", feats="v3"),            # + company fundamentals from SEC filings (point-in-time)
 }
 t0 = time.time(); log = lambda *a: print(round(time.time() - t0), *a, flush=True)
 cache = OUT / "gate_cache"; cache.mkdir(parents=True, exist_ok=True)

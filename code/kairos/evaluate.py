@@ -31,7 +31,13 @@ def setup(root, panel_rel, h=20, train_start="2017-01-03", exam_start="2025-11-2
         vix = pd.Series(v["CLOSE"].to_numpy(), index=pd.to_datetime(v["DATE"])).astype(float)
     except Exception as e:
         log("VIX unavailable:", repr(e)[:80])
-    ranked, regime = features.build(w, P, ID, vix, version=feats); fnames = list(ranked) + list(regime)
+    fund = None
+    if feats == "v3":
+        from kairos import fundamentals
+        fd = root / "data" / "fundamentals"
+        fund = fundamentals.build(pd.read_parquet(fd / "facts.parquet"), pd.read_csv(fd / "cik_map.csv"), pf, P.index, list(P.columns))
+        log("fundamentals:", {k: round(float(v.where(mask).notna().sum().sum() / mask.sum().sum()), 2) for k, v in fund.items()})
+    ranked, regime = features.build(w, P, ID, vix, version=feats, fund=fund); fnames = list(ranked) + list(regime)
     D = P.index; exam_i = D.searchsorted(pd.Timestamp(exam_start))
     fwd = targets.fwd_open_to_open(P, ID, h); trad = mask & fwd.notna()
     rel = targets.sector_relative(fwd, w["gics"], mask) if target == "sector" else fwd.where(mask).sub(fwd.where(mask).mean(axis=1), axis=0)
