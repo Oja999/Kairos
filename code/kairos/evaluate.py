@@ -14,10 +14,13 @@ import pandas as pd
 from kairos import panel, targets, signals, backtest, metrics, features, model
 
 RULES = dict(null_pct=95, n_null=30, n_null_screen=10, min_offsets=15, seeds=(0, 1, 2), N=20, cost_bps=5, sector_cap=0.25)
+# min_offsets is 15 of 20 start dates (75%); for other horizons h the same share applies: ceil(0.75 * h).
 
 
 def setup(root, panel_rel, h=20, train_start="2017-01-03", exam_start="2025-11-28",
-          val=(2019, 2020, 2021, 2022), test=(2023, 2024, 2025), train_stride=3, log=print):
+          val=(2019, 2020, 2021, 2022), test=(2023, 2024, 2025), train_stride=3, target="sector", feats="v1", log=print):
+    """target: 'sector' = return minus its sector's mean (default); 'market' = return minus the mean of all in-index stocks.
+    feats: 'v1' (default) or 'v2' (v1 + eight anomaly features, features.extra_features)."""
     """Everything the gate needs, built once: panel, forward returns, features, training table."""
     root = Path(root); pf = root / panel_rel
     sha = hashlib.sha1(pf.read_bytes()).hexdigest()[:8]
@@ -28,18 +31,21 @@ def setup(root, panel_rel, h=20, train_start="2017-01-03", exam_start="2025-11-2
         vix = pd.Series(v["CLOSE"].to_numpy(), index=pd.to_datetime(v["DATE"])).astype(float)
     except Exception as e:
         log("VIX unavailable:", repr(e)[:80])
-    ranked, regime = features.build(w, P, ID, vix); feats = list(ranked) + list(regime)
+    ranked, regime = features.build(w, P, ID, vix, version=feats); fnames = list(ranked) + list(regime)
     D = P.index; exam_i = D.searchsorted(pd.Timestamp(exam_start))
-    fwd = targets.fwd_open_to_open(P, ID, h); rel = targets.sector_relative(fwd, w["gics"], mask); trad = mask & fwd.notna()
+    fwd = targets.fwd_open_to_open(P, ID, h); trad = mask & fwd.notna()
+    rel = targets.sector_relative(fwd, w["gics"], mask) if target == "sector" else fwd.where(mask).sub(fwd.where(mask).mean(axis=1), axis=0)
     last_ok = exam_i - 1 - h - 1                              # last day whose h-day target ends before the exam
     years = list(val) + list(test)
     all_days = D[D.searchsorted(pd.Timestamp(f"{years[0]}-01-01")):last_ok + 1]
     tr_dates = D[D.searchsorted(pd.Timestamp(train_start)):last_ok + 1:train_stride]
-    X = features.long_table(ranked, regime, mask, tr_dates); y = rel.stack().reindex(X.index); k = y.notna(); X, y = X[k][feats], y[k]
-    Xall = features.long_table(ranked, regime, mask, all_days)[feats]
-    log("setup: panel", sha, "| train rows", len(X), "| features", len(feats))
+    X = features.long_table(ranked, regime, mask, tr_dates); y = rel.stack().reindex(X.index); k = y.notna(); X, y = X[k][fnames], y[k]
+    Xall = features.long_table(ranked, regime, mask, all_days)[fnames]
+    log("setup: panel", sha, "| h", h, "| target", target, "| features", feats, len(fnames), "| train rows", len(X))
+    opts = {k_: v_ for k_, v_ in dict(target=target).items() if v_ != "sector"}   # non-default options enter the cache key
     return SimpleNamespace(w=w, P=P, mask=mask, D=D, h=h, fwd=fwd, rel=rel, trad=trad, all_days=all_days, X=X, y=y, Xall=Xall,
-                           feats=feats, val=list(val), test=list(test), panel_sha=sha, train_start=train_start, train_stride=train_stride)
+                           feats=fnames, val=list(val), test=list(test), panel_sha=sha, train_start=train_start, train_stride=train_stride,
+                           opts=opts, buffer=None, portfolio="single")
 
 
 def per_offset(score, c, years, n=RULES["N"]):
@@ -48,15 +54,17 @@ def per_offset(score, c, years, n=RULES["N"]):
     for off in range(c.h):
         rb = c.all_days[off::c.h]; rb = rb[rb.year.isin(years)]
         q = metrics.rank_quality(score, c.rel, c.trad, rb)
-        r = backtest.run(score, c.fwd, c.trad, c.w["gics"], rb, n, RULES["cost_bps"], RULES["sector_cap"])
+        r = backtest.run(score, c.fwd, c.trad, c.w["gics"], rb, n, RULES["cost_bps"], RULES["sector_cap"], c.buffer)
         ex = lambda b: metrics.summary(r.net, c.fwd.loc[r.index, b], c.h, n_boot=1)["excess_cagr"]
         rows.append(dict(offset=off, ic=q["ic_mean"], vs_spy=ex("SPY"), vs_rsp=ex("RSP")))
     return pd.DataFrame(rows)
 
 
 def _key(c, kind, params, extra=""):
-    s = json.dumps(dict(kind=kind, params=params or {}, feats=c.feats, panel=c.panel_sha, h=c.h, val=c.val, test=c.test,
-                        train_start=c.train_start, stride=c.train_stride, extra=extra), sort_keys=True)
+    d = dict(kind=kind, params=params or {}, feats=c.feats, panel=c.panel_sha, h=c.h, val=c.val, test=c.test,
+             train_start=c.train_start, stride=c.train_stride, extra=extra)
+    if c.opts: d["opts"] = c.opts                                   # absent for the default setup: old caches stay valid
+    s = json.dumps(d, sort_keys=True)
     return hashlib.sha1(s.encode()).hexdigest()[:10]
 
 
@@ -99,7 +107,8 @@ def gate(name, seed_scores, null, base_score, c, mode="full", rules=RULES):
     thr = float(np.percentile(null.ic_median, rules["null_pct"]))
     pooled_ic = float(pd.concat([p.ic for p in po_seed]).median())
     seed_ic = [float(p.ic.median()) for p in po_seed]
-    pos = int((po_avg.vs_spy > 0).sum()); beat = int((po_avg.vs_spy > po_base.vs_spy).sum()); m = rules["min_offsets"]
+    pos = int((po_avg.vs_spy > 0).sum()); beat = int((po_avg.vs_spy > po_base.vs_spy).sum())
+    m = rules["min_offsets"] if c.h == 20 else int(np.ceil(0.75 * c.h))
     checks = {
         "1 better than luck": dict(ok=pooled_ic > thr, value=pooled_ic, bar=thr,
                                    says=f"median IC over seeds x offsets {pooled_ic:.4f} vs null p{rules['null_pct']} {thr:.4f}"),
@@ -110,12 +119,24 @@ def gate(name, seed_scores, null, base_score, c, mode="full", rules=RULES):
         "4 beats past winners": dict(ok=beat >= m, value=beat, bar=m,
                                      says=f"beats winners on {beat}/{c.h} start dates (need {m}); winners median {po_base.vs_spy.median()*100:+.1f} pts/yr"),
     }
+    if c.portfolio == "stagger":
+        st = stagger_result(avg, c, c.val)
+        checks["3 beats SPY consistently"] = dict(ok=bool(st["excess_cagr"] > 0 and st["excess_lo"] > 0), value=st["excess_cagr"], bar=0.0,
+            says=f"staggered portfolio (amendment 1): {st['excess_cagr']*100:+.1f} pts/yr, bootstrap 90% range "
+                 f"{st['excess_lo']*100:+.1f} to {st['excess_hi']*100:+.1f} (low end must be above 0)")
     full = mode == "full" and len(null) >= rules["n_null"]
     verdict = ("PASS" if all(v["ok"] for v in checks.values()) else "FAIL") if full else \
               ("SCREEN: would fail" if not all(v["ok"] for v in checks.values()) else "SCREEN: looks promising (not a pass)")
     return dict(name=name, verdict=verdict, mode=mode, n_null=len(null), panel=c.panel_sha, years=c.val, checks=checks,
+                setup=dict(h=c.h, features=len(c.feats), buffer=c.buffer, portfolio=c.portfolio, **c.opts),
                 offsets=dict(model=po_avg.to_dict("list"), winners=po_base.to_dict("list")),
                 null=dict(ic_median=null.ic_median.round(5).tolist(), p_value=float((null.ic_median >= pooled_ic).mean())))
+
+
+def stagger_result(score, c, years):
+    days = c.all_days[c.all_days.year.isin(years)]
+    r = backtest.run_stagger(score, c.P, c.trad, c.w["gics"], days, c.h, RULES["N"], RULES["cost_bps"], RULES["sector_cap"])
+    return metrics.summary(r.net, r.bench, c.h)
 
 
 def confirm(card, seed_scores, c):
@@ -124,8 +145,14 @@ def confirm(card, seed_scores, c):
         raise ValueError("test years stay closed: the model did not pass the gate")
     avg = sum(s.rank(axis=1, pct=True) for s in seed_scores) / len(seed_scores)
     po = per_offset(avg, c, c.test)
-    return dict(test_ic_median=float(po.ic.median()), test_vs_spy_median=float(po.vs_spy.median()),
-                test_offsets_positive=int((po.vs_spy > 0).sum()), test_vs_rsp_median=float(po.vs_rsp.median()))
+    out = dict(test_ic_median=float(po.ic.median()), test_vs_spy_median=float(po.vs_spy.median()),
+               test_offsets_positive=int((po.vs_spy > 0).sum()), test_vs_rsp_median=float(po.vs_rsp.median()))
+    if c.portfolio == "stagger":
+        out["test_stagger_vs_spy"] = float(stagger_result(avg, c, c.test)["excess_cagr"])
+    # amendment 2: a PASS is kept only if the test years also show IC above the luck bar and a positive result vs SPY
+    bar = card["checks"]["1 better than luck"]["bar"]
+    out["kept"] = bool(out["test_ic_median"] > bar and out.get("test_stagger_vs_spy", out["test_vs_spy_median"]) > 0)
+    return out
 
 
 def winners(c):

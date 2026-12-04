@@ -30,6 +30,13 @@ def fit_predict(kind, Xtr, ytr, dtr, Xte, seed=0, params=None):
         m = lgb.LGBMRanker(**kw)
         m.fit(Xs, ls, group=grp)
         return m.predict(Xte), m.feature_importances_
+    if kind == "lgbm_reg":
+        import lightgbm as lgb
+        kw = dict(n_estimators=300, learning_rate=0.05, num_leaves=31, min_child_samples=200, subsample=0.8, subsample_freq=1,
+                  colsample_bytree=0.8, random_state=seed, verbose=-1)
+        kw.update(params or {})
+        m = lgb.LGBMRegressor(**kw).fit(Xtr, gauss_rank(ytr, dtr))
+        return m.predict(Xte), m.feature_importances_
     raise ValueError(kind)
 
 

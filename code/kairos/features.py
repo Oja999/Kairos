@@ -47,7 +47,23 @@ def raw_features(w, P, ID):
     return f, r
 
 
-def build(w, P, ID, vix=None):
+def extra_features(w, P, f, r, g, mask):
+    """v2 additions: short-term reversal, 52-week-high proximity, lottery (max daily return), skewness,
+    illiquidity (Amihud), residual momentum, industry momentum, same-month-last-year seasonality."""
+    x = {}
+    x["ret_1"] = r
+    x["dist_52w_high"] = P / P.rolling(252, min_periods=200).max() - 1
+    x["max_ret_21"] = r.rolling(21, min_periods=15).max()
+    x["skew_60"] = r.rolling(60, min_periods=45).skew()
+    x["amihud_21"] = (r.abs() / (w["c"] * w["v"])).replace(np.inf, np.nan).rolling(21, min_periods=15).mean()
+    resid = r - f["beta_60"].mul(r["SPY"], axis=0)
+    x["resid_mom_12_1"] = (resid.rolling(231, min_periods=180).sum() / resid.rolling(231, min_periods=180).std()).shift(21)
+    x["industry_mom"] = sector_mean(f["mom_12_1"], g, mask)
+    x["seasonal_1y"] = P.shift(231) / P.shift(252) - 1
+    return x
+
+
+def build(w, P, ID, vix=None, version="v1"):
     mask = w["in_index"]
     f, r = raw_features(w, P, ID)
     g = w["gics"]
@@ -63,6 +79,8 @@ def build(w, P, ID, vix=None):
     dvol = (w["c"] * w["v"])
     sec_dv = sector_mean(dvol.rolling(5).mean() / dvol.rolling(60).mean(), g, mask)
     f["sector_volume_shift"] = sec_dv
+    if version == "v2":
+        f.update(extra_features(w, P, f, r, g, mask))
     # cross-sectional percentile ranks among in-index names
     ranked = {k: v.where(mask).rank(axis=1, pct=True) for k, v in f.items()}
     # market regime (same value across stocks)

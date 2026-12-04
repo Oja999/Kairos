@@ -1,5 +1,5 @@
 """Run the sector-2 gate (kairos/evaluate.py, rules in TOOLKIT_SPEC.md).
-usage: run_gate.py ROOT CODE OUT MODE [MODEL]
+usage: run_gate.py ROOT CODE OUT MODE [EXPERIMENT]  (names in EXPS below)
   MODE selftest : checks the gate itself, no training. Null = 30 random score sets. Random scores must FAIL,
                   a signal that cheats by seeing the future target must PASS.
   MODE screen   : MODEL against 10 null retrains. Can never PASS.
@@ -16,11 +16,25 @@ NAME = sys.argv[5] if len(sys.argv) > 5 else "lgbm_default"
 sys.path.insert(0, str(CODE))
 from kairos import evaluate as E
 
-MODELS = {"lgbm_default": ("lgbm_rank", {}), "ridge": ("ridge", {})}
+# Sector-3 experiments (plan approved 2026-12-03): each is the current model with one thing changed.
+EXPS = {
+    "lgbm_default":      dict(kind="lgbm_rank"),
+    "e1_stagger":        dict(kind="lgbm_rank", portfolio="stagger"),   # 20 sleeves on different start dates (amendment 1)
+    "e2a_buffer40":      dict(kind="lgbm_rank", buffer=40),             # keep a held stock while it ranks in the top 40
+    "e2b_h10":           dict(kind="lgbm_rank", h=10),                  # 10-day holding period
+    "e2c_h5":            dict(kind="lgbm_rank", h=5),                   # 5-day holding period
+    "e3_market_target":  dict(kind="lgbm_rank", target="market"),       # learn return vs all stocks, not vs own sector
+    "e4_features_v2":    dict(kind="lgbm_rank", feats="v2"),            # + 8 anomaly features
+    "e5a_ridge":         dict(kind="ridge"),                            # linear model
+    "e5b_lgbm_reg":      dict(kind="lgbm_reg"),                         # LightGBM predicting the return, not a ranking
+}
 t0 = time.time(); log = lambda *a: print(round(time.time() - t0), *a, flush=True)
 cache = OUT / "gate_cache"; cache.mkdir(parents=True, exist_ok=True)
+X_ = EXPS[NAME]
 kw = dict(val=(2021,), test=(2022,)) if MODE == "quick" else {}
+kw.update({k: X_[k] for k in ("h", "target", "feats") if k in X_})
 c = E.setup(ROOT, os.environ.get("KAIROS_PANEL", "data/panel/daily_v4.parquet"), log=log, **kw)
+c.buffer, c.portfolio = X_.get("buffer"), X_.get("portfolio", "single")
 base = E.winners(c)
 
 if MODE == "selftest":
@@ -36,7 +50,7 @@ if MODE == "selftest":
     log("SELFTEST", "OK: random fails, future leak passes" if ok else "PROBLEM: gate does not separate noise from signal")
     sys.exit(0 if ok else 1)
 
-kind, params = MODELS[NAME]
+kind, params = X_["kind"], X_.get("params", {})
 n = {"full": E.RULES["n_null"], "screen": E.RULES["n_null_screen"], "quick": 2}[MODE]
 seeds = (0,) if MODE == "quick" else E.RULES["seeds"]
 scores = E.model_scores(kind, params, c, c.val, cache, seeds, log)
