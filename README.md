@@ -1,10 +1,14 @@
 # Kairos
 
-*Trading oracle.*
+An S&P 500 stock-ranking research project by Ojasvi Maddala. It's a ground-up rebuild of an earlier model (Project Argos) whose 88% hit rate turned out to come from data leakage; tested honestly, it was about 57%. Kairos is built so that can't happen again.
 
-An S&P 500 stock-ranking research project, rebuilt from Project Argos with a clean, reproducible dataset.
+**What makes it different from a typical backtest**
+- **Point-in-time data.** Companies that left the index, ticker renames, spin-offs, splits and dividends are all handled, so the model only sees what was knowable on each day. Every hand correction cites its source (SEC filing, S&P release, exchange notice).
+- **Cross-checked prices.** Daily returns are checked against three sources (Alpaca, Yahoo, Tiingo), and mismatches are traced and fixed.
+- **One fixed test every model must pass, written before any model was judged** ([TOOLKIT_SPEC.md](TOOLKIT_SPEC.md)). A model has to beat 30 copies of itself trained on shuffled labels, hold up across seeds and all 20 rebalance start dates, and beat both SPY and a simple momentum rule. Test years stay closed until a model passes.
+- **Negative results are kept.** Every run is logged in `runs/experiment_log.jsonl`, including the ones that failed.
 
-**Status (1 Dec 2026):** the data stage is complete. The verdict so far is that a model using only price and volume shows no reliable edge over SPY. The next stage is a testing toolkit: a scrambled-label significance bar and seed/start-date spreads that every model must clear.
+**Status (4 Dec 2026):** the data stage and the testing gate are done. The price-and-volume model ranks stocks slightly better than luck, but not well enough to beat SPY reliably. Two variants passed the validation years and then failed the held-out test years, so neither was kept. Next: more feature work on point-in-time fundamentals from SEC filings, then paper trading on Alpaca once something passes.
 
 ## What's here
 | Folder | Contents |
