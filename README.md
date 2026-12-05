@@ -1,6 +1,6 @@
 # Kairos
 
-An S&P 500 stock-ranking research project by Ojasvi Maddala. It's a ground-up rebuild of an earlier model (Project Argos) whose 88% hit rate turned out to come from data leakage; tested honestly, it was about 57%. Kairos is built so that can't happen again.
+An S&P 500 stock-ranking research project. It's a ground-up rebuild of an earlier model (Project Argos) whose 88% hit rate turned out to come from data leakage; tested honestly, it was about 57%. Kairos is built so that can't happen again.
 
 **What makes it different from a typical backtest**
 - **Point-in-time data.** Companies that left the index, ticker renames, spin-offs, splits and dividends are all handled, so the model only sees what was knowable on each day. Every hand correction cites its source (SEC filing, S&P release, exchange notice).
