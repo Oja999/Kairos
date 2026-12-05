@@ -94,8 +94,8 @@ large companies: the picks still beat the average stock (RSP +5.9) but not SPY (
 Tests run so far under the gate: 9 (lgbm_default + 8). Test years have now been opened once, for e2a_buffer40 only.
 
 ## e6_fundamentals: company financials from SEC filings (2026-12-04, notebook 13; test #10 under the gate)
-Data: 730 companies' XBRL financials from data.sec.gov (generic user agent), 1.47M reported values, each usable from the day
-after its filing date; first-reported values only (no restatements); 715/714 in-index symbols mapped to SEC ids
+Data: XBRL financials of 727 companies from data.sec.gov (730 SEC ids; FRC and SBNY filed with the FDIC, one wrong Wikipedia id), generic user agent, 1,486,291 reported values, each usable from the day
+after its filing date; first-reported values only (no restatements); all 714 in-index symbols mapped to SEC ids
 (9 hand-confirmed against the SEC's own records, `data/fundamentals/cik_manual.csv`). 17 features: earnings, book, sales,
 cash-flow and payout yields (4 also within sector), gross profitability, ROE, accruals, leverage, size, asset growth, quarterly
 EPS change vs a year earlier (same filing, split-safe), days since last report. Share counts checked against NI/EPS.
