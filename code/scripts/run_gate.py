@@ -28,12 +28,15 @@ EXPS = {
     "e5a_ridge":         dict(kind="ridge"),                            # linear model
     "e5b_lgbm_reg":      dict(kind="lgbm_reg"),                         # LightGBM predicting the return, not a ranking
     "e6_fundamentals":   dict(kind="lgbm_rank", feats="v3"),            # + company fundamentals from SEC filings (point-in-time)
+    # Round 2 (TOOLKIT_SPEC amendment 4): base = e6; stricter luck bar, rule 5 (beat the base), no test-year confirmation.
+    "r1_insider":        dict(kind="lgbm_rank", feats="v3", extra=("insider",), round=2),
 }
+R2_REF = dict(ic=0.018381406858470783, vs_spy=0.06774764620692997)       # e6_fundamentals full gate, 20261204-225629
 t0 = time.time(); log = lambda *a: print(round(time.time() - t0), *a, flush=True)
 cache = OUT / "gate_cache"; cache.mkdir(parents=True, exist_ok=True)
 X_ = EXPS[NAME]
 kw = dict(val=(2021,), test=(2022,)) if MODE == "quick" else {}
-kw.update({k: X_[k] for k in ("h", "target", "feats") if k in X_})
+kw.update({k: X_[k] for k in ("h", "target", "feats", "extra") if k in X_})
 c = E.setup(ROOT, os.environ.get("KAIROS_PANEL", "data/panel/daily_v4.parquet"), log=log, **kw)
 c.buffer, c.portfolio = X_.get("buffer"), X_.get("portfolio", "single")
 base = E.winners(c)
@@ -56,7 +59,9 @@ n = {"full": E.RULES["n_null"], "screen": E.RULES["n_null_screen"], "quick": 2}[
 seeds = (0,) if MODE == "quick" else E.RULES["seeds"]
 scores = E.model_scores(kind, params, c, c.val, cache, seeds, log)
 null = E.null_runs(kind, params, c, n, cache, log)
-card = E.gate(NAME, scores, null, base, c, mode="full" if MODE == "full" else "screen")
-if card["verdict"] == "PASS":
+r2 = X_.get("round") == 2
+card = E.gate(NAME, scores, null, base, c, mode="full" if MODE == "full" else "screen",
+              rules={**E.RULES, "null_z": 2.64} if r2 else E.RULES, ref=R2_REF if r2 else None)
+if card["verdict"] == "PASS" and not r2:
     card["confirm"] = E.confirm(card, E.model_scores(kind, params, c, c.test, cache, seeds, log), c)
 E.write(card, OUT, log)

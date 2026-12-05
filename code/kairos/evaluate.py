@@ -18,7 +18,7 @@ RULES = dict(null_pct=95, n_null=30, n_null_screen=10, min_offsets=15, seeds=(0,
 
 
 def setup(root, panel_rel, h=20, train_start="2017-01-03", exam_start="2025-11-28",
-          val=(2019, 2020, 2021, 2022), test=(2023, 2024, 2025), train_stride=3, target="sector", feats="v1", log=print):
+          val=(2019, 2020, 2021, 2022), test=(2023, 2024, 2025), train_stride=3, target="sector", feats="v1", extra=(), log=print):
     """target: 'sector' = return minus its sector's mean (default); 'market' = return minus the mean of all in-index stocks.
     feats: 'v1' (default) or 'v2' (v1 + eight anomaly features, features.extra_features)."""
     """Everything the gate needs, built once: panel, forward returns, features, training table."""
@@ -37,6 +37,12 @@ def setup(root, panel_rel, h=20, train_start="2017-01-03", exam_start="2025-11-2
         fd = root / "data" / "fundamentals"
         fund = fundamentals.build(pd.read_parquet(fd / "facts.parquet"), pd.read_csv(fd / "cik_map.csv"), pf, P.index, list(P.columns))
         log("fundamentals:", {k: round(float(v.where(mask).notna().sum().sum() / mask.sum().sum()), 2) for k, v in fund.items()})
+    for name in extra:                                        # round 2: raw features from data/<name>/features.parquet
+        x = pd.read_parquet(root / "data" / name / "features.parquet")
+        x["date"] = pd.to_datetime(x.date)
+        for k in x.columns.drop(["date", "symbol"]):
+            fund[k] = x.pivot(index="date", columns="symbol", values=k).reindex(index=P.index, columns=P.columns)
+        log(name + ":", [k for k in x.columns if k not in ("date", "symbol")])
     ranked, regime = features.build(w, P, ID, vix, version=feats, fund=fund); fnames = list(ranked) + list(regime)
     D = P.index; exam_i = D.searchsorted(pd.Timestamp(exam_start))
     fwd = targets.fwd_open_to_open(P, ID, h); trad = mask & fwd.notna()
@@ -105,19 +111,20 @@ def null_runs(kind, params, c, n, cache, log=print):
     return pd.DataFrame(done[:n])
 
 
-def gate(name, seed_scores, null, base_score, c, mode="full", rules=RULES):
+def gate(name, seed_scores, null, base_score, c, mode="full", rules=RULES, ref=None):
     """The four rules (TOOLKIT_SPEC.md). Returns the scorecard dict; verdict PASS only in full mode with a full null."""
     avg = sum(s.rank(axis=1, pct=True) for s in seed_scores) / len(seed_scores)
     po_seed = [per_offset(s, c, c.val) for s in seed_scores]
     po_avg, po_base = per_offset(avg, c, c.val), per_offset(base_score, c, c.val)
-    thr = float(np.percentile(null.ic_median, rules["null_pct"]))
+    thr = float(np.percentile(null.ic_median, rules["null_pct"])) if "null_z" not in rules else \
+        float(null.ic_median.mean() + rules["null_z"] * null.ic_median.std())      # amendment 4 (round 2)
     pooled_ic = float(pd.concat([p.ic for p in po_seed]).median())
     seed_ic = [float(p.ic.median()) for p in po_seed]
     pos = int((po_avg.vs_spy > 0).sum()); beat = int((po_avg.vs_spy > po_base.vs_spy).sum())
     m = rules["min_offsets"] if c.h == 20 else int(np.ceil(0.75 * c.h))
     checks = {
         "1 better than luck": dict(ok=pooled_ic > thr, value=pooled_ic, bar=thr,
-                                   says=f"median IC over seeds x offsets {pooled_ic:.4f} vs null p{rules['null_pct']} {thr:.4f}"),
+                                   says=f"median IC over seeds x offsets {pooled_ic:.4f} vs " + (f"null mean + {rules['null_z']} sd" if "null_z" in rules else f"null p{rules['null_pct']}") + f" {thr:.4f}"),
         "2 every seed clears the bar": dict(ok=all(v > thr for v in seed_ic), value=seed_ic, bar=thr,
                                             says="per-seed median IC " + ", ".join(f"{v:.4f}" for v in seed_ic)),
         "3 beats SPY consistently": dict(ok=bool(po_avg.vs_spy.median() > 0 and pos >= m), value=float(po_avg.vs_spy.median()), bar=0.0,
@@ -125,6 +132,10 @@ def gate(name, seed_scores, null, base_score, c, mode="full", rules=RULES):
         "4 beats past winners": dict(ok=beat >= m, value=beat, bar=m,
                                      says=f"beats winners on {beat}/{c.h} start dates (need {m}); winners median {po_base.vs_spy.median()*100:+.1f} pts/yr"),
     }
+    if ref is not None:                                       # amendment 4, rule 5: better than the base (e6)
+        checks["5 better than the base"] = dict(ok=bool(pooled_ic > ref["ic"] and po_avg.vs_spy.median() > ref["vs_spy"]),
+            value=[pooled_ic, float(po_avg.vs_spy.median())], bar=[ref["ic"], ref["vs_spy"]],
+            says=f"IC {pooled_ic:.4f} vs base {ref['ic']:.4f}; {po_avg.vs_spy.median()*100:+.1f} vs base {ref['vs_spy']*100:+.1f} pts/yr")
     if c.portfolio == "stagger":
         st = stagger_result(avg, c, c.val)
         checks["3 beats SPY consistently"] = dict(ok=bool(st["excess_cagr"] > 0 and st["excess_lo"] > 0), value=st["excess_cagr"], bar=0.0,
