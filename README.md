@@ -8,7 +8,7 @@ An S&P 500 stock-ranking research project. It's a ground-up rebuild of an earlie
 - **One fixed test every model must pass, written before any model was judged** ([TOOLKIT_SPEC.md](TOOLKIT_SPEC.md)). A model has to beat 30 copies of itself trained on shuffled labels, hold up across seeds and all 20 rebalance start dates, and beat both SPY and a simple momentum rule. Test years stay closed until a model passes.
 - **Negative results are kept.** Every run is logged in `runs/experiment_log.jsonl`, including the ones that failed.
 
-**Status (4 Dec 2026):** the data stage and the testing gate are done. The price-and-volume model ranks stocks slightly better than luck, but not well enough to beat SPY reliably. Two variants passed the validation years and then failed the held-out test years, so neither was kept. Next: more feature work on point-in-time fundamentals from SEC filings, then paper trading on Alpaca once something passes.
+**Status (5 Dec 2026):** data, testing gate and ten model tests are done; see the plain-language [summary report](SUMMARY_REPORT_2026-12-05.md). The models rank stocks slightly better than luck, and two passed the 2019–2022 validation years (one with SEC fundamentals), but both lost clearly to SPY on the sealed 2023–2025 test years, so neither was kept. The final exam period (from 28 Nov 2025) is still untouched.
 
 ## What's here
 | Folder | Contents |
