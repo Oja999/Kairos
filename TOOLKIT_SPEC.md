@@ -109,3 +109,47 @@ EPS change vs a year earlier (same filing, split-safe), days since last report. 
 **Reading:** the second validation pass in a row that did not survive the sealed years. Both failed the same way: in 2023–2025
 the picks did a little better than the average stock (RSP) but far worse than cap-weighted SPY, which a few mega-caps carried.
 With 10 tests at a 95% bar, 1–2 lucky validation passes are expected; the test-year rule caught both.
+
+## Amendment 4 and the round-2 plan (2026-12-05, written before any round-2 result)
+Approved by Ojasvi on 2026-12-05 ("Final exam once"). The test years 2023–2025 have been opened twice and can no longer judge
+new ideas fairly, so round 2 is judged like this:
+
+**Base.** Every round-2 idea is the e6_fundamentals setup (v3 features, LightGBM ranker, h=20, top 20) with one thing changed.
+
+**Stricter luck bar (replaces rule 1's 95th percentile for round 2).** Round 2 tries up to 12 ideas, so the false-pass rate is
+split across them: bar = mean + 2.64 × standard deviation of the 30 null runs (one-sided 0.05 / 12, normal approximation;
+30 runs are too few to read a 99.6th percentile directly). Rules 2–4 are unchanged.
+
+**Rule 5 (data and model ideas only): better than the base.** The idea's median IC and its median excess vs SPY must both be
+above the base's (e6: IC 0.0184, +6.8 pts/yr on 2019–2022). A data group that does not improve on the version without it
+is dropped, as planned when the rebuild was specified.
+
+**Portfolio ideas (top N, exits, tilted index)** change how the ranking is turned into holdings, not the ranking itself, so
+rules 1–2 do not apply. Each is kept only if it beats the base portfolio on at least 15 of 20 start dates, with median
+excess vs SPY above zero.
+
+**No confirmation step.** 2023–2025 is not opened again. Ideas that pass are combined into one final candidate.
+
+**Round-2 list** (in this order; cheapest and most promising first):
+| # | idea | source / change |
+|---|---|---|
+| r1 | insider buying | SEC Form 3/4/5 quarterly data sets (free, from 2006): open-market purchases and sales by officers and directors, counted from the filing date |
+| r2 | earnings and event days | earnings dates from 8-K item 2.02 filings (data.sec.gov); days to and since earnings; FOMC and CPI day flags |
+| r3 | short-sale volume | FINRA daily short sale volume (consolidated file from Aug 2018; per-venue files summed before that) |
+| r4 | news | Alpaca news feed (Benzinga, from 2015): article counts and headline tone per stock, dated by publication time |
+| r5 | market mood | CBOE put/call ratio (free archive to Oct 2019, daily pages after); dropped if too costly to collect |
+| r6 | CatBoost | CatBoost ranker in place of LightGBM |
+| r7 | neural network | a small feed-forward network on the same features |
+| r8 | blend | average of the best ranking models' scores (only if two or more pass rule 1) |
+| r9 | tilted index | hold SPY weights, shifted toward top-ranked stocks and away from bottom-ranked ones (addresses the mega-cap drag that sank e2a and e6) |
+| r10 | top N | hold 10 or 30 stocks instead of 20 |
+| r11 | exits | time exit (current) vs ATR stop, ATR stop + target, trailing stop |
+| r12 | predicted range | 10th/50th/90th percentile return forecasts; display only, kept if the 80% range holds 75–85% of outcomes |
+
+**Final candidate.** The base plus every data group that passed, using the best passing model, with the portfolio choices
+that passed. If nothing passes, the candidate is the e6_fundamentals setup with any passing portfolio choices.
+
+**Final exam (once).** The locked period from 2025-11-28 to the latest data is opened once, for the final candidate only.
+Deciding comparison: SPY. Pass = median excess vs SPY above zero **and** positive on at least 15 of 20 start dates.
+IC, the e6 null bar and equal-weight RSP are reported alongside. Paper trading follows on Alpaca whatever the exam says,
+because it costs nothing and is the only new evidence left; the exam decides what we may claim about the model.
