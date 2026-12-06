@@ -1,4 +1,4 @@
-# Kairos paper-trading plan (DRAFT, 2026-12-06, awaiting Ojasvi's approval)
+# Kairos paper-trading plan (approved by Ojasvi 2026-12-06)
 
 Paper money only, on Alpaca's paper environment. No real orders, no real money. Nothing here changes once trading starts;
 any change is a dated amendment, written before the results it could affect.
@@ -32,16 +32,20 @@ Each list's start date is fixed in the log the day it is added; it is judged onl
   backtest (open after the signal to the open 20 trading days later, 5 bp costs on turnover), so lists are compared on
   equal terms and L1's real paper fills can be checked against it.
 
-## 4. Yardsticks (decision needed, see §8)
-Reported every rebalance for every list:
-- average return of the 20 picks; equal-weight S&P 500 (RSP); SPY; the share of picks that beat the average S&P 500 stock;
-  the rank correlation (IC) of the full 500-stock ranking with the next 20 days' returns.
-- whether the picks made or lost money in absolute terms, so "beat the market" is never mistaken for "made money".
+## 4. Yardsticks
+**Deciding yardstick: random lists built by the same rules.** On every signal day the job draws 10,000 random 20-stock
+lists from the same S&P 500 members, with the same 25% sector limit and the same 20-day hold, and records where the real
+list lands among them (its percentile). This compares like with like and states the role of luck directly.
 
-## 5. Success rule (fixed now, judged after 12 rebalances, about one year)
-A list succeeds if, over its first 12 rebalances: its cumulative return beats the deciding yardstick **and** it beats that
-yardstick on at least 7 of the 12. Reports before then are progress notes, not verdicts. Losing on either part is a
-failure for that list; it is reported, not tuned.
+Reported every rebalance for every list, never deciding: average return of the 20 picks; equal-weight S&P 500 (RSP); SPY;
+whether the picks made or lost money in absolute terms; the share of picks beating the average S&P 500 stock; the rank
+correlation (IC) of the full 500-stock ranking with the next 20 days' returns.
+
+## 5. Success rule (fixed now)
+After 12 rebalances (about one year), a list **succeeds** if its compounded 12-rebalance return beats at least **90%** of
+compounded returns of random same-rules lists (each random path redrawn every rebalance). Otherwise it fails, and that is
+reported, not tuned. A list that succeeds at 12 is a candidate; it counts as **proven** only if it still clears the same
+90% bar at 24 rebalances. Reports before 12 are progress notes, not verdicts.
 
 ## 6. Data each signal day
 Alpaca daily bars (S&P 500 members, SPY, RSP, sector ETFs), split and dividend checks as in the panel rebuild, SEC
@@ -50,16 +54,15 @@ company facts (point-in-time rules unchanged: usable from the day after filing),
 ## 7. Records and safety
 - Every rebalance writes to `Kairos/data/paper/<date>/`: the full 500-stock ranking with scores, the 20 picks with sectors,
   orders, fills, account equity, and the shadow results. A running ledger collects them; copies go to GitHub (never keys).
-- API keys: only from Colab Secrets (or wherever §8 decides), passed to the job through environment variables, never
+- API keys: Alpaca paper keys from GitHub repository secrets (§8), passed to the job through environment variables, never
   printed, logged or committed.
 - **Exam guard:** research code refuses any data from 2025-11-28 onward unless run as the final exam or the live job, so
   the untouched year stays untouched.
 - The final exam stays sealed; it is used once, later, on the model the paper results point to.
 
-## 8. Decisions for Ojasvi before building
-1. **Deciding yardstick:** the average S&P 500 stock (RSP), with SPY always shown; or SPY.
-2. **Where the job runs:** Colab (keys stay in Colab Secrets; the Colab tab must be open on each signal day, about once a
-   month, and I run it through the Colab connection) or GitHub Actions on a schedule (fully automatic; the Alpaca paper keys
-   would be stored as encrypted GitHub repository secrets, which changes the "keys only in Colab Secrets" rule).
-3. **Accounts for L2–L4:** shadow tracking only (no extra accounts), or real paper orders in additional Alpaca paper
-   accounts (Alpaca allows up to 3 per login; Ojasvi would create them herself).
+## 8. Decisions (Ojasvi, 2026-12-06)
+1. Deciding yardstick: random same-rules lists, 90% bar (§4–5). RSP and SPY always shown. Not 99%: her choice.
+2. The job runs on **GitHub Actions** on a schedule. The Alpaca **paper** keys are stored by Ojasvi as encrypted repository
+   secrets `APCA_KEY` and `APCA_SECRET` (this replaces "keys only in Colab Secrets" for the paper keys only; all other keys
+   stay in Colab Secrets). The job keeps its own data copy in GitHub's storage; the Drive copy stays the research copy.
+3. L2–L4 are **shadow-tracked only**; real paper orders go through one paper account, for L1.
