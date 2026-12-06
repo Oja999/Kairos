@@ -66,3 +66,13 @@ company facts (point-in-time rules unchanged: usable from the day after filing),
    secrets `APCA_KEY` and `APCA_SECRET` (this replaces "keys only in Colab Secrets" for the paper keys only; all other keys
    stay in Colab Secrets). The job keeps its own data copy in GitHub's storage; the Drive copy stays the research copy.
 3. L2–L4 are **shadow-tracked only**; real paper orders go through one paper account, for L1.
+
+## 9. Implementation notes (2026-12-06, before the first run)
+- Job: `code/scripts/live_job.py`, run by `.github/workflows/paper.yml` on weekdays at 21:45 UTC; manual runs default to a
+  dry run (no orders, records in `paper_dryrun/`). Frozen research data lives on the `data-base` branch; days after
+  2026-11-27 are refetched from Alpaca (SIP daily bars; returns from Alpaca's split- and dividend-adjusted closes) on every
+  run. Membership and sectors: Wikipedia's current S&P 500 list. Fundamentals: refreshed from data.sec.gov on signal days.
+- The random-list comparison uses returns before costs on both sides (random lists have no turnover history); net returns
+  after the 5 bp costs are reported alongside.
+- Rehearsed offline on 2026-12-06 with Alpaca and Wikipedia stubbed: ranking on 2026-11-27 (no outcome looked at) and a
+  full signal-to-settlement cycle on 2025-06-02 → 2025-07-02 (gross return matched an independent calculation).
