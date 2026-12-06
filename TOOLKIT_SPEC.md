@@ -153,3 +153,10 @@ that passed. If nothing passes, the candidate is the e6_fundamentals setup with 
 Deciding comparison: SPY. Pass = median excess vs SPY above zero **and** positive on at least 15 of 20 start dates.
 IC, the e6 null bar and equal-weight RSP are reported alongside. Paper trading follows on Alpaca whatever the exam says,
 because it costs nothing and is the only new evidence left; the exam decides what we may claim about the model.
+
+**Round-2 change before any r4 result (2026-12-06):** Alpaca's free news feed now returns nothing before 2026-04-29
+(provider fiscal.ai; tested from Colab), so it cannot be judged on 2019–2022. r4 uses the news source the plan also named:
+SEC 8-K filings (already downloaded with r2). Features: counts over 60 trading days of management changes (item 5.02),
+deals (1.01, 2.01), bad news (1.02, 2.05, 2.06, 3.01, 4.02) and other releases (7.01, 8.01), plus recent 8-K volume vs
+the stock's own norm. Headline tone is dropped (no free history). CPI release flags are dropped from r2 (no clean free
+history of release dates); FOMC days are kept.
