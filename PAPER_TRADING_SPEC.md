@@ -23,7 +23,10 @@ Each list's start date is fixed in the log the day it is added; it is judged onl
   trading day from the first one (next trading day after approval).
 - **Model refresh:** retrained on each signal day on all data up to 22 trading days before it (the same purge gap as the
   backtests), 3 seeds averaged.
-- **List:** top 20 by score among current S&P 500 members, at most 25% from one sector (5 names).
+- **List:** top 20 by score among current S&P 500 members, at most 25% from one sector (5 names), and at most one share
+  class per company (by SEC CIK; e.g. GOOGL and GOOG: the higher-ranked one stays). Added 2026-12-06 by Ojasvi, before
+  the first signal; the random comparison lists follow the same rule. The backtests allowed both classes, so live lists
+  differ from tested ones only in the rare months when two classes of one company make the top 20.
 - **Holding:** each list is held for 20 trading days, then replaced by the next one. No stops, no targets (round 2 showed
   every exit rule did worse than holding).
 - **L1 orders (paper account):** equal dollar amounts, fractional shares, market orders with time-in-force *day*, sent after

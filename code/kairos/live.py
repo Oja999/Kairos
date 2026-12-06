@@ -95,12 +95,12 @@ def refresh_facts(ciks, log=print):
     return secfacts.table(rs)
 
 
-def random_lists(universe, sector, n, cap, draws=10000, seed=0):
-    """Index lists of `draws` random same-rules lists: n names from the universe, at most ceil(cap*n) per sector."""
+def random_lists(universe, sector, n, cap, draws=10000, seed=0, company=None):
+    """`draws` random same-rules lists: n names from the universe, at most ceil(cap*n) per sector, one share class per company."""
     rng = np.random.default_rng(seed)
     syms = list(universe)
     out = []
     for _ in range(draws):
         sc = pd.Series(rng.random(len(syms)), index=syms)
-        out.append(pick(sc, pd.Series(True, index=syms), sector, n, cap))
+        out.append(pick(sc, pd.Series(True, index=syms), sector, n, cap, company=company))
     return out

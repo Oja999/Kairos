@@ -86,7 +86,8 @@ for d in sig_dirs():
         prev = led[(led.list == name)].sort_values("signal")
         prev_p = set(pd.read_csv(PAPER / prev.signal.iloc[-1] / f"ranking_{name}.csv").query("picked").symbol) if len(prev) else set()
         turn = 1.0 if not prev_p else len(set(picks) - prev_p) / len(picks)
-        rl = live.random_lists(uni, rk.set_index("symbol").sector, N, CAP, seed=int(t.strftime("%Y%m%d")))
+        rl = live.random_lists(uni, rk.set_index("symbol").sector, N, CAP, seed=int(t.strftime("%Y%m%d")),
+                               company=rk.set_index("symbol").company.astype(str) if "company" in rk else None)
         rr = np.array([f[x].mean() for x in rl])
         np.save(PAPER / d / f"random_{name}.npy", rr)
         rel = f[uni] - f[uni].mean()
@@ -126,8 +127,10 @@ if signal_today:
         sc = sum(pd.Series(model.fit_predict(spec["kind"], c.X, c.y, dtr, Xt, seed=s)[0], index=Xt.index.get_level_values(1)).rank(pct=True)
                  for s in spec["seeds"]) / len(spec["seeds"])
         sec = w["gics"].loc[today]
-        picks = backtest.pick(sc, pd.Series(True, index=sc.index), sec, N, CAP)
-        rk = pd.DataFrame(dict(symbol=sc.index, score=sc.values, sector=sec.reindex(sc.index).values)).sort_values("score", ascending=False)
+        co = mem.set_index("symbol").cik.astype(str)                     # one share class per company (spec 3)
+        picks = backtest.pick(sc, pd.Series(True, index=sc.index), sec, N, CAP, company=co)
+        rk = pd.DataFrame(dict(symbol=sc.index, score=sc.values, sector=sec.reindex(sc.index).values,
+                               company=co.reindex(sc.index).fillna(pd.Series(sc.index, index=sc.index)).values)).sort_values("score", ascending=False)
         rk["rank"] = range(1, len(rk) + 1); rk["picked"] = rk.symbol.isin(picks)
         rk.to_csv(out / f"ranking_{name}.csv", index=False)
         log(name, "list:", ", ".join(picks))

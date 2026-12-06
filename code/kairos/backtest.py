@@ -4,9 +4,10 @@ import numpy as np
 import pandas as pd
 
 
-def pick(score_row, tradable_row, sector_row, n, cap, held=None, buffer=None):
+def pick(score_row, tradable_row, sector_row, n, cap, held=None, buffer=None, company=None):
     """Top n by score under a sector cap. buffer: a held name still ranked within the top `buffer` is kept first
-    (fewer trades for names that only slipped a little)."""
+    (fewer trades for names that only slipped a little). company: symbol -> company id (paper trading, 2026-12-06): at most
+    one share class per company, the higher-ranked one (GOOGL and GOOG are one company)."""
     s = score_row[tradable_row & score_row.notna()].sort_values(ascending=False)
     if n is None:
         return list(s.index)
@@ -15,11 +16,16 @@ def pick(score_row, tradable_row, sector_row, n, cap, held=None, buffer=None):
         keep = [x for x in order[:buffer] if x in held]
         order = keep + [x for x in order if x not in set(keep)]
     per = math.ceil(cap * n) if cap else n
-    out, count = [], {}
+    out, count, seen = [], {}, set()
     for sym in order:
         sec = sector_row.get(sym)
         if count.get(sec, 0) >= per:
             continue
+        if company is not None:
+            co = company.get(sym, sym)
+            if co in seen:
+                continue
+            seen.add(co)
         out.append(sym); count[sec] = count.get(sec, 0) + 1
         if len(out) == n:
             break
