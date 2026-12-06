@@ -37,13 +37,17 @@ def setup(root, panel_rel, h=20, train_start="2017-01-03", exam_start="2025-11-2
         fd = root / "data" / "fundamentals"
         fund = fundamentals.build(pd.read_parquet(fd / "facts.parquet"), pd.read_csv(fd / "cik_map.csv"), pf, P.index, list(P.columns))
         log("fundamentals:", {k: round(float(v.where(mask).notna().sum().sum() / mask.sum().sum()), 2) for k, v in fund.items()})
+    reg = {}
     for name in extra:                                        # round 2: raw features from data/<name>/features.parquet
+        rf = root / "data" / name / "regime.parquet"          # optional market-wide series (date index)
+        if rf.exists():
+            r_ = pd.read_parquet(rf); r_.index = pd.to_datetime(r_.index); reg.update({k: r_[k] for k in r_})
         x = pd.read_parquet(root / "data" / name / "features.parquet")
         x["date"] = pd.to_datetime(x.date)
         for k in x.columns.drop(["date", "symbol"]):
             fund[k] = x.pivot(index="date", columns="symbol", values=k).reindex(index=P.index, columns=P.columns)
         log(name + ":", [k for k in x.columns if k not in ("date", "symbol")])
-    ranked, regime = features.build(w, P, ID, vix, version=feats, fund=fund); fnames = list(ranked) + list(regime)
+    ranked, regime = features.build(w, P, ID, vix, version=feats, fund=fund, regime_extra=reg if extra else None); fnames = list(ranked) + list(regime)
     D = P.index; exam_i = D.searchsorted(pd.Timestamp(exam_start))
     fwd = targets.fwd_open_to_open(P, ID, h); trad = mask & fwd.notna()
     rel = targets.sector_relative(fwd, w["gics"], mask) if target == "sector" else fwd.where(mask).sub(fwd.where(mask).mean(axis=1), axis=0)
