@@ -1,4 +1,5 @@
-"""Rung 2 (ridge) and rung 3 (LightGBM ranker) models, trained walk-forward with a purge gap."""
+"""Rung 2 (ridge), rung 3 (LightGBM ranker / regressor) and round-2 models (CatBoost ranker, small neural network),
+trained walk-forward with a purge gap."""
 import numpy as np
 import pandas as pd
 
@@ -37,6 +38,25 @@ def fit_predict(kind, Xtr, ytr, dtr, Xte, seed=0, params=None):
         kw.update(params or {})
         m = lgb.LGBMRegressor(**kw).fit(Xtr, gauss_rank(ytr, dtr))
         return m.predict(Xte), m.feature_importances_
+    if kind == "catboost_rank":                        # round 2, r6: same quintile labels as lgbm_rank, YetiRank loss
+        from catboost import CatBoostRanker, Pool
+        lab = (ytr.groupby(dtr).rank(pct=True) * 5).clip(upper=4.999).astype(int)
+        order = np.argsort(dtr.to_numpy(), kind="stable")
+        gid = pd.factorize(dtr.to_numpy()[order])[0]
+        kw = dict(loss_function="YetiRank", iterations=300, learning_rate=0.08, depth=6, random_seed=seed, verbose=0,
+                  thread_count=-1, bootstrap_type="Bernoulli", subsample=0.8)
+        kw.update(params or {})
+        m = CatBoostRanker(**kw).fit(Pool(Xtr.iloc[order], lab.iloc[order].to_numpy(), group_id=gid))
+        return m.predict(Xte), None
+    if kind == "mlp":                                  # round 2, r7: small feed-forward network on the same features
+        from sklearn.neural_network import MLPRegressor
+        med = Xtr.median(); mu = Xtr.fillna(med).mean(); sd = Xtr.fillna(med).std().replace(0, 1)
+        z = lambda X: ((X.fillna(med) - mu) / sd).clip(-5, 5).to_numpy(np.float32)
+        kw = dict(hidden_layer_sizes=(64, 32), alpha=1e-3, batch_size=2048, learning_rate_init=1e-3, max_iter=30,
+                  early_stopping=True, validation_fraction=0.1, n_iter_no_change=4, random_state=seed)
+        kw.update(params or {})
+        m = MLPRegressor(**kw).fit(z(Xtr), gauss_rank(ytr, dtr).to_numpy())
+        return m.predict(z(Xte)), None
     raise ValueError(kind)
 
 
