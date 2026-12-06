@@ -38,6 +38,13 @@ def fit_predict(kind, Xtr, ytr, dtr, Xte, seed=0, params=None):
         kw.update(params or {})
         m = lgb.LGBMRegressor(**kw).fit(Xtr, gauss_rank(ytr, dtr))
         return m.predict(Xte), m.feature_importances_
+    if kind == "lgbm_q":                               # round 2, r12: quantile of the raw sector-relative return
+        import lightgbm as lgb
+        kw = dict(objective="quantile", alpha=0.5, n_estimators=300, learning_rate=0.05, num_leaves=31, min_child_samples=200,
+                  subsample=0.8, subsample_freq=1, colsample_bytree=0.8, random_state=seed, verbose=-1)
+        kw.update(params or {})
+        m = lgb.LGBMRegressor(**kw).fit(Xtr, ytr)
+        return m.predict(Xte), None
     if kind == "catboost_rank":                        # round 2, r6: same quintile labels as lgbm_rank, YetiRank loss
         from catboost import CatBoostRanker, Pool
         lab = (ytr.groupby(dtr).rank(pct=True) * 5).clip(upper=4.999).astype(int)
