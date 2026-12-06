@@ -12,20 +12,10 @@ from pathlib import Path
 import pandas as pd
 import requests
 
-ROOT = Path(sys.argv[1]); D = ROOT / "data"; F = D / "fundamentals"; RAW = F / "raw"; RAW.mkdir(parents=True, exist_ok=True)
+ROOT = Path(sys.argv[1]); sys.path.insert(0, str(ROOT / "code")); D = ROOT / "data"; F = D / "fundamentals"; RAW = F / "raw"; RAW.mkdir(parents=True, exist_ok=True)
 UA = {"User-Agent": "kairos-research/0.1 (personal research)", "Accept-Encoding": "gzip, deflate"}
 log = lambda *a: print(time.strftime("%H:%M:%S"), *a, flush=True)
-TAGS = {  # (taxonomy, tag): what it is
-    ("us-gaap", "NetIncomeLoss"): "net income", ("us-gaap", "Revenues"): "revenue",
-    ("us-gaap", "RevenueFromContractWithCustomerExcludingAssessedTax"): "revenue", ("us-gaap", "SalesRevenueNet"): "revenue",
-    ("us-gaap", "RevenueFromContractWithCustomerIncludingAssessedTax"): "revenue", ("us-gaap", "GrossProfit"): "gross profit",
-    ("us-gaap", "OperatingIncomeLoss"): "operating income", ("us-gaap", "NetCashProvidedByUsedInOperatingActivities"): "operating cash flow",
-    ("us-gaap", "Assets"): "assets", ("us-gaap", "Liabilities"): "liabilities", ("us-gaap", "StockholdersEquity"): "equity",
-    ("us-gaap", "StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest"): "equity incl. minority",
-    ("us-gaap", "EarningsPerShareDiluted"): "diluted EPS", ("us-gaap", "WeightedAverageNumberOfDilutedSharesOutstanding"): "diluted shares",
-    ("dei", "EntityCommonStockSharesOutstanding"): "shares outstanding (cover page)", ("us-gaap", "CommonStockSharesOutstanding"): "shares outstanding",
-    ("us-gaap", "PaymentsOfDividends"): "dividends paid", ("us-gaap", "PaymentsForRepurchaseOfCommonStock"): "buybacks",
-}
+from kairos.secfacts import TAGS, rows as fact_rows, table as fact_table  # noqa: E402
 
 # ---------- 1. CIK map
 API = "https://en.wikipedia.org/w/api.php"
@@ -98,15 +88,8 @@ log("companyfacts done:", len(list(RAW.glob("*.json.gz"))), "files,", len(list(R
 # ---------- 3. facts table (point-in-time: every reported value keeps its FILED date)
 rows = []
 for f in sorted(RAW.glob("*.json.gz")):
-    j = json.loads(gzip.decompress(f.read_bytes()))
-    for (tax, tag) in TAGS:
-        for unit, vals in j.get("facts", {}).get(tax, {}).get(tag, {}).get("units", {}).items():
-            for v in vals:
-                rows.append((int(j["cik"]), tax, tag, unit, v.get("val"), v.get("start"), v.get("end"), v.get("fy"), v.get("fp"),
-                             v.get("form"), v.get("filed"), v.get("accn"), v.get("frame")))
-facts = pd.DataFrame(rows, columns=["cik", "tax", "tag", "unit", "val", "start", "end", "fy", "fp", "form", "filed", "accn", "frame"])
-for c in ("start", "end", "filed"):
-    facts[c] = pd.to_datetime(facts[c])
+    rows += fact_rows(json.loads(gzip.decompress(f.read_bytes())))
+facts = fact_table(rows)
 facts.to_parquet(F / "facts.parquet", index=False)
 log("facts:", len(facts), "rows,", facts.cik.nunique(), "companies, filed", facts.filed.min().date(), "to", facts.filed.max().date())
 print("BUILD_FUNDAMENTALS_DONE", flush=True)

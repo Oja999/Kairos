@@ -13,6 +13,7 @@ import pandas as pd
 
 from kairos import panel, targets, signals, backtest, metrics, features, model
 
+EXAM_START = "2025-11-28"            # the sealed final-exam year starts here (TOOLKIT_SPEC; PAPER_TRADING_SPEC 7)
 RULES = dict(null_pct=95, n_null=30, n_null_screen=10, min_offsets=15, seeds=(0, 1, 2), N=20, cost_bps=5, sector_cap=0.25)
 # min_offsets is 15 of 20 start dates (75%); for other horizons h the same share applies: ceil(0.75 * h).
 
@@ -22,6 +23,9 @@ def setup(root, panel_rel, h=20, train_start="2017-01-03", exam_start="2025-11-2
     """target: 'sector' = return minus its sector's mean (default); 'market' = return minus the mean of all in-index stocks.
     feats: 'v1' (default) or 'v2' (v1 + eight anomaly features, features.extra_features)."""
     """Everything the gate needs, built once: panel, forward returns, features, training table."""
+    import os
+    if pd.Timestamp(exam_start) > pd.Timestamp(EXAM_START) and os.environ.get("KAIROS_MODE") not in ("live", "exam"):
+        raise RuntimeError("exam guard: data from 2025-11-28 on is sealed; only the live job or the final exam may use it")
     root = Path(root); pf = root / panel_rel
     sha = hashlib.sha1(pf.read_bytes()).hexdigest()[:8]
     p = panel.load(pf); w = panel.wide(p); P, ID = panel.growth(w), panel.intraday(w); mask = w["in_index"]
@@ -62,7 +66,7 @@ def setup(root, panel_rel, h=20, train_start="2017-01-03", exam_start="2025-11-2
     opts = {k_: v_ for k_, v_ in dict(target=target).items() if v_ != "sector"}   # non-default options enter the cache key
     return SimpleNamespace(w=w, P=P, mask=mask, D=D, h=h, fwd=fwd, rel=rel, trad=trad, all_days=all_days, X=X, y=y, Xall=Xall,
                            feats=fnames, val=list(val), test=list(test), panel_sha=sha, train_start=train_start, train_stride=train_stride,
-                           opts=opts, buffer=None, portfolio="single")
+                           opts=opts, buffer=None, portfolio="single", ranked=ranked, regime=regime)
 
 
 def per_offset(score, c, years, n=RULES["N"]):
