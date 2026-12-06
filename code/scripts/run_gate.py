@@ -34,6 +34,7 @@ EXPS = {
     "r3_shortvol":       dict(kind="lgbm_rank", feats="v3", extra=("shortvol",), round=2),   # FINRA off-exchange short volume
     "r4_8k":             dict(kind="lgbm_rank", feats="v3", extra=("filings8k",), round=2),  # official company news: 8-K item counts
                                                                                              # (Alpaca news has no history before 2026-04)
+    "r5_putcall":        dict(kind="lgbm_rank", feats="v3", extra=("putcall",), round=2),    # market mood: Cboe put/call ratios
 }
 R2_REF = dict(ic=0.018381406858470783, vs_spy=0.06774764620692997)       # e6_fundamentals full gate, 20261204-225629
 t0 = time.time(); log = lambda *a: print(round(time.time() - t0), *a, flush=True)
