@@ -179,3 +179,17 @@ the exit engine's time exit +6.85 (the base engine +6.8).
 
 r12 predicted range (`20261206-101302_r12_ranges`): 10–90 range held 72.5% of outcomes (needs 75–85%): not kept.
 Too narrow, worst in 2020 (62.4%). A conformal widening fitted on training data is a candidate for a later, pre-registered test.
+
+| # | idea | verdict | IC (bar) | vs SPY, pts/yr | start dates > SPY | why |
+|---|---|---|---|---|---|---|
+| r6 | CatBoost ranker | screen: would fail | **0.0224 (0.0085)** | −2.0 | 10/20 | ranks better, top 20 worse |
+| r7 | small neural network | screen: would fail | **0.0210 (0.0126)** | +0.3 | 10/20 | ranks better, top 20 worse |
+| r8 | blend of r2 + r6 + r7 (run because 3 ideas cleared rule 1) | screen: would fail | **0.0250 (0.0109)** | +0.0 | 10/20 | best ranking of all, top 20 no better than SPY |
+
+**Pattern.** Every model that ranked the whole S&P 500 better than the base (r2, r6, r7, r8) picked a worse top 20. The
+base LightGBM ranker is trained to get the top of the list right (lambdarank truncated at 60); the others spread their skill
+over the whole list, which a long-only top-20 portfolio does not use.
+
+**Final candidate (amendment 4: nothing passed).** e6_fundamentals unchanged: LightGBM ranker on v3 features
+(price/volume + point-in-time SEC fundamentals), sector-relative 20-day target, top 20, 25% sector cap, time exit at 20 days,
+equal weight, 5 bp costs. Next: the single-use final exam on 2025-11-28 onward, only with Ojasvi's go-ahead.
