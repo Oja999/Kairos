@@ -31,6 +31,7 @@ EXPS = {
     # Round 2 (TOOLKIT_SPEC amendment 4): base = e6; stricter luck bar, rule 5 (beat the base), no test-year confirmation.
     "r1_insider":        dict(kind="lgbm_rank", feats="v3", extra=("insider",), round=2),
     "r2_earnings":       dict(kind="lgbm_rank", feats="v3", extra=("earnings",), round=2),   # earnings days/reaction + FOMC
+    "r3_shortvol":       dict(kind="lgbm_rank", feats="v3", extra=("shortvol",), round=2),   # FINRA off-exchange short volume
 }
 R2_REF = dict(ic=0.018381406858470783, vs_spy=0.06774764620692997)       # e6_fundamentals full gate, 20261204-225629
 t0 = time.time(); log = lambda *a: print(round(time.time() - t0), *a, flush=True)
