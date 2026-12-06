@@ -63,7 +63,7 @@ def extra_features(w, P, f, r, g, mask):
     return x
 
 
-def build(w, P, ID, vix=None, version="v1", fund=None):
+def build(w, P, ID, vix=None, version="v1", fund=None, regime_extra=None):
     """fund: raw fundamental features (kairos.fundamentals.build) for version 'v3'; valuation ratios are also ranked
     within each sector, since what counts as cheap differs a lot between, say, banks and software."""
     mask = w["in_index"]
@@ -96,6 +96,8 @@ def build(w, P, ID, vix=None, version="v1", fund=None):
     regime = {"spy_trend_200": spy_trend, "breadth_200": breadth, "spy_ret_21": P["SPY"] / P["SPY"].shift(21) - 1}
     if vix is not None:
         regime["vix"] = vix.reindex(P.index).ffill()
+    for k, x in (regime_extra or {}).items():               # round 2: market-wide series (same for every stock)
+        regime[k] = x.reindex(P.index)
     return ranked, regime
 
 
