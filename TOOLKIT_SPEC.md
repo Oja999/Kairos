@@ -160,3 +160,22 @@ SEC 8-K filings (already downloaded with r2). Features: counts over 60 trading d
 deals (1.01, 2.01), bad news (1.02, 2.05, 2.06, 3.01, 4.02) and other releases (7.01, 8.01), plus recent 8-K volume vs
 the stock's own norm. Headline tone is dropped (no free history). CPI release flags are dropped from r2 (no clean free
 history of release dates); FOMC days are kept.
+
+## Round-2 results (2026-12-06, panel 3aebf1e6, Colab notebooks 14–15; screen = 10 null runs, judged on 2019–2022)
+Base for rule 5: e6_fundamentals, IC 0.0184, +6.8 pts/yr vs SPY. Luck bar = null mean + 2.64 sd (amendment 4).
+
+| # | idea | verdict | IC (bar) | vs SPY, pts/yr | start dates > SPY | why |
+|---|---|---|---|---|---|---|
+| r1 | insider buying (Form 4) | screen: would fail | 0.0171 (0.0189) | +5.8 | 17/20 | worse than the base on IC and return |
+| r2 | earnings + FOMC days | screen: would fail | **0.0198 (0.0154)** | +2.7 | 11/20 | ranks better overall, but the top 20 got worse |
+| r3 | FINRA short volume | screen: would fail | 0.0161 (0.0207) | +6.0 | 12/20 | below base and luck; one seed 0.0101 |
+| r4 | 8-K company news | screen: would fail | 0.0168 (0.0246) | +7.8 | 19/20 | best portfolio, but ranking weaker than base and within luck |
+| r5 | Cboe put/call (market mood) | screen: would fail | 0.0159 (0.0189) | +1.8 | 11/20 | market-wide only; hurt the picks |
+
+Portfolio ideas on the e6 scores (scorecard `20261206-100730_r9_r11_portfolio`): none kept.
+Top 10 +7.4 (beats top 20 on 14/20, needs 15); top 30 +5.1 (7/20); tilted index +0.4 (4/20); ATR stop +3.7 (9/20 vs the
+time exit); stop + 1.2x target +0.6 (4/20); trailing stop −4.8 (0/20). Checks: cap weights without tilt vs SPY −0.05 pts/yr;
+the exit engine's time exit +6.85 (the base engine +6.8).
+
+r12 predicted range (`20261206-101302_r12_ranges`): 10–90 range held 72.5% of outcomes (needs 75–85%): not kept.
+Too narrow, worst in 2020 (62.4%). A conformal widening fitted on training data is a candidate for a later, pre-registered test.
