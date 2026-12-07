@@ -1,0 +1,15 @@
+[    0s] today 2026-12-07 | trading day 1 since start 2026-12-07 | signal day
+[    0s] S&P 500 members: 503
+[    4s] panel through 2026-12-07 | rows 1483652
+[   60s] company facts 100 56s
+[  114s] company facts 200 110s
+[  176s] company facts 300 172s
+[  234s] company facts 400 230s
+[  282s] company facts 500 278s
+[  336s] fundamentals: {'earnings_yield': 0.87, 'book_to_price': 0.98, 'sales_to_price': 0.92, 'cashflow_yield': 0.88, 'payout_yield': 0.85, 'gross_profitability': 0.37, 'roe': 0.83, 'accruals': 0.8, 'leverage': 0.99, 'log_mcap': 0.98, 'asset_growth': 0.99, 'eps_change_to_price': 0.96, 'days_since_report': 1.0}
+/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/pandas/core/internals/blocks.py:347: RuntimeWarning: divide by zero encountered in log
+  result = func(self.values, **kwargs)
+[  349s] setup: panel 22248b04 | h 20 | target sector | features v3 44 | train rows 433304
+[  465s] L1 list: FICO, CAH, AVGO, MSFT, LITE, AMD, SBAC, MCK, BKNG, GOOGL, TPR, EXPE, AMZN, META, TSLA, COR, HCA, APP, HOOD, MTD
+[  465s] L1 dry run: no orders sent
+[  465s] done
