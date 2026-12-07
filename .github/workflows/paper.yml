@@ -46,5 +46,5 @@ jobs:
           if [ -f run.log ]; then mkdir -p "$d/logs"; cp run.log "$d/logs/$(date -u +%Y%m%d-%H%M%S).log"; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          for x in paper paper_dryrun; do [ -d "$x" ] && git add "$x"; done
+          for x in paper paper_dryrun; do if [ -d "$x" ]; then git add "$x"; fi; done
           git diff --cached --quiet || (git commit -m "paper: $(date -u +%F)" && git push)
