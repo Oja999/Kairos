@@ -34,12 +34,17 @@ jobs:
           APCA_SECRET: ${{ secrets.APCA_SECRET }}
           DRY: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run }}
         run: |
-          if [ "$DRY" = "true" ]; then python code/scripts/live_job.py base paper_dryrun code --dry-run
+          if [ "$DRY" = "true" ]; then python code/scripts/live_job.py base paper_dryrun code --dry-run 2>&1 | tee run.log
           elif [ ! -f paper/ENABLED ]; then echo "Live runs are off until paper/ENABLED exists (set after a clean dry run)."
-          else python code/scripts/live_job.py base paper code; fi
-      - name: Save records
+          else python code/scripts/live_job.py base paper code 2>&1 | tee run.log; fi
+      - name: Save records (and the run log, also when the run failed)
+        if: always()
+        env:
+          DRY: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run }}
         run: |
-          git config user.name "kairos-paper-bot"
-          git config user.email "kairos-paper-bot@users.noreply.github.com"
-          git add paper paper_dryrun 2>/dev/null || true
+          d=paper; [ "$DRY" = "true" ] && d=paper_dryrun
+          if [ -f run.log ]; then mkdir -p "$d/logs"; cp run.log "$d/logs/$(date -u +%Y%m%d-%H%M%S).log"; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for x in paper paper_dryrun; do [ -d "$x" ] && git add "$x"; done
           git diff --cached --quiet || (git commit -m "paper: $(date -u +%F)" && git push)
