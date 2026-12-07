@@ -1,0 +1,15 @@
+[    0s] today 2026-12-07 | trading day 1 since start 2026-12-07 | signal day
+[    0s] S&P 500 members: 503
+Traceback (most recent call last):
+  File "/home/runner/work/Kairos/Kairos/code/scripts/live_job.py", line 57, in <module>
+    pnl = live.extend(base, mem, H, f"{today:%Y-%m-%d}", also=held)      # past lists' names stay priced after leaving the index
+  File "/home/runner/work/Kairos/Kairos/code/kairos/live.py", line 65, in extend
+    raw = bars(H, group, f"{start:%Y-%m-%d}", end, "raw")
+  File "/home/runner/work/Kairos/Kairos/code/kairos/live.py", line 41, in bars
+    j = _get(BARS, H, p)
+  File "/home/runner/work/Kairos/Kairos/code/kairos/live.py", line 29, in _get
+    r.raise_for_status()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/requests/models.py", line 1167, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://data.alpaca.markets/v2/stocks/bars?symbols=A%2CAAPL%2CABBV%2CABNB%2CABT%2CACGL%2CACN%2CADBE%2CADI%2CADM%2CADP%2CADSK%2CAEE%2CAEP%2CAFL%2CAIG%2CAIZ%2CAJG%2CAKAM%2CALB%2CALGN%2CALL%2CALLE%2CAMAT%2CAMCR%2CAMD%2CAME%2CAMGN%2CAMP%2CAMT%2CAMZN%2CANET%2CAON%2CAOS%2CAPA%2CAPD%2CAPH%2CAPO%2CAPP%2CAPTV%2CARE%2CARES%2CATO%2CAVGO%2CAVY%2CAWK%2CAXON%2CAXP%2CAZO%2CBA%2CBAC%2CBALL%2CBAX%2CBBY%2CBDX%2CBE%2CBEN%2CBF.B%2CBG%2CBIIB%2CBKNG%2CBKR%2CBLK%2CBMY%2CBNY%2CBR%2CBRK.B%2CBRO%2CBSX%2CBX%2CBXP%2CC%2CCAH%2CCARR%2CCASY%2CCAT%2CCB%2CCBOE%2CCBRE%2CCCI%2CCCL%2CCDNS%2CCDW%2CCEG%2CCF%2CCFG%2CCHD%2CCHRW%2CCHTR%2CCI%2CCIEN%2CCINF%2CCL%2CCLX%2CCMCSA%2CCME%2CCMG%2CCMI%2CCMS%2CCNC&timeframe=1Day&start=2026-11-17&end=2026-12-07&adjustment=raw&feed=sip&limit=10000
