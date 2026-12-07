@@ -45,7 +45,7 @@ if not cfg_f.exists():
                                                        orders=True)}), indent=1))
 cfg = json.loads(cfg_f.read_text())
 trade_days = cal[cal >= pd.Timestamp(cfg["start"])]
-signal_today = len(trade_days) > 0 and (len(trade_days) - 1) % HOLD == 0 and trade_days[-1] == today
+signal_today = DRY or (len(trade_days) > 0 and (len(trade_days) - 1) % HOLD == 0 and trade_days[-1] == today)   # a dry run always ranks
 log("today", today.date(), "| trading day", len(trade_days), "since start", cfg["start"], "| signal day" if signal_today else "")
 
 # ---------- 2. data: research panel + new days
@@ -123,7 +123,7 @@ if signal_today:
                 val=(today.year - 1,), test=(), log=log)
     Xt = features.long_table(c.ranked, c.regime, c.mask, pd.DatetimeIndex([today]))[c.feats]
     for name, spec in cfg["lists"].items():
-        if spec["kind"] != "lgbm_rank" or (out / f"ranking_{name}.csv").exists():
+        if spec["kind"] != "lgbm_rank" or ((out / f"ranking_{name}.csv").exists() and not DRY):
             continue
         dtr = pd.Series(c.X.index.get_level_values(0), index=c.X.index)
         sc = sum(pd.Series(model.fit_predict(spec["kind"], c.X, c.y, dtr, Xt, seed=s)[0], index=Xt.index.get_level_values(1)).rank(pct=True)

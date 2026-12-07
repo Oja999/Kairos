@@ -1,9 +1,9 @@
-# versions the job was rehearsed with (2026-12-06)
-pandas==3.0.5
-numpy==2.5.3
+# the pandas 2 generation the research ran on (Colab); rehearsed with exactly these on 2026-12-07
+pandas==2.2.3
+numpy==2.2.6
 pyarrow==26.0.1
 scipy==1.18.1
 lightgbm==4.7.0
+scikit-learn==1.9.1
 requests
 lxml
-scikit-learn==1.9.1

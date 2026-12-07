@@ -106,7 +106,7 @@ def long_table(ranked, regime, mask, dates):
     cols = {}
     idx = None
     for k, v in ranked.items():
-        s = v.loc[dates].where(mask.loc[dates]).stack()
+        s = v.loc[dates].where(mask.loc[dates]).stack().dropna()   # explicit: pandas 3's stack keeps NaN rows, pandas 2 dropped them
         cols[k] = s
         idx = s.index if idx is None else idx.union(s.index)
     X = pd.DataFrame({k: v.reindex(idx) for k, v in cols.items()})
