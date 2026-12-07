@@ -35,6 +35,7 @@ jobs:
           DRY: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run }}
         run: |
           if [ "$DRY" = "true" ]; then python code/scripts/live_job.py base paper_dryrun code --dry-run
+          elif [ ! -f paper/ENABLED ]; then echo "Live runs are off until paper/ENABLED exists (set after a clean dry run)."
           else python code/scripts/live_job.py base paper code; fi
       - name: Save records
         run: |
