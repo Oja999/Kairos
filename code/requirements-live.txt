@@ -6,3 +6,4 @@ scipy==1.18.1
 lightgbm==4.7.0
 requests
 lxml
+scikit-learn==1.9.1
