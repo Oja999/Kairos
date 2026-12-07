@@ -79,3 +79,7 @@ company facts (point-in-time rules unchanged: usable from the day after filing),
   after the 5 bp costs are reported alongside.
 - Rehearsed offline on 2026-12-06 with Alpaca and Wikipedia stubbed: ranking on 2026-11-27 (no outcome looked at) and a
   full signal-to-settlement cycle on 2025-06-02 → 2025-07-02 (gross return matched an independent calculation).
+- 2026-12-07: four GitHub dry runs fixed, in order: Alpaca's 15-minute delay on SIP bars (request up to 20 minutes ago),
+  a missing scikit-learn, pandas 3 keeping empty rows in the ranking (pinned the research-era pandas 2.2 stack and made
+  the row drop explicit), and old symbols Alpaca rejects (skipped one by one). Clean dry run: 503 members ranked, 20 picks.
+  Live runs switched on via `paper/ENABLED`.
