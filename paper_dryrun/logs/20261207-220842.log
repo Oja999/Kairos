@@ -1,0 +1,15 @@
+[    0s] today 2026-12-07 | trading day 1 since start 2026-12-07 | signal day
+[    0s] S&P 500 members: 503
+Traceback (most recent call last):
+  File "/home/runner/work/Kairos/Kairos/code/scripts/live_job.py", line 59, in <module>
+    pnl = live.extend(base, mem, H, sip_end, also=held)      # past lists' names stay priced after leaving the index
+  File "/home/runner/work/Kairos/Kairos/code/kairos/live.py", line 65, in extend
+    raw = bars(H, group, f"{start:%Y-%m-%d}", end, "raw")
+  File "/home/runner/work/Kairos/Kairos/code/kairos/live.py", line 41, in bars
+    j = _get(BARS, H, p)
+  File "/home/runner/work/Kairos/Kairos/code/kairos/live.py", line 29, in _get
+    r.raise_for_status()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/requests/models.py", line 1167, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://data.alpaca.markets/v2/stocks/bars?symbols=GPC%2CGPN%2CGRMN%2CGS%2CGT%2CGWW%2CHAL%2CHAR%2CHAS%2CHBAN%2CHBI%2CHCA%2CHD%2CHES%2CHIG%2CHII%2CHLT%2CHOG%2CHOLX%2CHON%2CHONA%2CHOOD%2CHOT%2CHP%2CHPE%2CHPQ%2CHRB%2CHRL%2CHSIC%2CHST%2CHSY%2CHUBB%2CHUM%2CHWM%2CIBKR%2CIBM%2CICE%2CIDXX%2CIEX%2CIFF%2CILMN%2CINCY%2CINFO%2CINTC%2CINTU%2CINVH%2CIP%2CIPG%2CIPGP%2CIQV%2CIR%2CIRM%2CISRG%2CIT%2CITW%2CIVZ%2CJ%2CJBHT%2CJBL%2CJCI%2CJCI%402016%2CJEF%2CJKHY%2CJNJ%2CJNPR%2CJOY%2CJPM%2CJWN%2CK%2CKDP%2CKEY%2CKEYS%2CKHC%2CKIM%2CKKR%2CKLAC%2CKMB%2CKMI%2CKMX%2CKO%2CKR%2CKSS%2CKSU%2CKVUE%2CL%2CLDOS%2CLEG%2CLEN%2CLH%2CLHX%2CLII%2CLIN%2CLITE%2CLKQ%2CLLL%2CLLTC%2CLLY%2CLM%2CLMT%2CLNC&timeframe=1Day&start=2026-11-17&end=2026-12-07T21%3A47%3A55Z&adjustment=raw&feed=sip&limit=10000
