@@ -78,6 +78,20 @@ These are the Colab session notebooks, saved with their outputs. They are a reco
 ## 13_2026-12-04 (kairos 13), RECONSTRUCTED (auto-save ran after the connection dropped)
 - 9 SEC ids confirmed by name -> `cik_manual.csv`; code installed; chain: rebuild facts (730 companies) -> screen -> full gate e6_fundamentals: PASS on 2019–2022, not kept after test years (see TOOLKIT_SPEC).
 
+## 14_2026-12-06 (kairos 14), round-2 data builds and first screens
+- Copies the code into place (sha-checked); downloads the SEC insider files (saved once through the built-in browser after
+  sec.gov refused Colab) and builds insider features; earnings dates from 8-K filings; FINRA short volume with ticker
+  history from Form 3/4/5 filings; first screens r1 (insider) and r2 (earnings). -> `data/insider`, `data/earnings`,
+  `data/shortvol`, `runs/scorecards/*_r1_insider.md`
+- The snapshot holds the first 19 cells. The Colab connection dropped after it; the later cells of that session (8-K and
+  put/call builds, the Alpaca news test that found no history before 2026-04) are not in it. Their code is in
+  `code/scripts/build_8k.py`, `build_putcall.py`, `build_news.py`.
+
+## 15_2026-12-06 (kairos 15), round-2 queue
+- Restarts the stuck queue as one sequential job (r2–r5, then r6 CatBoost and r7 neural network), runs the portfolio ideas
+  (r9–r11) and predicted ranges (r12) on e6's cached scores, then the r8 blend with its own blended null runs; copies the
+  final TOOLKIT_SPEC into place. -> `runs/scorecards/20261206-*`, logs `runs/_logs_gate/`
+
 ## Not yet in a rerunnable script (being fixed: `code/scripts/rebuild_dataset.py`)
 - Universe and entity mapping, the download, and the first clean panel (notebook 01, cells 7–20).
 - Duplicate-history removal, recovered histories and joins, membership relabels (notebook 03, cells 5–15).
