@@ -53,7 +53,8 @@ root = Path(tempfile.mkdtemp()); (root / "data" / "panel").mkdir(parents=True); 
 mem = live.members(); log("S&P 500 members:", len(mem))
 base = pd.read_parquet(BASE / "data/panel/daily_v4.parquet"); base["date"] = pd.to_datetime(base.date)
 sig_dirs = lambda: sorted(x.name for x in PAPER.iterdir() if x.is_dir() and x.name[:2] == "20")
-held = sorted({s for d in sig_dirs() for f in (PAPER / d).glob("ranking_*.csv") for s in pd.read_csv(f).symbol})
+held = sorted({s for d in sig_dirs() for f in (PAPER / d).glob("ranking_*.csv")       # members ranked on past signal days
+                for s in pd.read_csv(f).query("company.astype('str').str.isdigit()", engine="python").symbol})
 # free plan: full-market (SIP) bars must be at least 15 minutes old, so ask up to 20 minutes ago (the close is long past)
 sip_end = (pd.Timestamp(clock["timestamp"]).tz_convert("UTC") - pd.Timedelta(minutes=20)).strftime("%Y-%m-%dT%H:%M:%SZ")
 pnl = live.extend(base, mem, H, sip_end, also=held)      # past lists' names stay priced after leaving the index

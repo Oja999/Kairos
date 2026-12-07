@@ -25,20 +25,33 @@ def _get(url, H, params, tries=5):
         r = requests.get(url, headers=H, params=params, timeout=60)
         if r.status_code == 200:
             return r.json()
+        if r.status_code == 400:                         # a bad request will not get better by retrying
+            break
         time.sleep(3 * (k + 1))
     r.raise_for_status()
 
 
 def bars(H, syms, start, end, adjustment):
-    """Daily SIP bars for many symbols: rows (symbol, date, o, h, l, c, v, vwap)."""
+    """Daily SIP bars for many symbols: rows (symbol, date, o, h, l, c, v, vwap). A chunk Alpaca rejects (400, usually an
+    old symbol it does not know) is retried one symbol at a time, and rejected symbols are skipped."""
     rows = []
-    for i in range(0, len(syms), 100):
-        chunk, tok = [s.replace("-", ".") for s in syms[i:i + 100]], None
+    chunks = [[s.replace("-", ".") for s in syms[i:i + 100]] for i in range(0, len(syms), 100)]
+    while chunks:
+        chunk, tok = chunks.pop(0), None
         while True:
             p = dict(symbols=",".join(chunk), timeframe="1Day", start=start, end=end, adjustment=adjustment, feed="sip", limit=10000)
             if tok:
                 p["page_token"] = tok
-            j = _get(BARS, H, p)
+            try:
+                j = _get(BARS, H, p)
+            except requests.HTTPError as e:
+                if e.response is None or e.response.status_code != 400:
+                    raise
+                if len(chunk) > 1:
+                    chunks += [[s] for s in chunk]
+                else:
+                    print("Alpaca does not know", chunk[0], "- skipped", flush=True)
+                break
             for s, bs in (j.get("bars") or {}).items():
                 rows += [(s.replace(".", "-"), b["t"][:10], b["o"], b["h"], b["l"], b["c"], b["v"], b.get("vw")) for b in bs]
             tok = j.get("next_page_token")
