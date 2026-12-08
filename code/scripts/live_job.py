@@ -31,20 +31,21 @@ def api(method, path, **kw):
     return r.json() if r.text else None
 
 
-# ---------- 1. is today a finished trading day?
+# ---------- 1. the latest finished trading day (GitHub's scheduler can start runs hours late, even after midnight)
 clock = api("GET", "/clock")
 now = pd.Timestamp(clock["timestamp"]).tz_convert("America/New_York")
-today = now.normalize().tz_localize(None)
-cal = pd.to_datetime([d["date"] for d in api("GET", "/calendar", params=dict(start="2025-01-01", end=f"{today:%Y-%m-%d}"))])
-if today not in cal or clock["is_open"] or now.hour < 16:
-    log("not a finished trading day:", today.date(), "open" if clock["is_open"] else ""); sys.exit(0)
+cal = pd.to_datetime([d["date"] for d in api("GET", "/calendar", params=dict(start="2025-01-01", end=f"{now:%Y-%m-%d}"))])
+if clock["is_open"]:
+    log("market open now; orders would fill mid-session, so this run does nothing"); sys.exit(0)
+done_days = cal[cal + pd.Timedelta(hours=16) <= now.tz_localize(None)]
+today = done_days[-1]                                                  # the session whose close this run acts on
 cfg_f = PAPER / "config.json"
 if not cfg_f.exists():
     cfg_f.write_text(json.dumps(dict(start=f"{today:%Y-%m-%d}", hold=HOLD, n=N, sector_cap=CAP, cost_bps=COST,
                                      lists={"L1": dict(kind="lgbm_rank", feats="v3", seeds=[0, 1, 2], added=f"{today:%Y-%m-%d}",
                                                        orders=True)}), indent=1))
 cfg = json.loads(cfg_f.read_text())
-trade_days = cal[cal >= pd.Timestamp(cfg["start"])]
+trade_days = done_days[done_days >= pd.Timestamp(cfg["start"])]
 signal_today = DRY or (len(trade_days) > 0 and (len(trade_days) - 1) % HOLD == 0 and trade_days[-1] == today)   # a dry run always ranks
 log("today", today.date(), "| trading day", len(trade_days), "since start", cfg["start"], "| signal day" if signal_today else "")
 
@@ -56,7 +57,9 @@ sig_dirs = lambda: sorted(x.name for x in PAPER.iterdir() if x.is_dir() and x.na
 held = sorted({s for d in sig_dirs() for f in (PAPER / d).glob("ranking_*.csv")       # members ranked on past signal days
                 for s in pd.read_csv(f).query("company.astype('str').str.isdigit()", engine="python").symbol})
 # free plan: full-market (SIP) bars must be at least 15 minutes old, so ask up to 20 minutes ago (the close is long past)
-sip_end = (pd.Timestamp(clock["timestamp"]).tz_convert("UTC") - pd.Timedelta(minutes=20)).strftime("%Y-%m-%dT%H:%M:%SZ")
+# ...and never past that session: overnight trades after 8 pm already carry the next day's date
+sip_end = min(pd.Timestamp(clock["timestamp"]).tz_convert("UTC") - pd.Timedelta(minutes=20),
+              pd.Timestamp(f"{today + pd.Timedelta(days=1):%Y-%m-%d}T04:00:00Z")).strftime("%Y-%m-%dT%H:%M:%SZ")
 pnl = live.extend(base, mem, H, sip_end, also=held)      # past lists' names stay priced after leaving the index
 pnl.to_parquet(root / "data/panel/live.parquet"); log("panel through", pnl.date.max().date(), "| rows", len(pnl))
 cmap = pd.concat([pd.read_csv(BASE / "data/fundamentals/cik_map.csv"), mem[["symbol", "cik"]]]).drop_duplicates(["symbol", "cik"])
