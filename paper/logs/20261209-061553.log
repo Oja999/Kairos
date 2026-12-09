@@ -1,0 +1,19 @@
+[    0s] today 2026-12-08 | trading day 1 since start 2026-12-08 | signal day
+[    0s] S&P 500 members: 503
+[    3s] panel through 2026-12-08 | rows 1484169
+[   58s] company facts 100 55s
+[  115s] company facts 200 112s
+[  171s] company facts 300 168s
+[  224s] company facts 400 221s
+[  274s] company facts 500 271s
+/home/runner/work/Kairos/Kairos/code/kairos/panel.py:14: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  w["in_index"] = p.pivot(index="date", columns="symbol", values="in_index").fillna(False).astype(bool)
+/home/runner/work/Kairos/Kairos/code/kairos/panel.py:14: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  w["in_index"] = p.pivot(index="date", columns="symbol", values="in_index").fillna(False).astype(bool)
+[  324s] fundamentals: {'earnings_yield': 0.87, 'book_to_price': 0.98, 'sales_to_price': 0.92, 'cashflow_yield': 0.88, 'payout_yield': 0.85, 'gross_profitability': 0.37, 'roe': 0.83, 'accruals': 0.8, 'leverage': 0.99, 'log_mcap': 0.98, 'asset_growth': 0.99, 'eps_change_to_price': 0.96, 'days_since_report': 1.0}
+/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/pandas/core/internals/blocks.py:393: RuntimeWarning: divide by zero encountered in log
+  result = func(self.values, **kwargs)
+[  343s] setup: panel 089d0712 | h 20 | target sector | features v3 44 | train rows 416326
+[  460s] L1 list: AVGO, CAH, FICO, LITE, MCK, APP, TPR, STX, EXPE, WYNN, MSFT, BKNG, LVS, MSCI, HCA, BE, META, FIS, COR, CCI
+[  461s] L1 orders sent: 20 | equity 100000.0 | errors 0
+[  461s] done

@@ -1,0 +1,20 @@
+{
+ "start": "2026-12-08",
+ "hold": 20,
+ "n": 20,
+ "sector_cap": 0.25,
+ "cost_bps": 5,
+ "lists": {
+  "L1": {
+   "kind": "lgbm_rank",
+   "feats": "v3",
+   "seeds": [
+    0,
+    1,
+    2
+   ],
+   "added": "2026-12-08",
+   "orders": true
+  }
+ }
+}
