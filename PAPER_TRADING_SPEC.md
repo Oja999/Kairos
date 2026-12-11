@@ -83,3 +83,7 @@ company facts (point-in-time rules unchanged: usable from the day after filing),
   a missing scikit-learn, pandas 3 keeping empty rows in the ranking (pinned the research-era pandas 2.2 stack and made
   the row drop explicit), and old symbols Alpaca rejects (skipped one by one). Clean dry run: 503 members ranked, 20 picks.
   Live runs switched on via `paper/ENABLED`.
+- 2026-12-11: GitHub started scheduled runs 5 to 14 hours late (9–11 Dec), and runs that land while the market is open
+  do nothing by design. A signal day with no run landing between its close and the next open would be skipped, so the
+  workflow now has eight schedules: weekdays 21:45 and 23:45 UTC, then 01:15, 03:15, 05:15, 07:15, 09:15 and 11:15 UTC
+  Tuesday to Saturday. First orders (signal 2026-12-08): all 20 filled between 14:30 and 14:34 UTC on 9 Dec.

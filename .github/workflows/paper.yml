@@ -3,8 +3,13 @@ name: paper-trading
 on:
   schedule:
     - cron: "45 21 * * 1-5"        # weekdays 21:45 UTC = 4:45 pm EST / 5:45 pm EDT, after the close
-    - cron: "15 1 * * 2-6"         # backups: GitHub can start scheduled runs hours late; every run acts on the latest
-    - cron: "15 5 * * 2-6"         # finished session and repeats nothing already done (orders go out once per signal)
+    - cron: "45 23 * * 1-5"        # backups every ~2 h until before the open: GitHub starts scheduled runs 5-14 h late,
+    - cron: "15 1 * * 2-6"         # runs that land while the market is open do nothing, and a signal day with no run
+    - cron: "15 3 * * 2-6"         # landing between that close and the next open is skipped. Every run acts on the
+    - cron: "15 5 * * 2-6"         # latest finished session and repeats nothing already done (orders go out once per signal)
+    - cron: "15 7 * * 2-6"
+    - cron: "15 9 * * 2-6"
+    - cron: "15 11 * * 2-6"
   workflow_dispatch:
     inputs:
       dry_run:
