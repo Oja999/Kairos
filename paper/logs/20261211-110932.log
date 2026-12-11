@@ -1,0 +1,6 @@
+[    0s] today 2026-12-10 | trading day 3 since start 2026-12-08 
+[    0s] S&P 500 members: 503
+[    3s] panel through 2026-12-10 | rows 1485203
+/home/runner/work/Kairos/Kairos/code/kairos/panel.py:14: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  w["in_index"] = p.pivot(index="date", columns="symbol", values="in_index").fillna(False).astype(bool)
+[    5s] done
