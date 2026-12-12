@@ -25,7 +25,12 @@ PAPER.mkdir(parents=True, exist_ok=True)
 
 
 def api(method, path, **kw):
-    r = requests.request(method, API + path, headers=H, timeout=60, **kw)
+    for i in range(4):                       # reads retry through a brief Alpaca outage; orders are never re-sent blind
+        try:
+            r = requests.request(method, API + path, headers=H, timeout=60, **kw); break
+        except requests.exceptions.ConnectionError:   # includes connect timeouts
+            if method != "GET" or i == 3: raise
+            log(f"{method} {path}: no connection, retry in {60 * (i + 1)}s"); time.sleep(60 * (i + 1))
     if r.status_code >= 400:
         raise RuntimeError(f"{method} {path}: {r.status_code} {r.text[:200]}")
     return r.json() if r.text else None
