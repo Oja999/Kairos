@@ -9,7 +9,7 @@ An S&P 500 stock-ranking research project. It's a ground-up rebuild of an earlie
 - **Negative results are kept.** Every run is logged in `runs/experiment_log.jsonl`, including the ones that failed.
 
 **Status (7 Dec 2026):** paper trading is live. Data, the testing gate and 22 model tests are done (plain-language reports:
-[5 Dec](SUMMARY_REPORT_2026-12-05.md), [7 Dec](SUMMARY_REPORT_2026-12-07.md)). The best model, a LightGBM ranker with SEC
+[5 Dec](reports/SUMMARY_REPORT_2026-12-05.md), [7 Dec](reports/SUMMARY_REPORT_2026-12-07.md)). The best model, a LightGBM ranker with SEC
 fundamentals, passed the 2019–2022 validation years but lost to SPY on the 2023–2025 test years; none of the twelve round-2
 ideas (new data, CatBoost, a neural network, a blend, other portfolio rules) beat it. It now publishes a top-20 list every
 20 trading days, bought on an Alpaca paper account and scored against 10,000 random same-rules lists
@@ -26,6 +26,7 @@ sealed.
 | `data/checks/` | Closing-price fixes (March 2020 and closing-auction confirmed) |
 | `data/*.csv` | Index membership windows, sector history (Wikipedia snapshots), current constituents |
 | `data_rebuild/*.md` | Data reports: `DATA_REPORT_v4_2026-12-01.md`, `REBUILD_REPORT_item4_2026-12-01.md`, plus v3→v4 change lists |
+| `reports/` | Dated status notes and the plain-language summary reports |
 | `runs/` | Baseline, model and check results with their reports; `runs/scorecards/` has every gate verdict |
 | `paper/` | Paper trading: each signal day's full ranking and list, orders, fills, the results ledger and run logs (`paper_dryrun/` holds the test runs) |
 | `.github/workflows/paper.yml` | The scheduled paper-trading job (weekdays after the close) |
