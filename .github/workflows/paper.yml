@@ -55,4 +55,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           for x in paper paper_dryrun; do if [ -d "$x" ]; then git add "$x"; fi; done
-          git diff --cached --quiet || (git commit -m "paper: $(date -u +%F)" && git push)
+          git diff --cached --quiet && exit 0
+          git commit -m "paper: $(date -u +%F)"
+          for i in 1 2 3 4 5; do git push && exit 0; echo "push failed, retry in $((60 * i))s"; sleep $((60 * i)); done
+          exit 1             # a lost push on a signal day would lose the order records, so keep trying, then fail loudly
